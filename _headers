@@ -1,6 +1,9 @@
+# Every page (2026-11-29): HSTS - browsers use HTTPS for reports.orgel.us for a year. No includeSubDomains or preload.
+# Never add frame-ancestors or X-Frame-Options here: orgel.us shows ticker.html in an iframe.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
 
 # data.json is ~216 KB and was refetched on every page load. SR13 republishes it
 # at most hourly, so five minutes of browser cache costs nothing and removes the
