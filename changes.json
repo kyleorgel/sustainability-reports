@@ -2,9 +2,21 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-11-28T13:00:13.827Z",
- "count": 94,
+ "updatedAt": "2026-11-29T16:00:10.800Z",
+ "count": 95,
  "events": [
+  {
+   "date": "2026-11-29",
+   "type": "new-report",
+   "company": "Trimble Inc.",
+   "ticker": "TRMB",
+   "sector": "Information Technology",
+   "reportYear": 2025,
+   "previousYear": 2024,
+   "reportName": "2025 Sustainability Report",
+   "reportUrl": "https://s202.q4cdn.com/922416715/files/doc_presentations/2026/Nov/Trimble-2025-Sustainability-Report.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Trimble%20Inc."
+  },
   {
    "date": "2026-11-22",
    "type": "new-report",
@@ -313,8 +325,8 @@
    "sector": "Utilities",
    "reportYear": 2025,
    "previousYear": 2024,
-   "reportName": "2025 Statement of GHG Emissions",
-   "reportUrl": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/southern-company-2025-statement-of-ghg-emissions.pdf",
+   "reportName": "2025 Sustainability Summary",
+   "reportUrl": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/sustainability-summary.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Southern%20Company"
   },
   {
