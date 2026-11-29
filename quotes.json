@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:21:02.425Z",
+  "generatedAt": "2026-11-29T18:21:03.570Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,6 +191,14 @@
   ],
   "updates": [
     {
+      "company": "Trimble Inc.",
+      "ticker": "TRMB",
+      "report": "2025 Sustainability Report",
+      "year": "2025",
+      "date": "2026-11-29",
+      "url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2026/Nov/Trimble-2025-Sustainability-Report.pdf"
+    },
+    {
       "company": "Take-Two Interactive",
       "ticker": "TTWO",
       "report": "Impact Report 2026",
@@ -205,14 +213,6 @@
       "year": "2026",
       "date": "2026-11-21",
       "url": "https://www.aosmith.com/on/demandware.static/-/Sites-aosmith-Library/default/dw9faf4a3d/pdf/sustainability/AOSmith-2026SusReport.pdf"
-    },
-    {
-      "company": "Adobe Inc.",
-      "ticker": "ADBE",
-      "report": "Adobe Corporate Social Responsibility Report 2024",
-      "year": "2024",
-      "date": "2026-11-21",
-      "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-csr-report-2024.pdf"
     }
   ],
   "errors": []
