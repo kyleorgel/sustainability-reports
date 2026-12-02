@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-02T00:00:11.915Z",
+ "updatedAt": "2026-12-02T02:00:09.778Z",
  "count": 97,
  "events": [
   {
@@ -14,7 +14,7 @@
    "reportYear": 2025,
    "previousYear": null,
    "reportName": "2025 Data Center",
-   "reportUrl": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf?_ga=2.230590172.1940437589.1796168088-1046520665.1796168088",
+   "reportUrl": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf",
    "indexUrl": "https://reports.orgel.us/?q=CenterPoint%20Energy"
   },
   {
