@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:21:09.575Z",
+  "generatedAt": "2026-12-02T02:21:32.919Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,28 +191,28 @@
   ],
   "updates": [
     {
+      "company": "CenterPoint Energy",
+      "ticker": "CNP",
+      "report": "2025 Data Center",
+      "year": "2025",
+      "date": "2026-12-02",
+      "url": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf"
+    },
+    {
+      "company": "MSCI Inc.",
+      "ticker": "MSCI",
+      "report": "2025 Emissions",
+      "year": "2025",
+      "date": "2026-12-02",
+      "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI%20Emissions%202019-2025%20PDF%201.pdf"
+    },
+    {
       "company": "Trimble Inc.",
       "ticker": "TRMB",
       "report": "2025 Sustainability Report",
       "year": "2025",
       "date": "2026-11-29",
       "url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2026/Nov/Trimble-2025-Sustainability-Report.pdf"
-    },
-    {
-      "company": "Take-Two Interactive",
-      "ticker": "TTWO",
-      "report": "Impact Report 2026",
-      "year": "2026",
-      "date": "2026-11-22",
-      "url": "https://ir.take2games.com/static-files/04996804-76a5-48ac-b2d0-41c332f97035"
-    },
-    {
-      "company": "A. O. Smith",
-      "ticker": "AOS",
-      "report": "2026 Sustainability Report",
-      "year": "2026",
-      "date": "2026-11-21",
-      "url": "https://www.aosmith.com/on/demandware.static/-/Sites-aosmith-Library/default/dw9faf4a3d/pdf/sustainability/AOSmith-2026SusReport.pdf"
     }
   ],
   "errors": []
