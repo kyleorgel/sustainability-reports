@@ -1156,10 +1156,10 @@
    "Company Name": "CenterPoint Energy",
    "Ticker": "CNP",
    "Sector / Industry": "Utilities",
-   "Report Name": "None Published",
-   "Report Year": "",
-   "Report URL": "None Published",
-   "Landing Page URL": "None Published",
+   "Report Name": "2025 Data Center",
+   "Report Year": "2025",
+   "Report URL": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf?_ga=2.230590172.1940437589.1796168088-1046520665.1796168088",
+   "Landing Page URL": "https://www.centerpointenergy.com/en-us/about-us/corporate-sustainability",
    "Status": "Candidate Pending Review"
   }
  },
@@ -4000,9 +4000,9 @@
    "Company Name": "MSCI Inc.",
    "Ticker": "MSCI",
    "Sector / Industry": "Financials",
-   "Report Name": "Emissions 2024",
-   "Report Year": "2024",
-   "Report URL": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/environmental-sustainability/MSCI_Emissions_2019-2024.pdf",
+   "Report Name": "2025 Emissions",
+   "Report Year": "2025",
+   "Report URL": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI%20Emissions%202019-2025%20PDF%201.pdf",
    "Landing Page URL": "https://www.msci.com/discover-msci/corporate-responsibility/sustainability-reports-and-policies",
    "Status": "Candidate Pending Review"
   }

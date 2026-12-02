@@ -2,9 +2,33 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-01T13:00:12.329Z",
- "count": 95,
+ "updatedAt": "2026-12-02T00:00:11.915Z",
+ "count": 97,
  "events": [
+  {
+   "date": "2026-12-02",
+   "type": "new-report",
+   "company": "CenterPoint Energy",
+   "ticker": "CNP",
+   "sector": "Utilities",
+   "reportYear": 2025,
+   "previousYear": null,
+   "reportName": "2025 Data Center",
+   "reportUrl": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf?_ga=2.230590172.1940437589.1796168088-1046520665.1796168088",
+   "indexUrl": "https://reports.orgel.us/?q=CenterPoint%20Energy"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "new-report",
+   "company": "MSCI Inc.",
+   "ticker": "MSCI",
+   "sector": "Financials",
+   "reportYear": 2025,
+   "previousYear": 2024,
+   "reportName": "2025 Emissions",
+   "reportUrl": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI%20Emissions%202019-2025%20PDF%201.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=MSCI%20Inc."
+  },
   {
    "date": "2026-11-29",
    "type": "new-report",
