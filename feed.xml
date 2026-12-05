@@ -5,9 +5,31 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-02T12:00:00Z</updated>
+  <updated>2026-12-05T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Bank of America (BAC): 2026 Sustainability Report (2026)</title>
+    <link href="https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Bank%20of%20America" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-05:new-report:BAC:2026</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <published>2026-12-05T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Financials"/>
+    <summary>Bank of America now lists its 2026 report (previously 2025) - &quot;2026 Sustainability Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>CMS Energy (CMS): 2025 Energy Sustainability Report (2026)</title>
+    <link href="https://s26.q4cdn.com/888045447/files/doc_downloads/2026/10/2026-CMS-Energy-Sustainability-Report_FINAL-For-Posting.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=CMS%20Energy" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-05:new-report:CMS:2026</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <published>2026-12-05T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Utilities"/>
+    <summary>CMS Energy now lists its 2026 report (previously 2025) - &quot;2025 Energy Sustainability Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
+  </entry>
   <entry>
     <title>CenterPoint Energy (CNP): 2025 Data Center (2025)</title>
     <link href="https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf" rel="alternate"/>
@@ -535,27 +557,5 @@
     <category term="new-report"/>
     <category term="Utilities"/>
     <summary>FirstEnergy now lists its 2026 report (previously 2025) - &quot;2026 Corporate Responsibility Report&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>General Dynamics (GD): 2026 Sustainability Report (2026)</title>
-    <link href="https://www.gd.com/-/media/gd-corporate/pdf/gd-2026-sustainability-report.ashx" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=General%20Dynamics" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-10:new-report:GD:2026</id>
-    <updated>2026-10-10T12:00:00Z</updated>
-    <published>2026-10-10T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Industrials"/>
-    <summary>General Dynamics now lists its 2026 report (previously 2025) - &quot;2026 Sustainability Report&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Texas Pacific Land Corporation (TPL): Environment Performance Metrics (2025)</title>
-    <link href="https://www.texaspacific.com/esg/performance-data-indices" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Texas%20Pacific%20Land%20Corporation" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-10:new-report:TPL:2025</id>
-    <updated>2026-10-10T12:00:00Z</updated>
-    <published>2026-10-10T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Energy"/>
-    <summary>Texas Pacific Land Corporation now lists its 2025 report (previously 2024) - &quot;Environment Performance Metrics&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>
