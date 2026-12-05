@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:21:04.095Z",
+  "generatedAt": "2026-12-05T02:21:03.475Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -62,15 +62,15 @@
     {
       "key": "manual:RGGI Allowance",
       "label": "RGGI Allowance",
-      "value": 37.65,
+      "value": 38.52,
       "unit": "$/short ton",
       "prefix": "$",
-      "asOf": "2026-09-09",
-      "change": 2.65,
-      "changePct": 7.57,
+      "asOf": "2026-12-02",
+      "change": 0.87,
+      "changePct": 2.31,
       "changeLabel": "vs prior auction",
-      "changeBasis": "vs RGGI Auction 72 ($35.00)",
-      "source": "RGGI Auction 73",
+      "changeBasis": "vs RGGI Auction 73 ($37.65)",
+      "source": "RGGI Auction 74",
       "manual": true
     },
     {
