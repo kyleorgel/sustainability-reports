@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-05T21:00:09.559Z",
- "count": 99,
+ "updatedAt": "2026-12-05T22:00:10.137Z",
+ "count": 100,
  "events": [
   {
    "date": "2026-12-05",
@@ -25,9 +25,21 @@
    "sector": "Utilities",
    "reportYear": 2026,
    "previousYear": 2025,
-   "reportName": "2025 Energy Sustainability Report",
+   "reportName": "2026 Sustainability Report",
    "reportUrl": "https://s26.q4cdn.com/888045447/files/doc_downloads/2026/10/2026-CMS-Energy-Sustainability-Report_FINAL-For-Posting.pdf",
    "indexUrl": "https://reports.orgel.us/?q=CMS%20Energy"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "new-report",
+   "company": "Williams-Sonoma, Inc.",
+   "ticker": "WSM",
+   "sector": "Consumer Discretionary",
+   "reportYear": 2025,
+   "previousYear": null,
+   "reportName": "2025 Impact Report",
+   "reportUrl": "https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Williams-Sonoma%2C%20Inc."
   },
   {
    "date": "2026-12-02",

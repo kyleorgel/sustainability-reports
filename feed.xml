@@ -20,7 +20,7 @@
     <summary>Bank of America now lists its 2026 report (previously 2025) - &quot;2026 Sustainability Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
   </entry>
   <entry>
-    <title>CMS Energy (CMS): 2025 Energy Sustainability Report (2026)</title>
+    <title>CMS Energy (CMS): 2026 Sustainability Report (2026)</title>
     <link href="https://s26.q4cdn.com/888045447/files/doc_downloads/2026/10/2026-CMS-Energy-Sustainability-Report_FINAL-For-Posting.pdf" rel="alternate"/>
     <link href="https://reports.orgel.us/?q=CMS%20Energy" rel="related" title="Listing on reports.orgel.us"/>
     <id>tag:reports.orgel.us,2026-12-05:new-report:CMS:2026</id>
@@ -28,7 +28,18 @@
     <published>2026-12-05T12:00:00Z</published>
     <category term="new-report"/>
     <category term="Utilities"/>
-    <summary>CMS Energy now lists its 2026 report (previously 2025) - &quot;2025 Energy Sustainability Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
+    <summary>CMS Energy now lists its 2026 report (previously 2025) - &quot;2026 Sustainability Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>Williams-Sonoma, Inc. (WSM): 2025 Impact Report (2025)</title>
+    <link href="https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Williams-Sonoma%2C%20Inc." rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-05:new-report:WSM:2025</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <published>2026-12-05T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Consumer Discretionary"/>
+    <summary>Williams-Sonoma, Inc. now lists its 2025 report - &quot;2025 Impact Report&quot;. Indexed 2026-12-05. The link goes to the company’s own disclosure page.</summary>
   </entry>
   <entry>
     <title>CenterPoint Energy (CNP): 2025 Data Center (2025)</title>
@@ -546,16 +557,5 @@
     <category term="new-report"/>
     <category term="Energy"/>
     <summary>Diamondback Energy now lists its 2026 report (previously 2025) - &quot;Corporate Sustainability Report&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>FirstEnergy (FE): 2026 Corporate Responsibility Report (2026)</title>
-    <link href="https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/2026-corporate-responsibility-report.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=FirstEnergy" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-10:new-report:FE:2026</id>
-    <updated>2026-10-10T12:00:00Z</updated>
-    <published>2026-10-10T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Utilities"/>
-    <summary>FirstEnergy now lists its 2026 report (previously 2025) - &quot;2026 Corporate Responsibility Report&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>
