@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:21:04.510Z",
+  "generatedAt": "2026-12-05T22:21:04.362Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,28 +191,28 @@
   ],
   "updates": [
     {
-      "company": "CenterPoint Energy",
-      "ticker": "CNP",
-      "report": "2025 Data Center",
-      "year": "2025",
-      "date": "2026-12-02",
-      "url": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf"
+      "company": "Bank of America",
+      "ticker": "BAC",
+      "report": "2026 Sustainability Report",
+      "year": "2026",
+      "date": "2026-12-05",
+      "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf"
     },
     {
-      "company": "MSCI Inc.",
-      "ticker": "MSCI",
-      "report": "2025 Emissions",
-      "year": "2025",
-      "date": "2026-12-02",
-      "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI%20Emissions%202019-2025%20PDF%201.pdf"
+      "company": "CMS Energy",
+      "ticker": "CMS",
+      "report": "2026 Sustainability Report",
+      "year": "2026",
+      "date": "2026-12-05",
+      "url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2026/10/2026-CMS-Energy-Sustainability-Report_FINAL-For-Posting.pdf"
     },
     {
-      "company": "Trimble Inc.",
-      "ticker": "TRMB",
-      "report": "2025 Sustainability Report",
+      "company": "Williams-Sonoma, Inc.",
+      "ticker": "WSM",
+      "report": "2025 Impact Report",
       "year": "2025",
-      "date": "2026-11-29",
-      "url": "https://s202.q4cdn.com/922416715/files/doc_presentations/2026/Nov/Trimble-2025-Sustainability-Report.pdf"
+      "date": "2026-12-05",
+      "url": "https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf"
     }
   ],
   "errors": []
