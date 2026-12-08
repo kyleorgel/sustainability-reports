@@ -183,6 +183,33 @@ test('company page: a company with nothing published says so and has no outside 
   assert.equal(text(/<h1>[^<]*<\/h1><p>([\s\S]*?)<\/p>/.exec(h)[1]), 'ORGEL has not found a published sustainability report from Reddit (RDDT).');
   assert.equal((h.match(/target="_blank"/g) || []).length, 0);
 });
+// Google files a page that says "not found" above an empty table as an error page ("Soft 404": Search Console,
+// 2026-12-03, the 13 company pages with nothing published). Kyle, 2026-12-08: keep them out of search engines.
+const NOINDEX = /<meta name="robots" content="noindex"\/>/, CANONICAL = /<link rel="canonical" href="https:\/\/reports\.orgel\.us\/company\/[a-z0-9-]+"\/>/;
+test('company page: with nothing published the page asks search engines not to list it', () => {
+  const h = B.companyPage(ROWS[3], CTX);
+  assert.match(h, NOINDEX);
+  assert.ok(!/rel="canonical"/.test(h), 'a page that is not to be listed names no address to list');
+  assert.ok(text(h).includes('ORGEL has not found a published sustainability report from Reddit (RDDT).'));     // the page itself is unchanged for a visitor
+});
+test('company page: with a report, or with only a sustainability page, the page is listed as before', () => {
+  for (const r of ROWS.slice(0, 3)) {
+    const h = B.companyPage(r, CTX);
+    assert.ok(!/name="robots"/.test(h), r.company);
+    assert.match(h, CANONICAL, r.company);
+  }
+});
+test('company page: a report name alone, or a link that is not http(s), is still nothing published', () => {
+  assert.match(B.companyPage({ ...ROWS[3], reportName: '2025 Impact Report' }, CTX), NOINDEX);
+  assert.match(B.companyPage({ ...ROWS[3], reportUrl: 'javascript:alert(1)', landingPageUrl: 'ftp://files.example/r.pdf' }, CTX), NOINDEX);
+});
+test('company page: the day a report or a sustainability page is on the index, the page is listed again', () => {
+  for (const add of [{ reportUrl: 'https://www.redditinc.com/impact-2026.pdf', reportName: '2026 Impact Report' }, { landingPageUrl: 'https://www.redditinc.com/impact' }]) {
+    const h = B.companyPage({ ...ROWS[3], ...add }, CTX);
+    assert.ok(!/name="robots"/.test(h), JSON.stringify(add));
+    assert.match(h, /<link rel="canonical" href="https:\/\/reports\.orgel\.us\/company\/reddit"\/>/);
+  }
+});
 test('company page: lists what changed on the index for this company, newest first', () => {
   const t = text(B.companyPage(ROWS[0], CTX));
   const a = t.indexOf('Nov 22, 2026'), b = t.indexOf('Sep 10, 2026');
@@ -304,17 +331,27 @@ test('new-reports page: no row of links at the bottom (Kyle, 2026-11-27); feed r
 });
 
 // ---------- sitemap, CSV, styles, the index page ----------
-test('sitemap lists the index, the data page, the new-reports page and every company, and no sector page', () => {
+test('sitemap lists the index, the data page, the new-reports page and every company with something published, and no sector page', () => {
   const x = B.sitemap(CTX, '2026-11-25');
   const locs = [...x.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.deepEqual(locs.slice(0, 3), ['https://reports.orgel.us/', 'https://reports.orgel.us/developers', 'https://reports.orgel.us/new']);
-  assert.equal(locs.length, 3 + 4);
+  assert.deepEqual(locs.slice(3), ['https://reports.orgel.us/company/apple', 'https://reports.orgel.us/company/coca-cola-company', 'https://reports.orgel.us/company/fair-isaac']);
   assert.ok(!locs.some(l => l.includes('/sector/')) && locs.includes('https://reports.orgel.us/company/eli-lilly') === false);
   assert.ok(locs.includes('https://reports.orgel.us/company/coca-cola-company'));
   assert.equal(new Set(locs).size, locs.length);
   assert.match(x, /<loc>https:\/\/reports\.orgel\.us\/company\/apple<\/loc><lastmod>2026-11-22<\/lastmod>/);
   assert.match(x, /<loc>https:\/\/reports\.orgel\.us\/<\/loc><lastmod>2026-11-25<\/lastmod>/);
   assert.ok(x.startsWith('<?xml version="1.0" encoding="UTF-8"?>'));
+});
+// A page that asks not to be listed is not offered for listing either (Kyle, 2026-12-08; see the company page's tests).
+test('sitemap: a company with nothing published is left out, and comes back with its first report or sustainability page', () => {
+  const locsOf = rows => [...B.sitemap(B.makeContext(rows, EVENTS), '2026-12-08').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  const REDDIT = 'https://reports.orgel.us/company/reddit';
+  assert.ok(!locsOf(ROWS).includes(REDDIT));
+  assert.ok(locsOf(ROWS.map(r => r.ticker === 'RDDT' ? { ...r, landingPageUrl: 'https://www.redditinc.com/impact' } : r)).includes(REDDIT));
+  assert.ok(locsOf(ROWS.map(r => r.ticker === 'RDDT' ? { ...r, reportUrl: 'https://www.redditinc.com/impact-2026.pdf' } : r)).includes(REDDIT));
+  assert.ok(!locsOf(ROWS.map(r => r.ticker === 'RDDT' ? { ...r, reportName: '2025 Impact Report' } : r)).includes(REDDIT));      // a name without a link is still nothing
+  assert.equal(locsOf(ROWS.map(r => ({ ...r, reportUrl: null, landingPageUrl: null }))).length, 3);                              // the three fixed pages are always there
 });
 // Bing (2025-07-31): lastmod "should reflect the true last modification time of the page content".
 // The index's rows change only when SR13 publishes new data, and SR13 writes meta.json only then.
@@ -366,6 +403,8 @@ const NOT_PUBLISHED = /^(\.|dist\/|test\/|node_modules\/|build\.mjs$|pages\.css$
 let OUT = null, SUMMARY = null;
 const built = () => { if (!OUT) { OUT = tmp('dist'); SUMMARY = B.build({ root: ROOT, out: OUT, now: new Date('2026-11-25T16:00:00Z') }); } return OUT; };
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
+// the companies the index has neither a report nor a sustainability page for
+const EMPTY = DATA.map(B.normalize).filter(r => !r.reportUrl && !r.landingPageUrl);
 
 test('build: reports a good build and how much it made', () => {
   built();
@@ -402,7 +441,7 @@ test('build: one page per company, the new-reports page, sitemap, csv and styles
   assert.equal(files.filter(f => /^sector\//.test(f)).length, 0);
   for (const f of ['new.html', 'sitemap.xml', 'data.csv', 'site.css', 'build.json', '404.html', 'llms.txt', 'index.html']) assert.ok(files.includes(f), f);
   assert.equal(fs.readFileSync(path.join(out, 'data.csv'), 'utf8').trimEnd().split('\n').length, DATA.length + 1);
-  assert.equal((fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8').match(/<loc>/g) || []).length, 3 + DATA.length);
+  assert.equal((fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8').match(/<loc>/g) || []).length, 3 + DATA.length - EMPTY.length);
   assert.ok(fs.readFileSync(path.join(out, 'site.css'), 'utf8').includes('.pg-main'));
 });
 test('build: the index page has every company in the table, linked, and keeps its own script', () => {
@@ -434,7 +473,7 @@ test('build: every built page is whole, says nothing unfinished, and its structu
     assert.ok(h.startsWith('<!DOCTYPE html>') && h.trimEnd().endsWith('</html>'), f);
     assert.ok(!/undefined|\bnull\b|NaN|\[object/.test(text(h)), f + ': ' + (text(h).match(/.{40}(undefined|\bnull\b|NaN|\[object).{40}/) || [''])[0]);
     assert.equal((h.match(/<h1>/g) || []).length, 1, f);
-    if (f !== '404.html') { assert.ok(ld(h).length >= 1, f); assert.match(h, /<link rel="canonical" href="https:\/\/reports\.orgel\.us\/[^"]*"\/>/); }
+    if (f !== '404.html') { assert.ok(ld(h).length >= 1, f); assert.ok(/<link rel="canonical" href="https:\/\/reports\.orgel\.us\/[^"]*"\/>/.test(h) !== /<meta name="robots" content="noindex"\/>/.test(h), f + ': an address to list, or the request not to list it - one of the two'); }
   }
 });
 test('build: each company page says what the index says about that company', () => {
@@ -447,6 +486,30 @@ test('build: each company page says what the index says about that company', () 
     if (r.landingPageUrl) assert.ok(h.includes('href="' + B.esc(r.landingPageUrl) + '"'), r.company + ': landing link');
     assert.ok(!/\bStatus\b/.test(t), r.company + ': no status on the page');
   }
+});
+test('build: the pages of companies with nothing published are not offered to search engines; every other company page is', () => {
+  const out = built(), rows = DATA.map(B.normalize), ctx = B.makeContext(rows, []);
+  const sm = new Set([...fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]));
+  const index = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
+  assert.ok(EMPTY.length >= 1 && EMPTY.length < 60, 'companies with nothing published in data.json: ' + EMPTY.length);      // the check below has something to check
+  let listed = 0, unlisted = 0;
+  for (const r of rows) {
+    const slug = ctx.slugs.get(r.ticker), url = 'https://reports.orgel.us/company/' + slug;
+    const h = fs.readFileSync(path.join(out, 'company', slug + '.html'), 'utf8');       // the page is always built
+    assert.ok(index.includes('href="/company/' + slug + '"'), r.company + ': still linked from the index');
+    if (r.reportUrl || r.landingPageUrl) {
+      listed++;
+      assert.ok(sm.has(url), r.company + ': in the sitemap');
+      assert.ok(!/name="robots"/.test(h), r.company + ': no noindex');
+      assert.ok(h.includes('<link rel="canonical" href="' + url + '"/>'), r.company + ': canonical');
+    } else {
+      unlisted++;
+      assert.ok(!sm.has(url), r.company + ': not in the sitemap');
+      assert.match(h, /<meta name="robots" content="noindex"\/>/, r.company);
+      assert.ok(text(h).includes('ORGEL has not found a published sustainability report from'), r.company);
+    }
+  }
+  assert.equal(unlisted, EMPTY.length); assert.equal(listed + unlisted, DATA.length); assert.equal(sm.size, 3 + listed);
 });
 test('build: the 404 page is a real "not found" page with a way back', () => {
   const h = fs.readFileSync(path.join(built(), '404.html'), 'utf8');
