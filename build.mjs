@@ -178,6 +178,12 @@ function shell(p) {
     + '</body>\n</html>\n';
 }
 const outLink = (url, label, cls) => '<a' + (cls ? ' class="' + cls + '"' : '') + ' href="' + esc(url) + '" target="_blank" rel="noopener">' + label + '</a>';
+// A company the index has neither a report link nor a sustainability page for. Its page says only that
+// ORGEL has not found a report, and Google files such a page as an error page ("Soft 404": Search Console,
+// 2026-12-03, 13 such pages). So the page stays for visitors but asks search engines not to list it, and
+// the sitemap leaves it out (Kyle, 2026-12-08). Both end by themselves at the first build after the index
+// has a report or a sustainability page for the company.
+const nothingPublished = r => !httpOnly(r.reportUrl) && !httpOnly(r.landingPageUrl);
 
 // ---------- a company's own page ----------
 // Laid out as Kyle asked on 2026-11-26: one plain sentence, the report's name is the link to the
@@ -232,7 +238,7 @@ export function companyPage(r, ctx) {
   if (hist.length) page.dateModified = String(hist[0].date).slice(0, 10);
   const trail = [{ name: 'Sustainability Report Index', item: SITE + '/' }].concat(sectorLink ? [{ name: sector, item: SITE + sectorLink }] : [], [{ name: name }]);
   const crumbs = { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) };
-  return shell({ title, description, path, h1: name + ' Sustainability Report', lead, body, signup: ctx.signup,
+  return shell({ title, description, path, h1: name + ' Sustainability Report', lead, body, signup: ctx.signup, noindex: nothingPublished(r),
     crumbs: '<a href="/">Report Index</a>' + (sectorLink ? ' <span>\u203a</span> <a href="' + esc(sectorLink) + '">' + esc(sector) + '</a>' : ''),
     jsonld: { '@context': 'https://schema.org', '@graph': [crumbs, page] } });
 }
@@ -273,7 +279,7 @@ export function sitemap(ctx, today) {
   const u = (p, lastmod) => '  <url><loc>' + esc(SITE + p) + '</loc>' + (lastmod ? '<lastmod>' + esc(lastmod) + '</lastmod>' : '') + '</url>';
   const newest = ctx.events.length ? String(ctx.events[0].date).slice(0, 10) : today;
   const lines = [u('/', ctx.dataUpdated || today), u('/developers'), u('/new', newest)];
-  ctx.rows.slice().sort(byName).forEach(r => { const h = ctx.byTicker.get(r.ticker); lines.push(u(ctx.pathOf(r), h ? String(h[0].date).slice(0, 10) : '')); });
+  ctx.rows.filter(r => !nothingPublished(r)).sort(byName).forEach(r => { const h = ctx.byTicker.get(r.ticker); lines.push(u(ctx.pathOf(r), h ? String(h[0].date).slice(0, 10) : '')); });
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + lines.join('\n') + '\n</urlset>\n';
 }
 const CSV_COLS = [['company', 'Company'], ['ticker', 'Ticker'], ['sector', 'Sector'], ['reportName', 'Report Name'], ['reportYear', 'Report Year'], ['status', 'Status'], ['reportUrl', 'Report URL'], ['landingPageUrl', 'Landing Page URL']];
