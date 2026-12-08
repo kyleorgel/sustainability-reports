@@ -5,9 +5,27 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-08T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Rocket Companies (RKT) added to the index</title>
+    <link href="https://reports.orgel.us/?q=Rocket%20Companies" rel="alternate"/>
+    <id>tag:reports.orgel.us,2026-12-08:company-added:RKT</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <category term="company-added"/>
+    <summary>Rocket Companies joined the S&amp;P 500 index and was added to the report index on 2026-12-08.</summary>
+  </entry>
+  <entry>
+    <title>SharkNinja (SN) added to the index</title>
+    <link href="https://reports.orgel.us/?q=SharkNinja" rel="alternate"/>
+    <id>tag:reports.orgel.us,2026-12-08:company-added:SN</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <published>2026-12-08T12:00:00Z</published>
+    <category term="company-added"/>
+    <summary>SharkNinja joined the S&amp;P 500 index and was added to the report index on 2026-12-08.</summary>
+  </entry>
   <entry>
     <title>Bank of America (BAC): 2026 Sustainability Report (2026)</title>
     <link href="https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf" rel="alternate"/>
@@ -535,27 +553,5 @@
     <category term="new-report"/>
     <category term="Consumer Discretionary"/>
     <summary>TJX Companies now lists its 2026 report (previously 2025) - &quot;2026 Global Corporate Responsibility Report&quot;. Indexed 2026-10-17. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>BNY Mellon (BNY): 2025 TCFD Report (2025)</title>
-    <link href="https://www.bny.com/assets/corporate/documents/pdf/2025-bny-sustainability-report.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=BNY%20Mellon" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-14:new-report:BNY:2025</id>
-    <updated>2026-10-14T12:00:00Z</updated>
-    <published>2026-10-14T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Financials"/>
-    <summary>BNY Mellon now lists its 2025 report (previously 2024) - &quot;2025 TCFD Report&quot;. Indexed 2026-10-14. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Diamondback Energy (FANG): Corporate Sustainability Report (2026)</title>
-    <link href="https://issuu.com/diamondback/docs/2026_corporate_sustainability_report?fr=sOTU3ZjkzMjUyMzc" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Diamondback%20Energy" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-10:new-report:FANG:2026</id>
-    <updated>2026-10-10T12:00:00Z</updated>
-    <published>2026-10-10T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Energy"/>
-    <summary>Diamondback Energy now lists its 2026 report (previously 2025) - &quot;Corporate Sustainability Report&quot;. Indexed 2026-10-10. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>

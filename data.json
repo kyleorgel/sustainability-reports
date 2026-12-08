@@ -140,7 +140,7 @@
    "Report Year": "2025",
    "Report URL": "https://s26.q4cdn.com/656283129/files/doc_governance/2025/dec/Airbnb-2025-Sustainability-Update.pdf",
    "Landing Page URL": "https://investors.airbnb.com/governance/default.aspx#sustainability",
-   "Status": ""
+   "Status": "Candidate Pending Review"
   }
  },
  {
@@ -1832,7 +1832,7 @@
    "Report Year": "2025",
    "Report URL": "https://go2.digitalrealty.com/rs/087-YZJ-646/images/Report_Digital_Realty_2605_Impact_Report.pdf",
    "Landing Page URL": "https://www.digitalrealty.com/resources/reports/impact-report",
-   "Status": ""
+   "Status": "Candidate Pending Review"
   }
  },
  {
@@ -4160,7 +4160,7 @@
    "Report Year": "2025",
    "Report URL": "https://cdn.northropgrumman.com/-/media/Project/Northrop-Grumman/ngc/who-we-are/Sustainability/2025-Sustainability-Report.pdf",
    "Landing Page URL": "https://www.northropgrumman.com/corporate-responsibility/sustainability-reports",
-   "Status": ""
+   "Status": "Candidate Pending Review"
   }
  },
  {
@@ -4837,6 +4837,18 @@
  },
  {
   "fields": {
+   "Company Name": "Rocket Companies",
+   "Ticker": "RKT",
+   "Sector / Industry": "",
+   "Report Name": "",
+   "Report Year": "",
+   "Report URL": "",
+   "Landing Page URL": "",
+   "Status": "Needs Manual Check"
+  }
+ },
+ {
+  "fields": {
    "Company Name": "Rockwell Automation",
    "Ticker": "ROK",
    "Sector / Industry": "Industrials",
@@ -5001,6 +5013,18 @@
    "Report URL": "https://www.servicenow.com/standard/other-documents/servicenow-corporate-sustainability-report-2026.html",
    "Landing Page URL": "https://www.servicenow.com/company/global-impact/sustainability.html#sustainable-ai",
    "Status": ""
+  }
+ },
+ {
+  "fields": {
+   "Company Name": "SharkNinja",
+   "Ticker": "SN",
+   "Sector / Industry": "",
+   "Report Name": "",
+   "Report Year": "",
+   "Report URL": "",
+   "Landing Page URL": "",
+   "Status": "Needs Manual Check"
   }
  },
  {
