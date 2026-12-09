@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-09T05:00:09.916Z",
- "count": 105,
+ "updatedAt": "2026-12-09T11:00:09.327Z",
+ "count": 107,
  "events": [
   {
    "date": "2026-12-09",
@@ -16,6 +16,18 @@
    "reportName": "2026 Sustainability Report",
    "reportUrl": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6",
    "indexUrl": "https://reports.orgel.us/?q=Casey's"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new-report",
+   "company": "Clorox",
+   "ticker": "CLX",
+   "sector": "Consumer Staples",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Integrated Annual Report",
+   "reportUrl": "https://s204.q4cdn.com/178752512/files/doc_financials/2026/ar/The-Clorox-Company-FY26-Integrated-Annual-Report.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Clorox"
   },
   {
    "date": "2026-12-09",
@@ -40,6 +52,18 @@
    "reportName": "2025 ESG Report",
    "reportUrl": "https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf",
    "indexUrl": "https://reports.orgel.us/?q=SharkNinja"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new-report",
+   "company": "Veeva Systems",
+   "ticker": "VEEV",
+   "sector": "Health Care",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 GHG Emissions Data",
+   "reportUrl": "",
+   "indexUrl": "https://reports.orgel.us/?q=Veeva%20Systems"
   },
   {
    "date": "2026-12-08",
