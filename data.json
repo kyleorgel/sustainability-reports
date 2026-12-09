@@ -1072,8 +1072,8 @@
    "Company Name": "Casey's",
    "Ticker": "CASY",
    "Sector / Industry": "Consumer Staples",
-   "Report Name": "2025 Sustainability Report",
-   "Report Year": "2025",
+   "Report Name": "2026 Sustainability Report",
+   "Report Year": "2026",
    "Report URL": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6",
    "Landing Page URL": "https://investor.caseys.com/sustainability",
    "Status": "Candidate Pending Review"
@@ -2572,7 +2572,7 @@
    "Company Name": "Gartner",
    "Ticker": "IT",
    "Sector / Industry": "Information Technology",
-   "Report Name": "Corporate Responsibility Report 2025",
+   "Report Name": "2025 Corporate Responsibility Report",
    "Report Year": "2025",
    "Report URL": "https://emt.gartnerweb.com/ngw/globalassets/en/about/documents/corporate-responsibility-report-2025.pdf?_gl=1*87sqku*_gcl_au*MTUwMzExNzc1MC4xNzgzNDY5ODgy*_ga*MTc0NjcyMjE4MS4xNzgzNDY5ODgx*_ga_R1W5CE5FEV*czE3ODM0Njk4ODAkbzEkZzAkdDE3ODM0Njk4ODEkajU5JGwwJGgw",
    "Landing Page URL": "https://www.gartner.com/en/about/corporate-responsibility",
@@ -4839,11 +4839,11 @@
   "fields": {
    "Company Name": "Rocket Companies",
    "Ticker": "RKT",
-   "Sector / Industry": "",
-   "Report Name": "",
-   "Report Year": "",
-   "Report URL": "",
-   "Landing Page URL": "",
+   "Sector / Industry": "Financials",
+   "Report Name": "2023 ESG Report",
+   "Report Year": "2023",
+   "Report URL": "https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf",
+   "Landing Page URL": "https://www.rocketcompanies.com/social-impact/",
    "Status": "Needs Manual Check"
   }
  },
@@ -5019,11 +5019,11 @@
   "fields": {
    "Company Name": "SharkNinja",
    "Ticker": "SN",
-   "Sector / Industry": "",
-   "Report Name": "",
-   "Report Year": "",
-   "Report URL": "",
-   "Landing Page URL": "",
+   "Sector / Industry": "Consumer Discretionary",
+   "Report Name": "2025 ESG Report",
+   "Report Year": "2025",
+   "Report URL": "https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf",
+   "Landing Page URL": "https://www.sharkninja.ca/commitments.html",
    "Status": "Needs Manual Check"
   }
  },

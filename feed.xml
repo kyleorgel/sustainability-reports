@@ -5,9 +5,42 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-08T12:00:00Z</updated>
+  <updated>2026-12-09T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Casey's (CASY): 2026 Sustainability Report (2026)</title>
+    <link href="https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Casey's" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-09:new-report:CASY:2026</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <published>2026-12-09T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Consumer Staples"/>
+    <summary>Casey's now lists its 2026 report (previously 2025) - &quot;2026 Sustainability Report&quot;. Indexed 2026-12-09. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>Rocket Companies (RKT): 2023 ESG Report (2023)</title>
+    <link href="https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Rocket%20Companies" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-09:new-report:RKT:2023</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <published>2026-12-09T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Financials"/>
+    <summary>Rocket Companies now lists its 2023 report - &quot;2023 ESG Report&quot;. Indexed 2026-12-09. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>SharkNinja (SN): 2025 ESG Report (2025)</title>
+    <link href="https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=SharkNinja" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-09:new-report:SN:2025</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <published>2026-12-09T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Consumer Discretionary"/>
+    <summary>SharkNinja now lists its 2025 report - &quot;2025 ESG Report&quot;. Indexed 2026-12-09. The link goes to the company’s own disclosure page.</summary>
+  </entry>
   <entry>
     <title>Rocket Companies (RKT) added to the index</title>
     <link href="https://reports.orgel.us/?q=Rocket%20Companies" rel="alternate"/>
@@ -520,38 +553,5 @@
     <category term="new-report"/>
     <category term="Real Estate"/>
     <summary>Crown Castle now lists its 2025 report (previously 2024) - &quot;2025 Sustainability Report&quot;. Indexed 2026-10-17. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Hormel Foods (HRL): 2025 Global Impact Report (2025)</title>
-    <link href="https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2025-Global-Impact-Report.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Hormel%20Foods" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-17:new-report:HRL:2025</id>
-    <updated>2026-10-17T12:00:00Z</updated>
-    <published>2026-10-17T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Consumer Staples"/>
-    <summary>Hormel Foods now lists its 2025 report (previously 2024) - &quot;2025 Global Impact Report&quot;. Indexed 2026-10-17. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>JPMorgan Chase (JPM): Sustainability Report 2025 (2025)</title>
-    <link href="https://www.jpmorganchase.com/content/dam/jpmorganchase/documents/about/jpmc-sustainability-report-2025.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=JPMorgan%20Chase" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-17:new-report:JPM:2025</id>
-    <updated>2026-10-17T12:00:00Z</updated>
-    <published>2026-10-17T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Financials"/>
-    <summary>JPMorgan Chase now lists its 2025 report (previously 2024) - &quot;Sustainability Report 2025&quot;. Indexed 2026-10-17. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>TJX Companies (TJX): 2026 Global Corporate Responsibility Report (2026)</title>
-    <link href="https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=TJX%20Companies" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-10-17:new-report:TJX:2026</id>
-    <updated>2026-10-17T12:00:00Z</updated>
-    <published>2026-10-17T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Consumer Discretionary"/>
-    <summary>TJX Companies now lists its 2026 report (previously 2025) - &quot;2026 Global Corporate Responsibility Report&quot;. Indexed 2026-10-17. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>

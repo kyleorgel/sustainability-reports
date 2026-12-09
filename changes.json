@@ -2,9 +2,45 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-08T13:00:11.314Z",
- "count": 102,
+ "updatedAt": "2026-12-09T00:00:11.022Z",
+ "count": 105,
  "events": [
+  {
+   "date": "2026-12-09",
+   "type": "new-report",
+   "company": "Casey's",
+   "ticker": "CASY",
+   "sector": "Consumer Staples",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Sustainability Report",
+   "reportUrl": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6",
+   "indexUrl": "https://reports.orgel.us/?q=Casey's"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new-report",
+   "company": "Rocket Companies",
+   "ticker": "RKT",
+   "sector": "Financials",
+   "reportYear": 2023,
+   "previousYear": null,
+   "reportName": "2023 ESG Report",
+   "reportUrl": "https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Rocket%20Companies"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "new-report",
+   "company": "SharkNinja",
+   "ticker": "SN",
+   "sector": "Consumer Discretionary",
+   "reportYear": 2025,
+   "previousYear": null,
+   "reportName": "2025 ESG Report",
+   "reportUrl": "https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=SharkNinja"
+  },
   {
    "date": "2026-12-08",
    "type": "company-added",
