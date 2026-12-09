@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:21:04.701Z",
+  "generatedAt": "2026-12-09T02:21:03.041Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,28 +191,28 @@
   ],
   "updates": [
     {
-      "company": "Bank of America",
-      "ticker": "BAC",
+      "company": "Casey's",
+      "ticker": "CASY",
       "report": "2026 Sustainability Report",
       "year": "2026",
-      "date": "2026-12-05",
-      "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf"
+      "date": "2026-12-09",
+      "url": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6"
     },
     {
-      "company": "CMS Energy",
-      "ticker": "CMS",
-      "report": "2026 Sustainability Report",
-      "year": "2026",
-      "date": "2026-12-05",
-      "url": "https://s26.q4cdn.com/888045447/files/doc_downloads/2026/10/2026-CMS-Energy-Sustainability-Report_FINAL-For-Posting.pdf"
+      "company": "Rocket Companies",
+      "ticker": "RKT",
+      "report": "2023 ESG Report",
+      "year": "2023",
+      "date": "2026-12-09",
+      "url": "https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf"
     },
     {
-      "company": "Williams-Sonoma, Inc.",
-      "ticker": "WSM",
-      "report": "2025 Impact Report",
+      "company": "SharkNinja",
+      "ticker": "SN",
+      "report": "2025 ESG Report",
       "year": "2025",
-      "date": "2026-12-05",
-      "url": "https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf"
+      "date": "2026-12-09",
+      "url": "https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf"
     }
   ],
   "errors": []
