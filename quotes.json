@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:21:03.041Z",
+  "generatedAt": "2026-12-09T14:21:04.917Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -104,29 +104,29 @@
     {
       "key": "eia:carbonfree-share",
       "label": "Carbon-Free Share of US Power",
-      "value": 44,
+      "value": 40,
       "unit": "%",
       "prefix": "",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "decimals": 0,
-      "change": -1,
+      "change": -2,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 0,
       "changeLabel": "wk",
-      "changeBasis": "vs the same 24 hours a week earlier (45%)",
+      "changeBasis": "vs the same 24 hours a week earlier (42%)",
       "source": "EIA Hourly Electric Grid Monitor (24h average)",
       "manual": false
     },
     {
       "key": "eia:carbonfree-share-tx",
       "label": "Carbon-Free Share of Texas Power",
-      "value": 42,
+      "value": 25,
       "unit": "%",
       "prefix": "",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "decimals": 0,
-      "change": -15,
+      "change": -32,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 0,
@@ -199,20 +199,20 @@
       "url": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6"
     },
     {
+      "company": "Clorox",
+      "ticker": "CLX",
+      "report": "2026 Integrated Annual Report",
+      "year": "2026",
+      "date": "2026-12-09",
+      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2026/ar/The-Clorox-Company-FY26-Integrated-Annual-Report.pdf"
+    },
+    {
       "company": "Rocket Companies",
       "ticker": "RKT",
       "report": "2023 ESG Report",
       "year": "2023",
       "date": "2026-12-09",
       "url": "https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf"
-    },
-    {
-      "company": "SharkNinja",
-      "ticker": "SN",
-      "report": "2025 ESG Report",
-      "year": "2025",
-      "date": "2026-12-09",
-      "url": "https://assets.sharkninja.com/image/upload/v1778087661/storefront/Footer/SharkNinja_2025_ESG_Report_Final.pdf"
     }
   ],
   "errors": []
