@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:21:04.917Z",
+  "generatedAt": "2026-12-09T18:21:04.454Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -156,19 +156,19 @@
     {
       "key": "nasa:gistemp-global-monthly",
       "label": "Global Temperature",
-      "value": 1.55,
+      "value": 1.72,
       "unit": "°C vs 1951–80",
       "prefix": "+",
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "decimals": 2,
-      "change": 0.36,
+      "change": 0.51,
       "changePct": null,
       "changeFmt": "abs",
       "changeUnit": "°C",
       "changeDecimals": 2,
       "changeLabel": "y/y",
-      "changeBasis": "vs October 2025 (+1.19 °C)",
-      "source": "NASA GISTEMP v4 global monthly anomaly, October 2026, relative to the 1951–1980 average",
+      "changeBasis": "vs November 2025 (+1.21 °C)",
+      "source": "NASA GISTEMP v4 global monthly anomaly, November 2026, relative to the 1951–1980 average",
       "manual": false
     },
     {
