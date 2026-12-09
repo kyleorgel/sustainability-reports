@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:21:04.454Z",
+  "generatedAt": "2026-12-09T22:21:04.461Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -34,28 +34,28 @@
     {
       "key": "DCOILWTICO",
       "label": "WTI Crude (Cushing)",
-      "value": 86.72,
+      "value": 84.21,
       "unit": "",
       "prefix": "$",
-      "asOf": "2026-12-01",
-      "change": 4.48,
-      "changePct": 5.45,
+      "asOf": "2026-12-08",
+      "change": -2.51,
+      "changePct": -2.89,
       "changeLabel": "wk",
-      "changeBasis": "vs 2026-11-24 (a week earlier, $82.24)",
+      "changeBasis": "vs 2026-12-01 (a week earlier, $86.72)",
       "source": "EIA via FRED",
       "manual": false
     },
     {
       "key": "DHHNGSP",
       "label": "Henry Hub Natural Gas",
-      "value": 3.14,
+      "value": 3.09,
       "unit": "",
       "prefix": "$",
-      "asOf": "2026-12-01",
-      "change": -0.16,
-      "changePct": -4.85,
+      "asOf": "2026-12-08",
+      "change": -0.05,
+      "changePct": -1.59,
       "changeLabel": "wk",
-      "changeBasis": "vs 2026-11-24 (a week earlier, $3.30)",
+      "changeBasis": "vs 2026-12-01 (a week earlier, $3.14)",
       "source": "EIA via FRED",
       "manual": false
     },
