@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:21:04.461Z",
+  "generatedAt": "2026-12-10T02:21:04.076Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -90,15 +90,15 @@
     {
       "key": "manual:Washington Carbon",
       "label": "Washington Carbon",
-      "value": 39.5,
+      "value": 34.87,
       "unit": "$/tonne",
       "prefix": "$",
-      "asOf": "2026-09-02",
-      "change": -25.06,
-      "changePct": -38.82,
+      "asOf": "2026-12-02",
+      "change": -4.63,
+      "changePct": -11.72,
       "changeLabel": "vs prior auction",
-      "changeBasis": "vs WA Ecology Auction 14 ($64.56)",
-      "source": "WA Ecology Auction 15",
+      "changeBasis": "vs WA Ecology Auction 15 ($39.50)",
+      "source": "WA Ecology Auction 16",
       "manual": true
     },
     {
