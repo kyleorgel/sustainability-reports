@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:21:05.563Z",
+  "generatedAt": "2026-12-14T06:21:03.838Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,28 +191,28 @@
   ],
   "updates": [
     {
-      "company": "Casey's",
-      "ticker": "CASY",
-      "report": "2026 Sustainability Report",
+      "company": "Goldman Sachs",
+      "ticker": "GS",
+      "report": "Sustainability Report",
       "year": "2026",
-      "date": "2026-12-09",
-      "url": "https://investor.caseys.com/static-files/00936552-1f25-433c-aafc-b7b95627a8a6"
+      "date": "2026-12-14",
+      "url": "https://www.goldmansachs.com/our-firm/sustainable-finance/documents/Sustainability-Report-December-2026.pdf"
     },
     {
-      "company": "Clorox",
-      "ticker": "CLX",
-      "report": "2026 Integrated Annual Report",
-      "year": "2026",
-      "date": "2026-12-09",
-      "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2026/ar/The-Clorox-Company-FY26-Integrated-Annual-Report.pdf"
+      "company": "MGM Resorts",
+      "ticker": "MGM",
+      "report": "2025 Impact Report",
+      "year": "2025",
+      "date": "2026-12-14",
+      "url": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/blt852b25d0a0c946a8/mgmri-impact-report-2025.pdf"
     },
     {
-      "company": "Rocket Companies",
-      "ticker": "RKT",
-      "report": "2023 ESG Report",
-      "year": "2023",
-      "date": "2026-12-09",
-      "url": "https://www.rocketcompanies.com/wp-content/uploads/2024/06/2023-ESGReport-Final.pdf"
+      "company": "Nordson Corporation",
+      "ticker": "NDSN",
+      "report": "2026 Corporate Responsibility Update",
+      "year": "2026",
+      "date": "2026-12-14",
+      "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/782875877de2430f89f68605cd5acc8d?v=5ebac871"
     }
   ],
   "errors": []
