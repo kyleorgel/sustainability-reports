@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:21:13.075Z",
+  "generatedAt": "2026-12-16T14:21:19.621Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -104,17 +104,17 @@
     {
       "key": "eia:carbonfree-share",
       "label": "Carbon-Free Share of US Power",
-      "value": 42,
+      "value": 40,
       "unit": "%",
       "prefix": "",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "decimals": 0,
-      "change": -2,
+      "change": 0,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 0,
       "changeLabel": "wk",
-      "changeBasis": "vs the same 24 hours a week earlier (44%)",
+      "changeBasis": "vs the same 24 hours a week earlier (40%)",
       "source": "EIA Hourly Electric Grid Monitor (24h average)",
       "manual": false
     },
@@ -124,14 +124,14 @@
       "value": 46,
       "unit": "%",
       "prefix": "",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "decimals": 0,
-      "change": 4,
+      "change": 21,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 0,
       "changeLabel": "wk",
-      "changeBasis": "vs the same 24 hours a week earlier (42%)",
+      "changeBasis": "vs the same 24 hours a week earlier (25%)",
       "source": "EIA Hourly Electric Grid Monitor (ERCOT) (24h average)",
       "manual": false
     },
