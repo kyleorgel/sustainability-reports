@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:21:13.225Z",
+  "generatedAt": "2026-12-17T18:21:09.116Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -174,18 +174,18 @@
     {
       "key": "cox:ev-share-us-monthly",
       "label": "EV Share of US Auto Sales",
-      "value": 6.2,
+      "value": 6.3,
       "unit": "%",
       "prefix": "",
-      "asOf": "2026-10-31",
+      "asOf": "2026-11-30",
       "decimals": 1,
-      "change": -0.3,
+      "change": 0.1,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 1,
       "changeLabel": "m/m",
-      "changeBasis": "vs September 2026 (6.5%)",
-      "source": "Cox Automotive EV Market Monitor, October 2026 (share of US new-vehicle sales, Cox Automotive estimate)",
+      "changeBasis": "vs October 2026 (6.2%)",
+      "source": "Cox Automotive EV Market Monitor, November 2026 (share of US new-vehicle sales, Cox Automotive estimate)",
       "manual": false
     }
   ],
