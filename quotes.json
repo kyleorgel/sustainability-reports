@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:21:03.905Z",
+  "generatedAt": "2026-12-19T14:21:01.332Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -138,19 +138,19 @@
     {
       "key": "noaa:co2-mlo-weekly",
       "label": "Atmospheric CO₂",
-      "value": 430.05,
+      "value": 430.64,
       "unit": "ppm",
       "prefix": "",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-13",
       "decimals": 1,
-      "change": 2.78,
-      "changePct": 0.65,
+      "change": 3.44,
+      "changePct": 0.81,
       "changeFmt": "abs",
       "changeUnit": "ppm",
       "changeDecimals": 1,
       "changeLabel": "y/y",
-      "changeBasis": "vs the same week a year earlier (427.27 ppm)",
-      "source": "NOAA GML Mauna Loa weekly mean (week of 2026-12-06)",
+      "changeBasis": "vs the same week a year earlier (427.20 ppm)",
+      "source": "NOAA GML Mauna Loa weekly mean (week of 2026-12-13)",
       "manual": false
     },
     {
