@@ -725,3 +725,21 @@ test('no page or summary file says a report is on the company’s own website', 
   }
   assert.ok(text(B.newPage(CTX)).includes('Each one was traced to the company’s own disclosure page and confirmed by a person before it was listed.'));
 });
+
+// ---------- Kyle's own visits (Kyle, 2026-12-19: "remove me from the counts") ----------
+// SR19 counts every page of the index site, so every counted page carries the guard from index.html.
+test('every counted page carries the owner-visits guard from index.html, exactly once', () => {
+  const out = built(), guard = B.ownerGuard(INDEX_SRC);
+  for (const f of ['index.html', 'new.html', '404.html', 'developers.html', 'company/3m.html']) {
+    const t = fs.readFileSync(path.join(out, f), 'utf8');
+    assert.equal(t.split(guard).length - 1, 1, f);
+    assert.ok(t.indexOf(guard) < t.indexOf('</head>'), f);
+  }
+  for (const f of ['ticker.html', 'hold.html']) assert.ok(!fs.readFileSync(path.join(out, f), 'utf8').includes("var K='orgel-owner'"), f);
+});
+test('addGuard puts the guard right after the charset line and never twice', () => {
+  const g = '  <!-- Owner visits: x -->\n  <script>(function(){var K=\'orgel-owner\'})();</script>\n';
+  const once = B.addGuard('<head>\n  <meta charset="UTF-8"/>\n  <title>t</title>', g);
+  assert.equal(once, '<head>\n  <meta charset="UTF-8"/>\n' + g + '  <title>t</title>');
+  assert.equal(B.addGuard(once, g), once);
+});
