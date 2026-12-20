@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-20T17:00:09.559Z",
- "count": 118,
+ "updatedAt": "2026-12-20T18:00:08.938Z",
+ "count": 119,
  "events": [
   {
    "date": "2026-12-20",
@@ -64,6 +64,18 @@
    "reportName": "Corporate Responsibility Fact Sheet 2026",
    "reportUrl": "https://www.steris.com/-/media/documents/pdfs/sustainability/corporate-responsibility-fact-sheet-2026.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Steris"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "new-report",
+   "company": "Tapestry, Inc.",
+   "ticker": "TPR",
+   "sector": "Consumer Discretionary",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "Corporate Responsibility Report FY2026",
+   "reportUrl": "https://assets.tapestry.com/tapestrycorp/assets/docs/2026/Tapestry_AR26_FINAL.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Tapestry%2C%20Inc."
   },
   {
    "date": "2026-12-14",
