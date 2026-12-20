@@ -149,6 +149,22 @@ export function signupBox(indexHtml) {
   return { box: box[1].trim(), script: script[0] };
 }
 
+// The owner-visits guard at the top of index.html (Kyle, 2026-12-19: "remove me from the counts"). Every
+// page that Cloudflare Web Analytics counts gets the same two lines, copied at each build, so a browser
+// marked with ?owner=me is left out on every page, not only the index. ticker.html and hold.html are not
+// counted (SR19 leaves them out), so they are left as they are. developers.html is hand-written and has
+// the two lines in the repository itself (the build copies repository files unchanged).
+export function ownerGuard(indexHtml) {
+  const m = /[ \t]*<!-- Owner visits:[^\n]*\n[ \t]*<script>\(function\(\)\{var K='orgel-owner'[^\n]*<\/script>\n/.exec(indexHtml);
+  if (!m) throw new Error('index.html: the owner-visits guard (<!-- Owner visits: ... --> and its script) was not found, so the other pages count Kyle\'s own visits');
+  return m[0];
+}
+export function addGuard(html, guard) {
+  if (!guard || html.includes("var K='orgel-owner'")) return html;
+  const m = /<meta charset="UTF-8"\s*\/>\n/i.exec(html);
+  return m ? html.slice(0, m.index + m[0].length) + guard + html.slice(m.index + m[0].length) : html;
+}
+
 // The frame of a page: the same header as the index, a title band, the page's own part.
 // No footer (Kyle, 2026-11-26): the index page has none either, and the terms are on /developers.
 function shell(p) {
@@ -349,6 +365,8 @@ export function build({ root, out, now = new Date() }) {
     // SR13 writes meta.json only when it publishes new data, so its date is when the index's rows last changed.
     try { const d = String(JSON.parse(read('meta.json')).updatedAt || '').slice(0, 10); if (/^\d{4}-\d{2}-\d{2}$/.test(d)) ctx.dataUpdated = d; } catch (e) { /* no meta.json: the sitemap dates the index with the build day */ }
     try { ctx.signup = signupBox(indexHtml); } catch (e) { summary.problems.push(e.message); }
+    let guard = '';
+    try { guard = ownerGuard(indexHtml); } catch (e) { summary.problems.push(e.message); }
     // Everything is worked out before anything is written, so a failure leaves the plain copy whole.
     const files = new Map();
     files.set('index.html', indexPage(indexHtml, records, ctx));
@@ -361,6 +379,7 @@ export function build({ root, out, now = new Date() }) {
     files.set('404.html', notFoundPage(ctx));
     files.set('sitemap.xml', sitemap(ctx, now.toISOString().slice(0, 10)));
     files.set('data.csv', csv(rows));
+    for (const [f, t] of files) if (f.endsWith('.html') && f !== 'index.html') files.set(f, addGuard(t, guard));
     for (const [f, text] of files) { const to = path.join(outAbs, f); fs.mkdirSync(path.dirname(to), { recursive: true }); fs.writeFileSync(to, text, 'utf8'); }
     summary.companies = rows.length;
     summary.ok = true;
