@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:21:01.671Z",
+  "generatedAt": "2026-12-20T18:21:02.644Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -191,6 +191,54 @@
   ],
   "updates": [
     {
+      "company": "Accenture",
+      "ticker": "ACN",
+      "report": "Value Report 2026",
+      "year": "2026",
+      "date": "2026-12-20",
+      "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Value-Report-2026.pdf#zoom=40"
+    },
+    {
+      "company": "Capital One",
+      "ticker": "COF",
+      "report": "2025 Climate Report",
+      "year": "2025",
+      "date": "2026-12-20",
+      "url": "https://ecm.capitalone.com/WCM/stories/pdfs/2025-capital-one-climate-report.pdf"
+    },
+    {
+      "company": "Devon Energy",
+      "ticker": "DVN",
+      "report": "2026 Sustainability Data Report",
+      "year": "2026",
+      "date": "2026-12-20",
+      "url": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2026-Sustainability-Data-Report.pdf"
+    },
+    {
+      "company": "Dominion Energy",
+      "ticker": "D",
+      "report": "2025 Sustainability and Corporate Responsibility Report",
+      "year": "2025",
+      "date": "2026-12-20",
+      "url": "https://sustainability.dominionenergy.com/SCR-Report-2025.pdf"
+    },
+    {
+      "company": "Steris",
+      "ticker": "STE",
+      "report": "Corporate Responsibility Fact Sheet 2026",
+      "year": "2026",
+      "date": "2026-12-20",
+      "url": "https://www.steris.com/-/media/documents/pdfs/sustainability/corporate-responsibility-fact-sheet-2026.pdf"
+    },
+    {
+      "company": "Tapestry, Inc.",
+      "ticker": "TPR",
+      "report": "Corporate Responsibility Report FY2026",
+      "year": "2026",
+      "date": "2026-12-20",
+      "url": "https://assets.tapestry.com/tapestrycorp/assets/docs/2026/Tapestry_AR26_FINAL.pdf"
+    },
+    {
       "company": "Goldman Sachs",
       "ticker": "GS",
       "report": "Sustainability Report",
@@ -213,6 +261,30 @@
       "year": "2026",
       "date": "2026-12-14",
       "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/782875877de2430f89f68605cd5acc8d?v=5ebac871"
+    },
+    {
+      "company": "Pinnacle West Capital",
+      "ticker": "PNW",
+      "report": "2026 Corporate Responsibility Report",
+      "year": "2026",
+      "date": "2026-12-14",
+      "url": "https://s22.q4cdn.com/464697698/files/doc_downloads/2026/08/2607843-2026-CRR-Interactive-PDF-JULY-UPDATE-Secured_FL2.pdf"
+    },
+    {
+      "company": "Ross Stores",
+      "ticker": "ROST",
+      "report": "2025 Corporate Social Responsibility Report",
+      "year": "2025",
+      "date": "2026-12-14",
+      "url": "https://corp.rossstores.com/wp-content/uploads/2026/12/Ross-2025-Corporate-Social-Responsibility-Report.pdf"
+    },
+    {
+      "company": "Teradyne",
+      "ticker": "TER",
+      "report": "2026 Corporate Responsibility Report",
+      "year": "2026",
+      "date": "2026-12-14",
+      "url": "https://www.teradyne.com/wp-content/uploads/2026/11/Teradyne-2026-CRR-Report.pdf"
     }
   ],
   "errors": []
