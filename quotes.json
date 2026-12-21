@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:21:02.644Z",
+  "generatedAt": "2026-12-21T02:21:01.236Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -237,54 +237,6 @@
       "year": "2026",
       "date": "2026-12-20",
       "url": "https://assets.tapestry.com/tapestrycorp/assets/docs/2026/Tapestry_AR26_FINAL.pdf"
-    },
-    {
-      "company": "Goldman Sachs",
-      "ticker": "GS",
-      "report": "Sustainability Report",
-      "year": "2026",
-      "date": "2026-12-14",
-      "url": "https://www.goldmansachs.com/our-firm/sustainable-finance/documents/Sustainability-Report-December-2026.pdf"
-    },
-    {
-      "company": "MGM Resorts",
-      "ticker": "MGM",
-      "report": "2025 Impact Report",
-      "year": "2025",
-      "date": "2026-12-14",
-      "url": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/blt852b25d0a0c946a8/mgmri-impact-report-2025.pdf"
-    },
-    {
-      "company": "Nordson Corporation",
-      "ticker": "NDSN",
-      "report": "2026 Corporate Responsibility Update",
-      "year": "2026",
-      "date": "2026-12-14",
-      "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/782875877de2430f89f68605cd5acc8d?v=5ebac871"
-    },
-    {
-      "company": "Pinnacle West Capital",
-      "ticker": "PNW",
-      "report": "2026 Corporate Responsibility Report",
-      "year": "2026",
-      "date": "2026-12-14",
-      "url": "https://s22.q4cdn.com/464697698/files/doc_downloads/2026/08/2607843-2026-CRR-Interactive-PDF-JULY-UPDATE-Secured_FL2.pdf"
-    },
-    {
-      "company": "Ross Stores",
-      "ticker": "ROST",
-      "report": "2025 Corporate Social Responsibility Report",
-      "year": "2025",
-      "date": "2026-12-14",
-      "url": "https://corp.rossstores.com/wp-content/uploads/2026/12/Ross-2025-Corporate-Social-Responsibility-Report.pdf"
-    },
-    {
-      "company": "Teradyne",
-      "ticker": "TER",
-      "report": "2026 Corporate Responsibility Report",
-      "year": "2026",
-      "date": "2026-12-14",
-      "url": "https://www.teradyne.com/wp-content/uploads/2026/11/Teradyne-2026-CRR-Report.pdf"
     }
   ],
   "errors": []
