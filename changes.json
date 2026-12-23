@@ -2,9 +2,21 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-22T15:00:08.429Z",
- "count": 119,
+ "updatedAt": "2026-12-23T01:00:09.660Z",
+ "count": 120,
  "events": [
+  {
+   "date": "2026-12-23",
+   "type": "new-report",
+   "company": "Coherent Corp.",
+   "ticker": "COHR",
+   "sector": "Information Technology",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Global Impact Report",
+   "reportUrl": "https://www.coherent.com/resources/file/view/key/2026-coherent-global-impact-report.pdf/",
+   "indexUrl": "https://reports.orgel.us/?q=Coherent%20Corp."
+  },
   {
    "date": "2026-12-20",
    "type": "new-report",

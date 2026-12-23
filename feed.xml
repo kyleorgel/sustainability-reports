@@ -5,9 +5,20 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-20T12:00:00Z</updated>
+  <updated>2026-12-23T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Coherent Corp. (COHR): 2026 Global Impact Report (2026)</title>
+    <link href="https://www.coherent.com/resources/file/view/key/2026-coherent-global-impact-report.pdf/" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Coherent%20Corp." rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-23:new-report:COHR:2026</id>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <published>2026-12-23T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Information Technology"/>
+    <summary>Coherent Corp. now lists its 2026 report (previously 2025) - &quot;2026 Global Impact Report&quot;. Indexed 2026-12-23. The link goes to the company’s own disclosure page.</summary>
+  </entry>
   <entry>
     <title>Accenture (ACN): Value Report 2026 (2026)</title>
     <link href="https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Value-Report-2026.pdf#zoom=40" rel="alternate"/>
@@ -541,16 +552,5 @@
     <category term="new-report"/>
     <category term="Financials"/>
     <summary>Global Payments now lists its 2026 report (previously 2025) - &quot;2026 Global Responsibility Report&quot;. Indexed 2026-11-01. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Morgan Stanley (MS): 2025 Sustainability Report (2025)</title>
-    <link href="https://www.morganstanley.com/content/dam/msdotcom/en/assets/pdfs/Morgan_Stanley_2025_Sustainability_Report.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Morgan%20Stanley" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-11-01:new-report:MS:2025</id>
-    <updated>2026-11-01T12:00:00Z</updated>
-    <published>2026-11-01T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Financials"/>
-    <summary>Morgan Stanley now lists its 2025 report (previously 2024) - &quot;2025 Sustainability Report&quot;. Indexed 2026-11-01. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>
