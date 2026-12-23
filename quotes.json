@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:38:50.965Z",
+  "generatedAt": "2026-12-23T02:21:02.594Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -190,6 +190,14 @@
     }
   ],
   "updates": [
+    {
+      "company": "Coherent Corp.",
+      "ticker": "COHR",
+      "report": "2026 Global Impact Report",
+      "year": "2026",
+      "date": "2026-12-23",
+      "url": "https://www.coherent.com/resources/file/view/key/2026-coherent-global-impact-report.pdf/"
+    },
     {
       "company": "Accenture",
       "ticker": "ACN",
