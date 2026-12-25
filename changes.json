@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-25T11:00:11.274Z",
+ "updatedAt": "2026-12-25T17:00:11.175Z",
  "count": 120,
  "events": [
   {
@@ -469,8 +469,8 @@
    "sector": "Information Technology",
    "reportYear": 2026,
    "previousYear": 2024,
-   "reportName": "Business Responsibility and Sustainability Report 2025-26",
-   "reportUrl": "https://www.oracle.com/a/ocom/docs/industries/financial-services/business-responsibility-report-2025-26.pdf",
+   "reportName": "Oracle Environmental and Social Impact FY26 Datasheet",
+   "reportUrl": "https://www.oracle.com/a/ocom/docs/social-impact-datasheet.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Oracle%20Corporation"
   },
   {
@@ -1093,7 +1093,7 @@
    "sector": "Consumer Discretionary",
    "reportYear": 2025,
    "previousYear": 2024,
-   "reportName": "2025 Corproate Responsibility Report",
+   "reportName": "2025 Corporate Responsibility Report",
    "reportUrl": "https://corporate.lowes.com/sites/lowes-corp/files/2026-09/Lowes_2025_CRR_9.21.26.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Lowe's"
   },
