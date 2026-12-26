@@ -592,9 +592,9 @@
    "Company Name": "Atmos Energy",
    "Ticker": "ATO",
    "Sector / Industry": "Utilities",
-   "Report Name": "Corporate Sustainability and Responsibility Report",
-   "Report Year": "2025",
-   "Report URL": "https://www.atmosenergy.com/static/cc9365016129948b8bc649f4a865ed33/CRS_AtmosEnergy_April_2026_FINAL.pdf",
+   "Report Name": "Corporate Responsibility and Sustainability Report",
+   "Report Year": "2026",
+   "Report URL": "https://www.atmosenergy.com/static/8a3867618c812c34e497cc16bc886161/CRS%20Report%2012.22.26.pdf",
    "Landing Page URL": "https://www.atmosenergy.com/company/corporate-responsibility-reports/",
    "Status": "Candidate Pending Review"
   }
@@ -1216,10 +1216,10 @@
    "Company Name": "Cheniere Energy",
    "Ticker": "LNG",
    "Sector / Industry": "",
-   "Report Name": "",
-   "Report Year": "",
-   "Report URL": "",
-   "Landing Page URL": "",
+   "Report Name": "2025 Corporate Responsibility Report",
+   "Report Year": "2025",
+   "Report URL": "https://www.cheniere.com/_assets/_cbc511fe2db84ef6184ec5ec66315ab4/chenierecom/db/3793/36121/file/Cheniere+2025+Corporate+Responsibility+Report.pdf",
+   "Landing Page URL": "https://www.cheniere.com/our-responsibility/reporting-center",
    "Status": "Needs Manual Check"
   }
  },
@@ -1732,9 +1732,9 @@
    "Company Name": "Datadog",
    "Ticker": "DDOG",
    "Sector / Industry": "Information Technology",
-   "Report Name": "2024 ESG Overview",
-   "Report Year": "2024",
-   "Report URL": "https://www.datadoghq.com/pdf/dd-esg-report-260107.pdf",
+   "Report Name": "2025 ESG Overview",
+   "Report Year": "2025",
+   "Report URL": "https://web-assets.dd-static.net/42588/1797630768-esg-report-2025.pdf",
    "Landing Page URL": "https://www.datadoghq.com/esg-report/",
    "Status": "Candidate Pending Review"
   }
@@ -2344,9 +2344,9 @@
    "Company Name": "Fair Isaac",
    "Ticker": "FICO",
    "Sector / Industry": "Information Technology",
-   "Report Name": "Corporate Sustainability",
-   "Report Year": "",
-   "Report URL": "None Published",
+   "Report Name": "2024 GHG Emissions",
+   "Report Year": "2024",
+   "Report URL": "https://www.fico.com/sites/default/files/upload_files/FICO_GHG_Emissions_Report_FY2024.pdf",
    "Landing Page URL": "https://www.fico.com/en/corporate-responsibility",
    "Status": "Candidate Pending Review"
   }
@@ -4864,9 +4864,9 @@
    "Company Name": "Rockwell Automation",
    "Ticker": "ROK",
    "Sector / Industry": "Industrials",
-   "Report Name": "Sustainability 2025 Report",
-   "Report Year": "2025",
-   "Report URL": "https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br036_-en-p.pdf",
+   "Report Name": "Sustainability 2026 Report",
+   "Report Year": "2026",
+   "Report URL": "https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br037_-en-p.pdf",
    "Landing Page URL": "https://www.rockwellautomation.com/en-us/sustainability/report.html",
    "Status": "Candidate Pending Review"
   }

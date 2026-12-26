@@ -2,9 +2,33 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-26T12:00:09.173Z",
- "count": 122,
+ "updatedAt": "2026-12-26T19:00:09.969Z",
+ "count": 127,
  "events": [
+  {
+   "date": "2026-12-26",
+   "type": "new-report",
+   "company": "Atmos Energy",
+   "ticker": "ATO",
+   "sector": "Utilities",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "Corporate Responsibility and Sustainability Report",
+   "reportUrl": "https://www.atmosenergy.com/static/8a3867618c812c34e497cc16bc886161/CRS%20Report%2012.22.26.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Atmos%20Energy"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "new-report",
+   "company": "Cheniere Energy",
+   "ticker": "LNG",
+   "sector": "",
+   "reportYear": 2025,
+   "previousYear": null,
+   "reportName": "2025 Corporate Responsibility Report",
+   "reportUrl": "https://www.cheniere.com/_assets/_cbc511fe2db84ef6184ec5ec66315ab4/chenierecom/db/3793/36121/file/Cheniere+2025+Corporate+Responsibility+Report.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Cheniere%20Energy"
+  },
   {
    "date": "2026-12-26",
    "type": "company-added",
@@ -16,6 +40,42 @@
    "reportName": "",
    "reportUrl": "",
    "indexUrl": "https://reports.orgel.us/?q=Cheniere%20Energy"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "new-report",
+   "company": "Datadog",
+   "ticker": "DDOG",
+   "sector": "Information Technology",
+   "reportYear": 2025,
+   "previousYear": 2024,
+   "reportName": "2025 ESG Overview",
+   "reportUrl": "https://web-assets.dd-static.net/42588/1797630768-esg-report-2025.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Datadog"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "new-report",
+   "company": "Fair Isaac",
+   "ticker": "FICO",
+   "sector": "Information Technology",
+   "reportYear": 2024,
+   "previousYear": null,
+   "reportName": "2024 GHG Emissions",
+   "reportUrl": "https://www.fico.com/sites/default/files/upload_files/FICO_GHG_Emissions_Report_FY2024.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Fair%20Isaac"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "new-report",
+   "company": "Rockwell Automation",
+   "ticker": "ROK",
+   "sector": "Industrials",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "Sustainability 2026 Report",
+   "reportUrl": "https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br037_-en-p.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Rockwell%20Automation"
   },
   {
    "date": "2026-12-26",

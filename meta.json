@@ -2,10 +2,10 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-26T12:00:09.173Z",
+ "updatedAt": "2026-12-26T19:00:09.969Z",
  "lastChange": "2026-12-26",
  "companies": 518,
- "withReport": 503,
+ "withReport": 504,
  "endpoints": {
   "reports": "https://reports.orgel.us/api/v1/reports",
   "reportsCsv": "https://reports.orgel.us/api/v1/reports?format=csv",
