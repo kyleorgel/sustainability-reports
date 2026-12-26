@@ -2,9 +2,33 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-25T17:00:11.175Z",
- "count": 120,
+ "updatedAt": "2026-12-26T12:00:09.173Z",
+ "count": 122,
  "events": [
+  {
+   "date": "2026-12-26",
+   "type": "company-added",
+   "company": "Cheniere Energy",
+   "ticker": "LNG",
+   "sector": "",
+   "reportYear": null,
+   "previousYear": null,
+   "reportName": "",
+   "reportUrl": "",
+   "indexUrl": "https://reports.orgel.us/?q=Cheniere%20Energy"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "company-added",
+   "company": "Roivant Sciences",
+   "ticker": "ROIV",
+   "sector": "",
+   "reportYear": null,
+   "previousYear": null,
+   "reportName": "",
+   "reportUrl": "",
+   "indexUrl": "https://reports.orgel.us/?q=Roivant%20Sciences"
+  },
   {
    "date": "2026-12-23",
    "type": "new-report",
