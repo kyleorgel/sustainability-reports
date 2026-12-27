@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:21:03.901Z",
+  "generatedAt": "2026-12-27T02:21:08.275Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -237,54 +237,6 @@
       "year": "2026",
       "date": "2026-12-23",
       "url": "https://www.coherent.com/resources/file/view/key/2026-coherent-global-impact-report.pdf/"
-    },
-    {
-      "company": "Accenture",
-      "ticker": "ACN",
-      "report": "Value Report 2026",
-      "year": "2026",
-      "date": "2026-12-20",
-      "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Value-Report-2026.pdf#zoom=40"
-    },
-    {
-      "company": "Capital One",
-      "ticker": "COF",
-      "report": "2025 Climate Report",
-      "year": "2025",
-      "date": "2026-12-20",
-      "url": "https://ecm.capitalone.com/WCM/stories/pdfs/2025-capital-one-climate-report.pdf"
-    },
-    {
-      "company": "Devon Energy",
-      "ticker": "DVN",
-      "report": "2026 Sustainability Data Report",
-      "year": "2026",
-      "date": "2026-12-20",
-      "url": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2026-Sustainability-Data-Report.pdf"
-    },
-    {
-      "company": "Dominion Energy",
-      "ticker": "D",
-      "report": "2025 Sustainability and Corporate Responsibility Report",
-      "year": "2025",
-      "date": "2026-12-20",
-      "url": "https://sustainability.dominionenergy.com/SCR-Report-2025.pdf"
-    },
-    {
-      "company": "Steris",
-      "ticker": "STE",
-      "report": "Corporate Responsibility Fact Sheet 2026",
-      "year": "2026",
-      "date": "2026-12-20",
-      "url": "https://www.steris.com/-/media/documents/pdfs/sustainability/corporate-responsibility-fact-sheet-2026.pdf"
-    },
-    {
-      "company": "Tapestry, Inc.",
-      "ticker": "TPR",
-      "report": "Corporate Responsibility Report FY2026",
-      "year": "2026",
-      "date": "2026-12-20",
-      "url": "https://assets.tapestry.com/tapestrycorp/assets/docs/2026/Tapestry_AR26_FINAL.pdf"
     }
   ],
   "errors": []
