@@ -483,7 +483,7 @@
   "fields": {
    "Company Name": "AppLovin",
    "Ticker": "APP",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Communication Services",
    "Report Name": "None Published",
    "Report Year": "",
    "Report URL": "None Published",
@@ -1215,7 +1215,7 @@
   "fields": {
    "Company Name": "Cheniere Energy",
    "Ticker": "LNG",
-   "Sector / Industry": "",
+   "Sector / Industry": "Energy",
    "Report Name": "2025 Corporate Responsibility Report",
    "Report Year": "2025",
    "Report URL": "https://www.cheniere.com/_assets/_cbc511fe2db84ef6184ec5ec66315ab4/chenierecom/db/3793/36121/file/Cheniere+2025+Corporate+Responsibility+Report.pdf",
@@ -4036,8 +4036,8 @@
    "Company Name": "NetApp",
    "Ticker": "NTAP",
    "Sector / Industry": "Information Technology",
-   "Report Name": "Annual Impact Report",
-   "Report Year": "2025",
+   "Report Name": "FY26 Annual Impact Report",
+   "Report Year": "2026",
    "Report URL": "https://www.netapp.com/pdf.html?item=/media/79434-NetApp-esg-report.pdf",
    "Landing Page URL": "https://www.netapp.com/responsibility/sustainability/",
    "Status": "Candidate Pending Review"
@@ -4182,7 +4182,7 @@
    "Sector / Industry": "Consumer Discretionary",
    "Report Name": "2025 Sail and Sustain Report",
    "Report Year": "2025",
-   "Report URL": "https://d1io3yog0oux5.cloudfront.net/_91e4a1de87ae0cf6ccf66e5ad78eec46/nclhltd/db/1204/11728/file/2025-NCLH-Sail%26Sustain-Report.pdf",
+   "Report URL": "https://d1io3yog0oux5.cloudfront.net/_bdc4783400655a57ae09be51bae613d3/nclhltd/db/1204/11966/file/2025-NCLH-Sail%26Sustain-Report.pdf",
    "Landing Page URL": "https://www.nclhltd.com/sustainability/reporting-and-downloads",
    "Status": "Candidate Pending Review"
   }
@@ -4875,7 +4875,7 @@
   "fields": {
    "Company Name": "Roivant Sciences",
    "Ticker": "ROIV",
-   "Sector / Industry": "",
+   "Sector / Industry": "Health Care",
    "Report Name": "None Published",
    "Report Year": "",
    "Report URL": "None Published",
