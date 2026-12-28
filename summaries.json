@@ -40,6 +40,19 @@
    "assurance": "Abbott says it engaged Apex Companies to carry out limited assurance of selected environmental and safety data for 2025, including Scope 1, 2 and 3 greenhouse gas emissions (page 47)."
   },
   {
+   "ticker": "ACGL",
+   "reportUrl": "https://www.archgroup.com/wp-content/uploads/Arch-Sustainability-Report-2025.pdf",
+   "reportYear": "2025",
+   "pages": 39,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Arch commits to cutting absolute Scope 1 and 2 greenhouse gas emissions by at least 42% by 2030 from a 2020 base year, a target it describes as in alignment with the SBTi (pages 25 and 26). Arch commits to net zero operations by 2030 by buying carbon removal offsets for its remaining Scope 1 and 2 emissions, and says its definition of operational net zero excludes Scope 3 emissions (page 26). Arch says its 2030 goal of net zero operations is not aligned with the SBTi Corporate Net Zero Standard and is not a net zero science-based target as the SBTi Glossary defines it (page 26).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "Arch says it calculates its emissions in accordance with the reporting standards of the Greenhouse Gas Protocol (page 26). The report lists and links to a separate 2025 SASB Report and a separate 2025 TCFD Report (page 5).",
+   "assurance": ""
+  },
+  {
    "ticker": "ACN",
    "reportUrl": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Value-Report-2026.pdf#zoom=40",
    "reportYear": "2026",
@@ -144,6 +157,32 @@
    "assurance": "Assurant reports that an independent third party gave limited assurance for 2025 over its greenhouse gas (GHG) emissions, excluding the Category 15 investment portfolio, and over its energy, waste and water metrics (pages 41 and 70)."
   },
   {
+   "ticker": "ALL",
+   "reportUrl": "https://delivery.contenthub.allstate.com/api/public/content/2024SR?v=26ce1bfb&adobe_mc=MCMID%3D12161093698489228472924271524856651874%7CMCORGID%3D97021C8B53295DF30A490D4D%2540AdobeOrg%7CTS%3D1782588924",
+   "reportYear": "2024",
+   "pages": 9,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Allstate says it has committed to reducing its Scope 1 and 2 emissions to zero by 2030 (page 5). Allstate says it has chosen not to set specific time-bound commitments on Scope 3 emissions (page 5).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "Allstate says it is committed to continuing to report all relevant emissions under the TCFD and the CDP (page 5). The report refers readers to Allstate's TCFD report for further detail on the company's greenhouse gas emissions (page 5).",
+   "assurance": ""
+  },
+  {
+   "ticker": "ALLE",
+   "reportUrl": "https://www.allegion.com/content/dam/allegion-corp/migration/esg/Allegion_ESG_Sustainability_Update.pdf",
+   "reportYear": "2024",
+   "pages": 21,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Allegion has a goal to achieve carbon neutral emissions globally by 2050 without requiring carbon offsets, and aims for carbon neutrality at 50% of what the report calls its current sites by 2035 as interim progress (page 8). Allegion has a goal to reduce its greenhouse gas emissions intensity 25% by 2030, with 2020 as the benchmark year, and says its intensity calculation covers Scope 1 and 2 emissions except those of the company vehicle fleet (pages 8 and 20). Allegion aims to use 100% carbon-free electricity by 2030, which it describes as energy from a non-fossil fuel source that generates no carbon emissions (pages 8 and 10).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report says Sustainability Accounting Standards Board (SASB) factors were the basis of Allegion's materiality assessment completed in 2021, and it lists a SASB-UNSDG discussion guide among downloadable reports (pages 6 and 7). The report lists CDP reporting and disclosure on water and climate change, beginning in 2016 (page 6).",
+   "assurance": "The report says its performance updates are based on internal company records and that no third party has audited them (pages 2 and 9)."
+  },
+  {
    "ticker": "AMCR",
    "reportUrl": "https://downloads.ctfassets.net/f7tuyt85vtoa/7tEyCGQeWQTsSWWaZbf97O/da7e35dee8b17d33c4693bed3fd7c74b/Amcor_Sustainability_Report_FY26.pdf",
    "reportYear": "2026",
@@ -183,6 +222,19 @@
    "assurance": "The report links to separate 2025 assurance statements, including one for Scope 1 and 2 greenhouse gas emissions, one for Scope 3 emissions and one for renewable energy (page 46)."
   },
   {
+   "ticker": "AOS",
+   "reportUrl": "https://www.aosmith.com/on/demandware.static/-/Sites-aosmith-Library/default/dw9faf4a3d/pdf/sustainability/AOSmith-2026SusReport.pdf",
+   "reportYear": "2026",
+   "pages": 28,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "The report says that the company exceeded its goal of cutting Scope 1 and 2 GHG emissions intensity 10% by 2025 from a 2019 baseline, reaching a 32% reduction in 2025 on a revenue-based measure that covers manufacturing operations but excludes three small facilities and acquisitions since 2019 (pages 3, 7, 16, 24 and 25).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 72,661 metric tons of CO2e (page 24). Location-based Scope 2 emissions were 74,164 metric tons of CO2e (page 24).",
+   "standards": "The report says that the company evaluated all 15 Scope 3 categories of the Greenhouse Gas Protocol and identified 11 as relevant (page 25).",
+   "assurance": "The report says that SCS Global Services verified, with limited assurance, the company's Scope 1 and location-based Scope 2 emissions for 2019, 2024 and 2025, and its 2025 GHG emissions intensity, water use at goal locations and waste to landfill (page 25). The report says that Scope 3 information, product-impact estimates and other performance information outside the five metrics verified by SCS Global Services were prepared by management unless otherwise stated (page 25)."
+  },
+  {
    "ticker": "APTV",
    "reportUrl": "https://www.aptiv.com/docs/default-source/sustainability-report/2026-aptiv-digital-sustainability-report.pdf",
    "reportYear": "2026",
@@ -194,6 +246,19 @@
    "emissions": "Scope 1 emissions were 25,608 metric tons of CO2e (pages 11 and 13). Market-based Scope 2 emissions were 212,552 metric tons of CO2e (pages 11 and 13). Scope 3 emissions were 28,059,456 metric tons of CO2e for the categories that the company reports (pages 11 and 13).",
    "standards": "The report marks its annual progress pages on People, Products, Planet and Platform with the Sustainable Development Goals that each page covers (pages 9, 10, 11 and 12).",
    "assurance": ""
+  },
+  {
+   "ticker": "ATO",
+   "reportUrl": "https://www.atmosenergy.com/static/8a3867618c812c34e497cc16bc886161/CRS%20Report%2012.22.26.pdf",
+   "reportYear": "2026",
+   "pages": 31,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Atmos Energy says it is working toward a goal to cut methane emissions from its natural gas distribution mains and services 50% by 2035 from a 2017 baseline, as calculated per 40 CFR 98 Subpart W (pages 15 and 20).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report includes a GRI Index and a SASB Content Index (pages 22 and 24). Atmos Energy says its method for calculating greenhouse gas emissions uses the World Resources Institute GHG Protocol, and that the CO2e emissions in its Emissions Data section are calculated in accordance with the EPA's GHG Reporting Rule (page 16).",
+   "assurance": "Atmos Energy states that it did not seek external assurance for the report (page 24)."
   },
   {
    "ticker": "AVGO",
@@ -365,6 +430,19 @@
    "assurance": "The report states that ERM CVS carried out a limited assurance engagement under ISAE 3000 (Revised) on several 2025 indicators, among them greenhouse gas emissions (page 42)."
   },
   {
+   "ticker": "BKNG",
+   "reportUrl": "https://www.bookingholdings.com/wp-content/uploads/2026/04/Booking-Holdings_2025-Sustainability-Report.pdf",
+   "reportYear": "2025",
+   "pages": 35,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Booking Holdings has a target to cut absolute Scope 1 and 2 emissions by 95% by the end of 2030 from a 2019 baseline and a goal of maintaining that reduction through 2040, and it says its emissions reduction targets received SBTi validation in 2024 (page 13). The report says the company's Climate Action Plan targeted a 50% reduction in absolute Scope 3 emissions by the end of 2030 from a 2019 baseline, and 90% by 2040, and that its Scope 3 does not include emissions from travel service provider partners (pages 14 and 35). Booking Holdings says it began working in 2022 toward a long-term goal of net-zero emissions, which the report defines as a cut of at least 90% in greenhouse gas emissions by 2050 at the latest, with investment in carbon removal projects to offset the rest (pages 13 and 35).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 1,554 metric tons of CO2e (page 30). Scope 2 emissions were 14 metric tons of CO2e (page 30). Scope 3 emissions were 455,202 metric tons of CO2e for the categories that the company reports (page 30).",
+   "standards": "Booking Holdings says it reported the information cited in its GRI Content Index for January 1 to December 31, 2025, with reference to the GRI Standards (page 32). The report says it is guided by SASB, that the company submits its carbon disclosure to the CDP, and that its climate-related disclosures align with elements of the TCFD framework (page 27).",
+   "assurance": ""
+  },
+  {
    "ticker": "BMY",
    "reportUrl": "https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-Impact-Report-2025.pdf",
    "reportYear": "2025",
@@ -376,6 +454,19 @@
    "emissions": "Scope 1 emissions were 210,246 metric tons of CO2e (pages 100 and 116). Market-based Scope 2 emissions were 64,264 metric tons of CO2e, and location-based Scope 2 emissions were 120,791 metric tons of CO2e (pages 100 and 116). Scope 3 emissions were 1,569,246 metric tons of CO2e for the categories that the company reports (pages 100 and 116).",
    "standards": "The report says it was prepared in reference to GRI standards, and it includes an index that it says aligns with SASB standards for the biotechnology and pharmaceuticals industry (pages 102 and 110). The report says its disclosures are informed by frameworks and initiatives that include CDP and the United Nations Sustainable Development Goals, and that BMS has taken steps to bring its reporting closer to alignment with International Financial Reporting Standards S1 and S2 (page 11).",
    "assurance": "The report includes an independent limited assurance statement by Apex Companies LLC on select environmental data for 2025, and Apex says it performed the work in accordance with its standard procedures and International Standard on Assurance Engagements (ISAE) 3000 Revised (page 115). The report's limited assurance statement by Apex Companies LLC covers 2025 data for Scope 1 and 2 greenhouse gas emissions, the Scope 3 categories it lists, biogenic CO2 emissions, total energy consumption, water withdrawal and water discharge, and excludes CO2 gas and dry ice at research and manufacturing facilities (page 115)."
+  },
+  {
+   "ticker": "BR",
+   "reportUrl": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2026.pdf",
+   "reportYear": "2026",
+   "pages": 15,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Broadridge says it has committed to reach net-zero GHG emissions across its value chain by 2050 and is developing a strategy to do so, and that SBTi validated its near-term and net-zero targets for Scopes 1, 2 and 3 in December 2024 (pages 12 and 14). Broadridge commits to cut absolute Scope 1 and 2 GHG emissions 54.6% by fiscal 2033 from a fiscal 2023 base year in which Scope 2 emissions are market-based, and to engage with its key suppliers about science-based targets by fiscal 2028 (page 14). Broadridge commits to cut Scope 1 and 2 GHG emissions 90%, and Scope 3 GHG emissions from key categories 90%, by fiscal 2050 from a fiscal 2023 base year in which Scope 2 emissions are market-based (page 14).",
+   "emissionsFor": "fiscal 2026",
+   "emissions": "Scope 1 emissions were 5,235 metric tons of CO2e (page 2). Market-based Scope 2 emissions were 34,744 metric tons of CO2e, and location-based Scope 2 emissions were 38,123 metric tons of CO2e (page 2).",
+   "standards": "The report includes an index of SASB metrics for Software & IT Services (page 9). The report includes, as Annex 2, a Task Force on Climate-Related Financial Disclosures index (page 11).",
+   "assurance": "Broadridge says its global environmental data for fiscal 2026 received independent third-party verification with limited assurance (page 2)."
   },
   {
    "ticker": "BSX",
@@ -428,6 +519,19 @@
    "emissions": "Scope 1 emissions were 27,248 metric tons of CO2e (page 14). Market-based Scope 2 emissions were 8,019 metric tons of CO2e, and location-based Scope 2 emissions were 62,205 metric tons of CO2e (page 14).",
    "standards": "The report states that it is prepared in accordance with Article 964b of the Swiss Code of Obligations and is aligned, to the extent feasible, to the ISSB S-1 and S-2 Standards (page 2). Chubb says that it collects and analyzes its GHG emissions data with a methodology based on the WRI/WBCSD GHG Protocol (page 14).",
    "assurance": "Chubb reports that it commissioned an external third party to carry out attest procedures on its greenhouse gas emissions metrics for the year ending December 31, 2025 (page 14). It states that it widened the scope of its external limited assurance in its 2025 voluntary reporting to also cover Chubb Climate+ and Energy Premiums, client engagement metrics tied to its Corporate Climate Underwriting Criteria, and workforce demographics data (page 14)."
+  },
+  {
+   "ticker": "CCI",
+   "reportUrl": "https://www.crowncastle.com/sustainability/resources/cc_2025-sustainabilityreport.pdf",
+   "reportYear": "2025",
+   "pages": 24,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Crown Castle aims to keep its Scope 1 and 2 emissions fully covered by renewable energy procurement and carbon offsets through 2027, after which it says it will reassess future targets using a representative emissions baseline for its ongoing operations (page 19). Crown Castle reports that in 2025 it achieved its Scope 1 and 2 carbon neutral goal for its consolidated business through operational emissions reductions, renewable energy procurement and carbon offsets (pages 18 and 19). Crown Castle reports that in 2025 it met an earlier commitment to match 100% of its annual electricity consumption with renewable energy on a consolidated basis, using sources that include renewable retail agreements and unbundled REC purchases (page 19).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "Crown Castle says it prepared the report using as guidance the TCFD framework, the revised Universal GRI Standards, and the SASB standards for Engineering and Construction Services, Real Estate and Telecommunication Services (page 23).",
+   "assurance": ""
   },
   {
    "ticker": "CEG",
@@ -573,6 +677,19 @@
    "assurance": "Centene says it intends to obtain limited assurance from an independent verifier on its 2025 Scope 1 and 2 emissions disclosures (page 59)."
   },
   {
+   "ticker": "CNP",
+   "reportUrl": "https://assets.centerpointenergy.com/api/public/content/2025-data-center.pdf",
+   "reportYear": "2025",
+   "pages": 11,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 1,811,221 metric tons of CO2e (page 4). Scope 2 emissions were 153,357 metric tons of CO2e (page 4). CenterPoint Energy says its 2025 Scope 2 figure does not include line losses attributable to its Houston electric transmission and distribution assets, because the electricity it transports in Texas is owned by others (page 4).",
+   "standards": "",
+   "assurance": ""
+  },
+  {
    "ticker": "COF",
    "reportUrl": "https://ecm.capitalone.com/WCM/stories/pdfs/2025-capital-one-climate-report.pdf",
    "reportYear": "2025",
@@ -597,6 +714,19 @@
    "emissions": "Scope 1 emissions were 32,838 metric tons of CO2e (page 72). Market-based Scope 2 emissions were 13,877 metric tons of CO2e, and location-based Scope 2 emissions were 353,981 metric tons of CO2e (page 72). Scope 3 emissions were 4,003,521 metric tons of CO2e for the categories that the company reports (page 72).",
    "standards": "The report says it was prepared according to the SASB standards for the Semiconductors and the Electrical & Electronic Equipment industries, and it includes a climate disclosure that it describes as in alignment with the TCFD recommendations (pages 76 and 79). Coherent says it computes its GHG emissions in accordance with the GHG Protocol Corporate Standard and its Scope 2 Guidance addendum, and that it reports emissions and water usage publicly through CDP (pages 5 and 71).",
    "assurance": "Coherent says it obtained third-party limited assurance from UL for its Scope 1, 2 and 3 data (page 71). The report says that greenhouse gases outside the seven required by the GHG Protocol Corporate Standard, principally refrigerants, are disclosed separately and fall outside the third-party assurance (page 72)."
+  },
+  {
+   "ticker": "COO",
+   "reportUrl": "https://www.coopercos.com/wp-content/uploads/2026/06/Corporate-Sustainability-Report-2025.pdf",
+   "reportYear": "2025",
+   "pages": 20,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "CooperCompanies states in its 2025 report that it does not have public emissions reduction targets (pages 11 and 17).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 64,528 metric tons of CO2e (page 18). Market-based Scope 2 emissions were 12,847 metric tons of CO2e, and location-based Scope 2 emissions were 32,494 metric tons of CO2e (page 18). Scope 3 emissions were 701,680 metric tons of CO2e for the categories that the company reports (page 18).",
+   "standards": "The report includes a Task Force on Climate-related Financial Disclosures (TCFD) index, which CooperCompanies presents as its first disclosure aligned with the TCFD recommendations (page 15). The report includes a Sustainability Accounting Standards Board (SASB) index that maps the company's disclosures to certain SASB indicators covering the Health Care sector and the Medical Equipment & Supplies industry (page 12).",
+   "assurance": ""
   },
   {
    "ticker": "COP",
@@ -677,6 +807,19 @@
    "assurance": "Cisco says it engaged an external third party for limited assurance procedures covering its Scope 1, Scope 2, and Scope 3 category 3 GHG emissions (page 2). The report states that separate assurance will be carried out for Cisco's remaining Scope 3 emissions categories and for its waste and water data (page 2)."
   },
   {
+   "ticker": "CTSH",
+   "reportUrl": "https://www.cognizant.com/en_us/about/documents/cognizant-current-sustainability-report.pdf",
+   "reportYear": "2025",
+   "pages": 58,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Cognizant has set a goal of net zero greenhouse gas emissions and is committed to cutting its absolute total emissions 50% by 2030 and 90% by 2040 from a 2019 baseline, and it intends to offset unabated emissions beginning in 2030 (pages 9 and 25). Cognizant says its 2030 emissions goal entails cuts of 77% in Scope 1 and 2 (market-based) emissions and 47% in Scope 3 emissions from the 2019 baseline, and that the SBTi has validated its near- and long-term science-based reduction targets (page 25). Cognizant has committed to sourcing 100% renewable electricity for its operations by the end of 2026 (pages 9 and 27).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 6,393 metric tons of CO2e (pages 3 and 26). Market-based Scope 2 emissions were 55,026 metric tons of CO2e, and location-based Scope 2 emissions were 112,371 metric tons of CO2e (pages 3 and 26). Scope 3 emissions were 466,298 metric tons of CO2e for the categories that the company reports (pages 3 and 26). Cognizant says that emissions reporting for Belcan, LLC, which was integrated under its operational control in Q4 2025, will start from 2026 and be included in its 2027 sustainability report (page 25).",
+   "standards": "Cognizant says it reported the information cited in its GRI content index for fiscal year 2025 with reference to the GRI Standards (pages 3 and 42). The report says Cognizant used the SASB Software and IT Services standard, considered the TCFD recommendations, and reports annually to CDP on progress toward its emissions reduction targets (pages 3 and 25).",
+   "assurance": "Cognizant says its metrics for greenhouse gas emissions and energy consumption undergo independent third-party attestation, with full details in the Report of Independent Accountants and Management Assertion (page 3). Cognizant says it commissioned an external third party to perform attestation procedures on the data in its emissions table for the years 2019 to 2025, except R22 refrigerants and the percentage change from the 2019 baseline (page 24)."
+  },
+  {
    "ticker": "CVS",
    "reportUrl": "https://www.cvshealth.com/content/dam/enterprise/cvs-enterprise/images/impact-2026/pdfs/CVSHealth2030-ImpactReport-Appendix-2025.pdf",
    "reportYear": "2025",
@@ -714,6 +857,19 @@
    "emissions": "Scope 1 emissions were 239,000 metric tons of CO2e (pages 22 and 98). Market-based Scope 2 emissions were 289,000 metric tons of CO2e, and location-based Scope 2 emissions were 377,000 metric tons of CO2e (pages 22 and 98). Scope 3 emissions were 4,197,000 metric tons of CO2e for the categories that the company reports (pages 22 and 98).",
    "standards": "DuPont says it reported with reference to the GRI Standards for calendar 2025, that its report adheres to the SASB RT-CH Standard, and that it aligns report content with TCFD recommendations (page 42). It says its Scope 1 and Scope 2 emissions are calculated on an operational control basis, according to the GHG Protocol Corporate Accounting and Reporting Standard (page 67).",
    "assurance": "DuPont says WSP, an independent third party, provided limited assurance of selected data for the 2025 reporting year, including Scopes 1 and 2 emissions and, within Scope 3, Category 3 (page 45)."
+  },
+  {
+   "ticker": "DDOG",
+   "reportUrl": "https://web-assets.dd-static.net/42588/1797630768-esg-report-2025.pdf",
+   "reportYear": "2025",
+   "pages": 32,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Datadog states a commitment to offset 100% of its residual Scope 1 and 2 emissions (pages 3 and 30). It says that for 2025 it offset 100% of its residual Scope 1 and 2 emissions and 15% of its travel emissions by buying carbon removal credits (page 27).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 721 metric tons of CO2e (pages 26 and 27). Scope 2 emissions were 981 metric tons of CO2e (pages 26 and 27). Scope 3 emissions were 114,661 metric tons of CO2e for the categories that the company reports (pages 26 and 27).",
+   "standards": "The report lists voluntary disclosures categorized according to the SASB framework for software and IT services, and says the Greenhouse Gas Protocol Corporate Accounting and Reporting Standard informed its emissions calculations (pages 27 and 29). Datadog says it supports the United Nations Sustainable Development Goals and has identified six of them where it believes it can have the most positive impact on its employees, customers and communities (page 6).",
+   "assurance": "Datadog says its Scope 1, 2 and 3 information for 2025 consists of estimates and has not been validated by an independent third party (page 27)."
   },
   {
    "ticker": "DE",
@@ -805,6 +961,19 @@
    "emissions": "Scope 1 emissions were 52,222 metric tons of CO2e (page 91). Market-based Scope 2 emissions were 463,239 metric tons of CO2e, and location-based Scope 2 emissions were 3,616,208 metric tons of CO2e (page 91). Scope 3 emissions were 1,420,163 metric tons of CO2e for the categories that the company reports (page 91).",
    "standards": "Digital Realty says it reported in accordance with the GRI Standards for calendar year 2025 (page 42). It says its climate disclosures align with the Task Force on Climate-Related Financial Disclosures (TCFD) and its emissions inventory is prepared in alignment with the Greenhouse Gas Protocol (pages 7 and 8).",
    "assurance": "Digital Realty engaged Cventure LLC to provide limited assurance on selected sustainability information in its 2025 Impact Report, covering January 1, 2025 to December 31, 2025 (page 93). The report's assurance statement lists verified 2025 emissions for Scope 1, Scope 2 and Scope 3, and says a separate verification engagement covered the greenhouse gas (GHG) inventory (pages 94, 95 and 96)."
+  },
+  {
+   "ticker": "DLTR",
+   "reportUrl": "https://corporate.dollartree.com/_assets/_973e711849c2dc70456589e619fb072b/dollartreeinfo/db/1177/11406/pdf/Dollar_Tree_2026_Sustainability_Report.pdf",
+   "reportYear": "2026",
+   "pages": 50,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Dollar Tree has a goal to cut its absolute Scope 1 and 2 emissions 50% by FY2032 from an FY2023 base year (page 33). Dollar Tree lists a commitment to net-zero emissions in its sustainability strategy, and its forward-looking statements refer to a net-zero by 2050 goal (pages 2 and 6). Dollar Tree has a Scope 3 goal to encourage suppliers responsible for 67% of its emissions from purchased goods and services (Scope 3.1) and upstream transportation and distribution (Scope 3.4) to set their own Scope 1 and 2 reduction targets by 2029 (page 38).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 171,884 metric tons of CO2e (page 33). Market-based Scope 2 emissions were 510,035 metric tons of CO2e (page 33). Dollar Tree says all greenhouse gas emissions data in the report leave out the divested Family Dollar business and cover only Dollar Tree's ongoing operations (page 33).",
+   "standards": "The report includes a SASB index and refers readers to a TCFD report, which uses fiscal 2024 data, in Dollar Tree's 2025 Sustainability and Social Impact Report (pages 47 and 48). Dollar Tree says it uses the operational control approach for its greenhouse gas reporting, in alignment with the GHG Protocol (page 33).",
+   "assurance": "Dollar Tree says a third party independently verified its Scope 1 and 2 emissions for the first time, covering fiscal 2025, and the report links to the assurance statement (page 33). The report states that certain of its quantitative information has not been audited or externally verified (page 49)."
   },
   {
    "ticker": "DOW",
@@ -911,6 +1080,19 @@
    "assurance": "The report states that Apex Companies, LLC provided third-party assurance for the 2025 Growth & Impact Report through a limited assurance evaluation that used ISAE 3000 Revised and Apex's own procedures (page 79). The report says Apex also verified global Scope 1, Scope 2 and Scope 3 greenhouse gas emissions under ISO 14064-3, with Scope 3 limited to business travel (page 79)."
   },
   {
+   "ticker": "EFX",
+   "reportUrl": "https://assets.equifax.com/assets/corp/equifax_2025_climate_report",
+   "reportYear": "2025",
+   "pages": 17,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Equifax says it is committed to reaching net-zero greenhouse gas emissions by 2040 (pages 2 and 14). Equifax has committed to a 54.6% cut in absolute Scope 1 and 2 greenhouse gas emissions by 2032 from a 2019 base year, a near-term target that the Science Based Targets initiative (SBTi) validated in 2023 (pages 2 and 14). Equifax has a Scope 3 target for 73% of its suppliers by spend, covering purchased goods and services and capital goods, to have science-based targets by 2027 (page 15).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 1,134 metric tons of CO2e (page 16).",
+   "standards": "The report says it is presented in accordance with IFRS S1 and IFRS S2, the sustainability disclosure standards issued by the International Sustainability Standards Board (page 2). Equifax says it submits the CDP survey and that its 2025 submission reflects fiscal year 2024 data (page 9).",
+   "assurance": ""
+  },
+  {
    "ticker": "EL",
    "reportUrl": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
    "reportYear": "2026",
@@ -922,6 +1104,19 @@
    "emissions": "Scope 1 emissions were 33.0 thousand metric tons of CO2e (pages 72, 73 and 99). Market-based Scope 2 emissions were 1.4 thousand metric tons of CO2e, and location-based Scope 2 emissions were 59.3 thousand metric tons of CO2e (pages 72, 73 and 99). Scope 3 emissions were 1,420.4 thousand metric tons of CO2e for the categories that the company reports (pages 72, 73 and 99).",
    "standards": "The report says it was prepared with reference to the GRI Standards and is aligned to the recommendations of SASB, TCFD and TNFD (page 2). The Estée Lauder Companies says it is guided by the GHG Protocol in reporting its energy and greenhouse gas emissions metrics (page 97).",
    "assurance": "The report says PricewaterhouseCoopers LLP performed a limited assurance engagement on certain environmental and social metrics, and it marks the fiscal 2026 Scope 1 and Scope 2 emissions figures as assured by that firm (pages 2, 72 and 99). Within Scope 3, the report marks the fiscal 2026 figures for category 2 (capital goods) and category 3 (fuel and energy-related activities) as assured by PricewaterhouseCoopers LLP (pages 73 and 88)."
+  },
+  {
+   "ticker": "ELV",
+   "reportUrl": "https://www.elevancehealth.com/content/dam/elevance-health/documents/ELV_2025_Impact_Report.pdf",
+   "reportYear": "2025",
+   "pages": 26,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Elevance Health commits to a 46.2% cut in absolute Scope 1 emissions by 2030 from a 2019 base year, and says its near-term target is approved by the SBTi and aligned with a 1.5°C pathway (page 15). It commits to keep actively sourcing 100% renewable electricity each year through 2030 (page 15). It commits that by 2028, science-based targets will be in place at 75% of its suppliers by spend, covering purchased goods and services (page 15).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 12,478 metric tons of CO2e (page 24). Market-based Scope 2 emissions were 0 metric tons of CO2e, and location-based Scope 2 emissions were 73,766 metric tons of CO2e (page 24). Scope 3 emissions were 5,218,817 metric tons of CO2e for the categories that the company reports (page 24).",
+   "standards": "The report includes a SASB table that lists metrics by code next to the company's 2025 disclosures (page 25). Elevance Health says its approach to climate risk is disclosed in its TCFD report (page 15).",
+   "assurance": "Elevance Health says it engaged a third party to provide assurance on selected performance metrics and its double materiality assessment, and refers readers to the assurance statement (page 23)."
   },
   {
    "ticker": "EOG",
@@ -1041,6 +1236,32 @@
    "assurance": "The report says PricewaterhouseCoopers LLP provided limited assurance on Ford's separate Sustainability Statement, which contains its 2025 CSRD disclosures (page 125). The report says greenhouse gas emissions for some of Ford's manufacturing operations are verified by a third party under local emission trading scheme rules, separately from the Sustainability Statement (page 125)."
   },
   {
+   "ticker": "FCX",
+   "reportUrl": "https://fcx.com/sites/fcx/files/documents/sustainability/FCX_Sustainability_Overview_July2026.pdf",
+   "reportYear": "2026",
+   "pages": 44,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "FCX aspires to net zero in 2050 for its Scope 1 and 2 greenhouse gas emissions, and anticipates that it may need offsets and removals to balance residual emissions (page 37). FCX reports 2030 targets for Scope 1 and 2 greenhouse gas emissions against a 2018 baseline: emissions intensity reductions of 15% at Americas Copper and 30% at PTFI (Grasberg) in Indonesia, and emissions reductions of 50% at Atlantic Copper and 35% at its primary molybdenum sites (pages 8 and 37).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report lists the SASB Standards, the Task Force on Climate-related Financial Disclosures, the Taskforce on Nature-related Financial Disclosures and the OECD among its sustainability reporting frameworks (page 31). FCX states a commitment to align with the Taskforce on Nature-related Financial Disclosures (TNFD) and says the TNFD LEAP approach informed its 2025 assessment of its most relevant nature-related risks and opportunities (page 18).",
+   "assurance": "The report says the assurance statements for FCX's greenhouse gas emissions are available in the 2025 Annual Report on Sustainability on the company's website (page 36). FCX reports that it has achieved the Copper Mark and Molybdenum Mark, as applicable, at all its operating sites, and says the Copper Mark requires third-party assurance of site performance and independent validation every three years (page 8)."
+  },
+  {
+   "ticker": "FDS",
+   "reportUrl": "https://www.factset.com/resources/asset/9693c540-04a7-4fa5-9a28-2e50a38839e3/FactSet-2025-Impact-Report.pdf",
+   "reportYear": "2025",
+   "pages": 46,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "FactSet lists a target to reach net-zero Scope 1 and Scope 2 emissions by 2040 (page 22). FactSet lists targets to cut absolute Scope 1 and Scope 2 emissions by 45% and absolute Scope 3 emissions by 25% by FY30, each from an FY23 base year, and describes both targets as SBTi-approved (page 22).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 2,522 metric tons of CO2e (pages 4 and 20). Market-based Scope 2 emissions were 5,058 metric tons of CO2e (pages 4 and 20). Scope 3 emissions were 90,738 metric tons of CO2e for the categories that the company reports (pages 4, 20 and 21).",
+   "standards": "The report references the SASB Standards for Professional & Commercial Services, and FactSet says it reports with reference to the GRI Standards (page 4). FactSet says it reports its Scope 1, Scope 2 and Scope 3 emissions in accordance with the Greenhouse Gas Protocol (page 20).",
+   "assurance": "FactSet says it obtains third-party assurance over its greenhouse gas emissions (page 4). FactSet reports that its FY23 to FY25 emissions, calculated under an updated methodology, have been subject to third-party validation, and that the assurance statements are on its sustainability website (page 19)."
+  },
+  {
    "ticker": "FERG",
    "reportUrl": "https://s201.q4cdn.com/465729859/files/doc_downloads/esg/2025/Ferguson_Sustainability_Report_FY2025.pdf",
    "reportYear": "2025",
@@ -1078,6 +1299,19 @@
    "emissions": "Scope 1 emissions were 10,445 metric tons of CO2e (pages 69, 76 and 79). Market-based Scope 2 emissions were 32,869 metric tons of CO2e, and location-based Scope 2 emissions were 41,371 metric tons of CO2e (pages 76 and 79). Scope 3 emissions were 380,832 metric tons of CO2e for the categories that the company reports (pages 69, 76 and 79).",
    "standards": "FIS says the report was prepared with reference to the GRI 2021 Universal Standards and the SASB 2023 standard for Software & IT Services (page 69). FIS says the ISSB disclosure framework (IFRS S1 and IFRS S2) informed its 2025 refresh of its 2023 climate risk assessment, and it structures its climate risk discussion around the four pillars of the TCFD framework (page 56).",
    "assurance": "FIS says an independent accounting firm, KPMG LLP, provided limited assurance on its Scope 1 and Scope 2 emissions and its energy consumption for 2025 (pages 45, 75, 76 and 77)."
+  },
+  {
+   "ticker": "FISV",
+   "reportUrl": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf",
+   "reportYear": "2025",
+   "pages": 35,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Fiserv has a near-term target to cut its Scope 1 and market-based Scope 2 emissions 56% by 2033 from a 2023 base year (pages 14 and 15). Fiserv lists a target for 25% of its suppliers, measured by spend, to engage with it on greenhouse gas emissions and provide information on their emissions (page 15).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 27,009 metric tons of CO2e (pages 14 and 15). Market-based Scope 2 emissions were 75,350 metric tons of CO2e, and location-based Scope 2 emissions were 90,722 metric tons of CO2e (pages 14 and 15). Scope 3 emissions were 676,399 metric tons of CO2e for the categories that the company reports (pages 14 and 15).",
+   "standards": "Fiserv says it reported the information in its GRI content index for 2025 with reference to the GRI Standards (page 32). The report describes itself as informed by the draft European Sustainability Reporting Standards (ESRS) and the ISSB's IFRS standards, and says the company's separate Climate-Related Risk Disclosure is aligned with the TCFD recommendations (pages 3 and 5).",
+   "assurance": "The report states that it has not been externally assured (pages 5 and 32)."
   },
   {
    "ticker": "FITB",
@@ -1288,6 +1522,19 @@
    "assurance": ""
   },
   {
+   "ticker": "GRMN",
+   "reportUrl": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2025.pdf",
+   "reportYear": "2025",
+   "pages": 9,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Garmin has set a target to cut its Scope 1 and market-based Scope 2 emissions by approximately 60% by 2035 from a 2024 baseline, calculated under an absolute reduction method (page 5). Garmin says that achieving its 2035 emissions reduction target depends in large part on external factors such as regulatory changes and the availability and practicality of alternative energy sources (page 5).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 9,860 metric tons of CO2e (page 5). Market-based Scope 2 emissions were 49,007 metric tons of CO2e (page 5). Scope 3 emissions were 1,108,089 metric tons of CO2e for the categories that the company reports (page 5).",
+   "standards": "The report says that its section on climate governance, strategy, risk management and metrics is in line with the Swiss Ordinance on Climate Disclosures, and so indirectly with the TCFD recommendations (page 4). Garmin says its 2025 greenhouse gas emissions are calculated using the GHG Protocol, and for more on workforce representation it refers readers to its SASB Report on its corporate sustainability reporting webpage (pages 5 and 6).",
+   "assurance": ""
+  },
+  {
    "ticker": "GWW",
    "reportUrl": "https://s1.q4cdn.com/422144722/files/doc_downloads/2026/08/24/Grainger-2026-Impact-Report-FINAL.pdf",
    "reportYear": "2026",
@@ -1390,6 +1637,19 @@
    "emissions": "Scope 1 emissions were 43,353 metric tons of CO2e (pages 36 and 124). Location-based Scope 2 emissions were 85,420 metric tons of CO2e (pages 36 and 124). Hubbell says its 2025 greenhouse gas emissions inventory does not include data for DMC Power, which it acquired in October 2025 (page 119).",
    "standards": "Hubbell states that it reported in accordance with the GRI Standards for January 1, 2025 to December 31, 2025 (page 88). The report says it was prepared leveraging the SASB Electrical & Electronic Equipment industry standards, and that Hubbell considered the TCFD recommendations in creating it (pages 111 and 115).",
    "assurance": "Hubbell engaged ERM CVS to provide limited assurance of its 2025 total Scope 1 emissions, total location-based Scope 2 emissions and total withdrawn water (page 124)."
+  },
+  {
+   "ticker": "IBKR",
+   "reportUrl": "https://www.interactivebrokers.com/download/sustainability/IB25_SustainabilityReport_FINAL.pdf",
+   "reportYear": "2025",
+   "pages": 46,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Interactive Brokers says it prioritizes renewable energy where possible and buys match contracts and Renewable Energy Certificates, and that its ultimate goal is to eliminate market-based Scope 2 emissions (page 18). Interactive Brokers says it remains dedicated to further reductions in its location-based Scope 2 emissions and kWh usage through operational efficiencies (page 18).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 123.18 metric tons of CO2e (pages 18, 40 and 46). Market-based Scope 2 emissions were 0 metric tons of CO2e, and location-based Scope 2 emissions were 2,357.40 metric tons of CO2e (pages 18, 40 and 46). Scope 3 emissions were 73,078.17 metric tons of CO2e for the categories that the company reports (pages 18, 40 and 46).",
+   "standards": "Interactive Brokers says that in 2025 it moved its reporting of climate-related financial risk to IFRS S2, expanding on its initial introduction to climate risk under the TCFD (pages 11 and 35). The report includes a SASB index and says the company aligns its programs and initiatives with the UN Sustainable Development Goals (pages 6 and 45).",
+   "assurance": "The report includes a limited assurance verification opinion by Ramboll Americas Engineering Solutions, Inc. on the company's FY2025 greenhouse gas statement, covering Scope 1, Scope 2 and selected Scope 3 categories (page 46). The report says Ramboll's verification of the FY2025 GHG statement was performed in accordance with ISO 14064-3:2019, and it names the GHG Protocol Corporate Accounting and Reporting Standard among the criteria used to compile and assess that statement (page 46)."
   },
   {
    "ticker": "ICE",
@@ -1522,6 +1782,19 @@
    "assurance": "The report says LRQA, Inc. externally verified specified greenhouse gas emissions, energy data and select social data for FY25 with limited assurance (page 23). It says LRQA, Inc. also reverified select FY19 and FY24 greenhouse gas emissions data with limited assurance, after a restatement of employee commuting emissions (page 23)."
   },
   {
+   "ticker": "JBHT",
+   "reportUrl": "https://investor.jbhunt.com/~/media/Files/J/jb-hunt-ir/documents/sustainability-data-supplement/2025-sustainability-data-supplement.pdf",
+   "reportYear": "2025",
+   "pages": 26,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "The report says the company aims to cut the intensity of its Scope 1 and Scope 2 carbon emissions, measured per million company operated ton-miles, 32% by 2034, a goal announced in 2022 (pages 6 and 16). The report says the company's ability to draw on biofuel capacity in the market affects its decarbonization goal (page 6).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 1,786,516 metric tons of CO2e (page 16). Scope 2 emissions were 16,829 metric tons of CO2e (page 16). Scope 3 emissions were 2,934,027 metric tons of CO2e for the categories that the company reports (page 16).",
+   "standards": "The report says it was prepared in reference to the GRI Standards and in alignment with the SASB and TCFD frameworks (pages 9 and 21). The report says the company follows the GLEC Framework for calculating greenhouse gas emissions and also discloses voluntarily through CDP (page 9).",
+   "assurance": "The report says TÜV SÜD America, Inc., an independent third party, audited Scope 1, 2 and partial Scope 3 carbon data in accordance with ISO 14064-3:2019, with reasonable assurance for Scope 1 and 2 and limited assurance for Scope 3 (page 9)."
+  },
+  {
    "ticker": "JBL",
    "reportUrl": "https://www.jabil.com/dam/jcr:6437dea3-e6e3-4f38-ae36-085b0aade185/2025%20Sustainability%20Report_Final_May%2028,%202026%20Update.pdf",
    "reportYear": "2025",
@@ -1572,6 +1845,19 @@
    "emissions": "Scope 1 emissions were 305,468 metric tons of CO2e (page 41). Market-based Scope 2 emissions were 34,702 metric tons of CO2e, and location-based Scope 2 emissions were 173,386 metric tons of CO2e (page 41). Scope 3 emissions were 11,140,669 metric tons of CO2e for the categories that the company reports (page 41). KDP says its Scope 3 emissions do not include activity data from Ghost, acquired in 2024, or Dyla, acquired in 2025 (page 42).",
    "standards": "The report says it was created with reference to the GRI Index and is in alignment with the SASB Standards, and that KDP accounts for its Scope 1, 2 and 3 emissions in accordance with the GHG Protocol (pages 36 and 42). The report refers readers to KDP's Climate Risk Management Report, which it says is aligned with TCFD's Final Report of Recommendations (page 11).",
    "assurance": "KDP says ERM CVS provided limited third-party assurance on certain of its sustainability performance metrics for 2025 (page 36). The report marks KDP's 2025 Scope 1 emissions, its market-based and location-based Scope 2 emissions and some Scope 3 categories as data with limited assurance completed by ERM CVS (pages 41 and 42)."
+  },
+  {
+   "ticker": "KEYS",
+   "reportUrl": "https://www.keysight.com/us/en/assets/7126-1043/corporate-reports/2025-Corporate-Social-Responsibility-Progress-Report.pdf",
+   "reportYear": "2025",
+   "pages": 28,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Keysight aims for net zero Scope 1 and 2 greenhouse gas emissions and 100% renewable electricity by the end of fiscal year 2040, and for 55% renewable electricity by the end of fiscal year 2030 (pages 17 and 25). Keysight commits to cut absolute Scope 1 and 2 greenhouse gas emissions 42% by fiscal year 2030 from a fiscal year 2021 base year, a near-term science-based target that the report says the Science Based Targets initiative (SBTi) has approved (pages 17 and 25). Keysight commits that 73% of its customers, measured by emissions and covering use of sold products, will have science-based targets in place by fiscal year 2028 (pages 17 and 25).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report links to a separate 2025 Corporate Social Responsibility Data Report, listed as holding GRI, SASB and additional human capital data, and to a 2023 TCFD Report (page 27). Keysight says its fiscal year 2025 CSR disclosures are aligned to material topics that it describes as aligned with the European Union Corporate Sustainability Reporting Directive (CSRD), and that its key impact goals support multiple United Nations Sustainable Development Goals (pages 11, 12 and 25).",
+   "assurance": ""
   },
   {
    "ticker": "KKR",
@@ -1636,6 +1922,19 @@
    "emissionsFor": "fiscal 2024",
    "emissions": "Scope 1 emissions were 2,240,536 metric tons of CO2e (pages 2, 34 and 35). Market-based Scope 2 emissions were 2,675,836 metric tons of CO2e, and location-based Scope 2 emissions were 2,709,318 metric tons of CO2e (pages 2, 34 and 35). Scope 3 emissions were 110,249,834 metric tons of CO2e for the categories that the company reports (pages 2, 34 and 35).",
    "standards": "The report includes a SASB index with disclosures in alignment with the SASB Food Retailers & Distributors Standard, and a TCFD index that points to where its reporting responds to the TCFD recommended disclosures (pages 2 and 67). Kroger says it calculates its GHG emissions using the GHG Protocol methodology (page 35).",
+   "assurance": ""
+  },
+  {
+   "ticker": "LEN",
+   "reportUrl": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/documents/governance-documents/Lennar%202023%20Social%20Responsibility%20Report.pdf",
+   "reportYear": "2023",
+   "pages": 30,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "",
+   "emissionsFor": "fiscal 2022",
+   "emissions": "Scope 1 emissions were 10,515 metric tons of CO2e (page 9). Location-based Scope 2 emissions were 34,064 metric tons of CO2e (page 9). Scope 3 emissions were 14,827,169 metric tons of CO2e for the categories that the company reports (page 9).",
+   "standards": "Lennar says it hired a third-party sustainability expert in 2022 to evaluate and measure its Scope 1, 2 and 3 greenhouse gas emissions in accordance with the GHG Protocol (page 9). Lennar says it is inspired by the 17 United Nations Sustainable Development Goals as it evolves its sustainability strategy, and that it supports the goals that align most closely with its business activities (page 29).",
    "assurance": ""
   },
   {
@@ -1717,6 +2016,19 @@
    "assurance": "lululemon says it obtained limited assurance from PwC on its 2025 Scope 1 and Scope 2 greenhouse gas emissions, including both location-based and market-based Scope 2 (page 3). The report says that, apart from the 2025 Scope 1 and Scope 2 emissions, its information is not assured unless expressly stated otherwise (page 3)."
   },
   {
+   "ticker": "LUV",
+   "reportUrl": "https://www.southwest.com/swa-resources/pdfs/sustainability/SWA-Planet-Report-2025-2.pdf",
+   "reportYear": "2025",
+   "pages": 32,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Southwest has a goal of net zero carbon emissions by 2050 that covers only Scope 1, Scope 2 and Scope 3 Category 3 emissions and excludes emissions tied to non-fuel products and services (pages 15 and 28). Southwest has a goal to reduce its carbon emissions intensity by 50% by 2035 from a 2019 baseline, covering Scope 1, Scope 2 and Scope 3 Category 3 (upstream jet fuel) emissions per available seat mile and counting sustainable aviation fuel use but not carbon offsets (pages 7, 15 and 28). Southwest has a goal to replace 10% of its total jet fuel consumption with sustainable aviation fuel by 2030 (pages 7 and 9).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 20,769,300 metric tons of CO2e (pages 5 and 25). Market-based Scope 2 emissions were 9,541 metric tons of CO2e, and location-based Scope 2 emissions were 30,001 metric tons of CO2e (pages 5 and 25).",
+   "standards": "The report says it includes disclosures that are informed by the Task Force on Climate-related Financial Disclosures (TCFD), and it contains a TCFD index (pages 3 and 27). The report includes an assurance statement that lists the Greenhouse Gas Protocol (GHG Protocol) as the calculation and reporting criteria for Southwest's 2025 greenhouse gas inventory (page 26).",
+   "assurance": "The report includes an assurance statement in which WSP USA Inc. gives reasonable assurance for Southwest's 2025 Scope 1, Scope 2 and certain Scope 3 emissions, and limited assurance for its Scope 3 Category 5 emissions from waste (pages 3 and 26). The report lists ISO 14064-3:2019 as the verification standard for the third-party review of Southwest's 2025 greenhouse gas inventory (pages 3 and 26)."
+  },
+  {
    "ticker": "LYB",
    "reportUrl": "https://cdn.brandfolder.io/EZH48IU3/as/79f7mrbgb9vtj3pqn7nxxrm/LYB_Sustainability_Report.pdf",
    "reportYear": "2025",
@@ -1754,6 +2066,19 @@
    "emissions": "",
    "standards": "The report says it discloses in reference to the GRI Standards and reflects the SASB and TCFD frameworks (page 22).",
    "assurance": ""
+  },
+  {
+   "ticker": "MAS",
+   "reportUrl": "https://masco.com/wp-content/uploads/2026/08/Collateral_Corporate_ESG_Report_v7.pdf",
+   "reportYear": "2025",
+   "pages": 33,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Masco reports a target to cut its absolute, market-based Scope 1 and 2 greenhouse gas emissions 50% by 2030 from a 2020 base year (page 10). Masco says that data process improvements and portfolio changes triggered a re-baseline of its 2020 base year for carbon emissions reporting, in accordance with the GHG Protocol and its own Inventory Management Plan (page 10).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 50 thousand metric tons of CO2e (page 12). Market-based Scope 2 emissions were 28 thousand metric tons of CO2e, and location-based Scope 2 emissions were 84 thousand metric tons of CO2e (page 12).",
+   "standards": "The report says it contains Standard Disclosures from the GRI Sustainability Reporting Guidelines, SASB, the TCFD and the United Nations Sustainable Development Goals (page 30). Masco says it reports on its carbon emissions in detail through the CDP (page 12).",
+   "assurance": "The report says that external assurance was not sought for it and that no independent third party has verified it (pages 29 and 32)."
   },
   {
    "ticker": "MCHP",
@@ -2094,6 +2419,19 @@
    "assurance": "The report states that a third party verified its emissions data, and it lists a separate third-party verification letter for fiscal year 2025 greenhouse gas emissions (pages 18 and 42). It says a third party provided limited assurance of its progress toward its FY27 target to reduce absolute Scope 1 and 2 emissions by 35% from a FY21 base year (page 17)."
   },
   {
+   "ticker": "PAYX",
+   "reportUrl": "https://www.paychex.com/sites/default/files/2026-09/paychex-corporate-responsibility-report-2026.pdf",
+   "reportYear": "2026",
+   "pages": 43,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Paychex states an ambition, which it announced in 2021, to reach net-zero greenhouse gas emissions by 2050 (pages 3 and 29). Paychex says that in 2022 it set greenhouse gas emissions reduction ambitions for 2030 and 2040 against an FY19 baseline year (page 29). Paychex says it has emissions reduction targets for these Scope 3 categories: business travel, employee commuting, upstream leased assets, and upstream transportation and distribution (page 30).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 2,364.253 metric tons of CO2e (page 32). Market-based Scope 2 emissions were 5,796.816 metric tons of CO2e, and location-based Scope 2 emissions were 5,723.186 metric tons of CO2e (page 32). Paychex says it restated its FY19 through FY25 emissions to include Paycor, which it acquired in April 2025, and that the restated figures are based in part on estimates (pages 31 and 32).",
+   "standards": "The report says it was prepared with reference to the GRI Standards and that it follows the SASB standards for the Software & IT Services industry (page 43). The report lists the Greenhouse Gas Protocol Corporate Accounting and Reporting Standard as the reporting standard for the company's Scope 1, Scope 2 and Scope 3 emissions for FY19 through FY25 (page 38).",
+   "assurance": "Paychex says that in FY26 a third party verified, at a limited assurance level, the FY25 emissions it originally reported, which the report restates to include Paycor (page 32)."
+  },
+  {
    "ticker": "PCG",
    "reportUrl": "https://www.pgecorp.com/assets/pgecorp/csr/csr-2026/assets/pge-csr-2026.pdf",
    "reportYear": "2026",
@@ -2105,6 +2443,19 @@
    "emissions": "Scope 1 emissions were 3.06 million metric tons of CO2e (page 56). Scope 2 emissions were 0.46 million metric tons of CO2e (page 56). Scope 3 emissions were 37.70 million metric tons of CO2e for the categories that the company reports (page 56). PG&E says its voluntary greenhouse gas emissions inventory for 2025 is undergoing third-party verification before it is finalized with The Climate Registry (page 56).",
    "standards": "The report says it aligns with the voluntary frameworks of the Global Reporting Initiative, the Task Force on Climate-Related Financial Disclosures, the Sustainability Accounting Standards Board and the United Nations Sustainable Development Goals (page 2).",
    "assurance": "The report describes third-party verification of PG&E's voluntary greenhouse gas emissions inventory for 2025 as still under way, to be completed before the inventory is finalized with The Climate Registry (page 56)."
+  },
+  {
+   "ticker": "PEG",
+   "reportUrl": "https://corporate.pseg.com/-/media/PSEG/Corporate/EnvironmentalSocialGovernance/climate-progress-update2026.ashx",
+   "reportYear": "2026",
+   "pages": 12,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "PSEG says it is adjusting its 2030 net zero climate target to a goal of net zero greenhouse gas emissions by 2050, and that the 2050 goal includes direct (Scope 1) and indirect (Scope 2) emissions across its business operations (page 2). PSEG says its ability to achieve its 2050 net zero goal, and the pace of its progress, could, and likely will, be affected by transition risks, including federal or state policy and regulation, the availability and affordability of technology, market demands and customer needs (page 2).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "",
+   "assurance": ""
   },
   {
    "ticker": "PEP",
@@ -2235,6 +2586,19 @@
    "emissions": "Scope 1 emissions were 30,388 metric tons of CO2e (page 31). Market-based Scope 2 emissions were 898 metric tons of CO2e, and location-based Scope 2 emissions were 115,652 metric tons of CO2e (page 31). Scope 3 emissions were 75,859 metric tons of CO2e for the categories that the company reports (pages 31 and 63). PNC's Scope 3 figure covers sources such as commuting and air travel, and the report gives the financed emissions of its loans and investments in a separate table (page 31).",
    "standards": "The report says it was prepared in accordance with the GRI Universal Standards, that PNC also discloses metrics in alignment with SASB sector standards, and that PNC uses The Greenhouse Gas Protocol to calculate its emissions (pages 44 and 63). PNC says its 2025 report is its first in alignment with the IFRS S2 standard, moving from the TCFD framework, and that it is still working to fully conform to the ISSB framework, with partial fulfillment of some recommendations (pages 44, 61 and 62).",
    "assurance": "The report says Keramida provided limited assurance of PNC's GHG emissions inventory, covering Scope 1, Scope 2 and selected Scope 3 categories, and of its energy and water consumption data, and it lists a 2025 PNC Verification Statement (page 50). The report says Keramida provided verification of PNC's progress toward its operational targets (page 50)."
+  },
+  {
+   "ticker": "PNR",
+   "reportUrl": "https://www.pentair.com/content/dam/extranet/enterprise/digital/enterprise-pages/pentair-sustainability-report-2025.pdf",
+   "reportYear": "2025",
+   "pages": 46,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Pentair has a target, announced in 2025, to cut Scope 1 and 2 greenhouse gas emissions 60% by 2030 from a 2019 baseline, and the report's chart of this target uses market-based emissions (pages 15 and 45).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 25,189.7 metric tons of CO2e (pages 37 and 38). Market-based Scope 2 emissions were 34,203.4 metric tons of CO2e, and location-based Scope 2 emissions were 54,391.6 metric tons of CO2e (pages 37 and 38). Scope 3 emissions were 36,744,047.8 metric tons of CO2e for the categories that the company reports (pages 37 and 38).",
+   "standards": "Pentair says the metrics in its Sustainability Data Index reference select GRI and SASB metrics, and that its Scope 1, 2 and 3 emissions inventory follows the GHG Protocol Corporate Accounting and Reporting Standard (pages 33 and 36). Pentair says the information in its climate-related disclosures index was prepared with reference to the TCFD recommendations and IFRS S2 guidance (page 44).",
+   "assurance": "Pentair reports that LRQA provided limited assurance on its 2025 Scope 1 and 2 emissions, energy use and water withdrawal, and on Scope 3 emissions only for purchased goods and services (Category 1) and use of sold products (Category 11) (page 34). The report includes an LRQA statement that gives limited assurance on Pentair's restated Scope 1 and 2 emissions, energy use and water withdrawal for calendar years 2019 to 2024 (page 34)."
   },
   {
    "ticker": "PNW",
@@ -2393,6 +2757,19 @@
    "assurance": ""
   },
   {
+   "ticker": "SHW",
+   "reportUrl": "https://corporate.sherwin-williams.com/content/dam/sherwin/corp/corp-aem-sherwin/sustainability/sustainability-reports/2025/documents-downloads/Sherwin-Williams%202025%20Sustainability%20Report.pdf.coredownload.pdf",
+   "reportYear": "2025",
+   "pages": 52,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Sherwin-Williams aims to cut its absolute Scope 1 and 2 GHG emissions 30% by 2030 from a 2019 baseline, and its chart of progress toward the goal uses market-based Scope 2 emissions (pages 13 and 28). Sherwin-Williams aims to raise electricity from renewable sources to 50% of its total electricity usage by 2030 from a 2019 baseline, and it counts on-site generation and renewable energy certificates from virtual power purchase agreements and renewable utility contracts as renewable energy (pages 14 and 29). Sherwin-Williams says in its section on Scope 3 emissions that its approach is to focus on actions within its control rather than to set a formal goal in that area (page 15).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 418,358 metric tons of CO2e (pages 27 and 28). Market-based Scope 2 emissions were 134,860 metric tons of CO2e, and location-based Scope 2 emissions were 252,391 metric tons of CO2e (pages 27 and 28). Scope 3 emissions were 18,123,290 metric tons of CO2e for the categories that the company reports (pages 27 and 28).",
+   "standards": "The report says it was prepared with reference to frameworks that include the GHG Protocol Corporate Accounting and Reporting Standard, GRI, SASB, TCFD and TNFD (pages 2 and 27). Sherwin-Williams says it reported the information in its GRI content index for 2025 with reference to the GRI Standards, and that it is reporting to the SASB Chemicals standard (pages 35 and 47).",
+   "assurance": "Sherwin-Williams reports limited assurance over its Scope 1 and Scope 2 emissions disclosures, which it lists as the only sustainability disclosures independently verified or assured for 2025 (pages 34 and 35)."
+  },
+  {
    "ticker": "SJM",
    "reportUrl": "https://www.jmsmucker.com/assets/jmsmucker/news-stories/corporate-publications/2026-corporate-impact-report.pdf",
    "reportYear": "2026",
@@ -2429,6 +2806,19 @@
    "emissionsFor": "fiscal 2024",
    "emissions": "Scope 1 emissions were 6,596 metric tons of CO2e (page 40). Market-based Scope 2 emissions were 10,409 metric tons of CO2e, and location-based Scope 2 emissions were 17,680 metric tons of CO2e (page 40). Scope 3 emissions were 3,479,956 metric tons of CO2e for the categories that the company reports (page 40).",
    "standards": "The report includes a table of SASB disclosures under the Hardware standard for the Technology & Communications sector, and an index on climate-related risks that it describes as aligned with the TCFD recommendations (pages 35 and 36). Supermicro says it reports its climate change data and disclosures to the CDP Climate Change Questionnaire (page 17).",
+   "assurance": ""
+  },
+  {
+   "ticker": "SNA",
+   "reportUrl": "https://www.snapon.com/Snap-on-Files/Investors/SASB-Index/Snap-on-2025-Climate-Data.pdf",
+   "reportYear": "2025",
+   "pages": 1,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 34,016 metric tons of CO2e (page 1). Scope 2 emissions were 55,025 metric tons of CO2e (page 1).",
+   "standards": "",
    "assurance": ""
   },
   {
@@ -2484,6 +2874,19 @@
    "assurance": "STERIS says that an independent verification body verifies its GHG data, with a limited level of assurance for Scope 1, Scope 2 and Scope 3 emissions (page 7)."
   },
   {
+   "ticker": "STLD",
+   "reportUrl": "https://www.steeldynamics.com/wp-content/uploads/2024/04/2023-Sustainability-Update.pdf",
+   "reportYear": "2023",
+   "pages": 11,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Steel Dynamics has a goal for its steel mills to be carbon neutral by 2050, which the report lists with its Scope 1 and 2 GHG emissions intensity goals for the mills (pages 2 and 8). It aims to cut the Scope 1 and 2 GHG emissions intensity of its steel mills 50% by 2030, with 2018 as its baseline year, and says it has achieved its 2025 goal of a 20% reduction (pages 8 and 9). It has a goal of 30% renewable electricity at its steel mills by 2030 and says it has achieved its 2025 goal of 10% (pages 8 and 9).",
+   "emissionsFor": "2023",
+   "emissions": "Scope 1 emissions were 2,750,371 metric tons of CO2e (page 7). Scope 2 emissions were 2,314,679 metric tons of CO2e (page 7).",
+   "standards": "The report says the company provided metrics using the Global Reporting Initiative (GRI) and the SASB Iron & Steel Producers Standards (page 2).",
+   "assurance": "Steel Dynamics reports that a third party verified its companywide 2023 Scope 1 and 2 emissions data and the 2023 Scope 1, 2 and 3 emissions data of its steel mills in accordance with ISO 14064-3: 2019 (page 7)."
+  },
+  {
    "ticker": "STX",
    "reportUrl": "https://www.seagate.com/content/dam/seagate/assets/sustainability/files/seagate-fy2025-sustainability-report.pdf",
    "reportYear": "2025",
@@ -2508,6 +2911,32 @@
    "emissions": "Scope 1 emissions were 8,584 thousand metric tons of CO2e (pages 19 and 57). Market-based Scope 2 emissions were 2,229 thousand metric tons of CO2e, and location-based Scope 2 emissions were 2,310 thousand metric tons of CO2e (pages 19 and 57). Scope 3 emissions were 11,499 thousand metric tons of CO2e for the categories that the company reports (pages 19, 20, 57 and 58). Smurfit Westrock says its Scope 1 and 2 figures cover its global manufacturing operations, leave out sites that it closed during 2025, and count combustion sources only, without fugitive methane from landfills that it owns (page 61).",
    "standards": "Smurfit Westrock says its report was prepared with reference to the GRI Standard 2021 and was guided by TCFD, SASB, the UN Sustainable Development Goals and the text of the ESRS (pages 2 and 61). Smurfit Westrock says its GHG data are calculated using the GHG Protocol and include combustion sources only (page 61).",
    "assurance": "Smurfit Westrock says it engaged KPMG to provide external limited assurance for its entire 2025 Sustainability Report (page 61). The report includes KPMG's limited assurance report on the sustainability information for the year ended 31 December 2025, which says the work was conducted in accordance with ISAE 3000 (Revised) and ISAE 3410 (pages 75 and 76)."
+  },
+  {
+   "ticker": "SWK",
+   "reportUrl": "https://www.stanleyblackanddecker.com/sites/default/files/2026-07/2025_sbd_impact_report_0.pdf",
+   "reportYear": "2025",
+   "pages": 30,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Stanley Black & Decker aims to cut absolute Scope 1 and 2 emissions 42% by 2030 from a 2022 baseline, using market-based Scope 2 that accounts for renewable energy credits, and says the Science Based Targets initiative validated the target (page 4). It aims to cut Scope 3 emissions intensities 52% by 2030 from a 2022 baseline for categories 1, 4 and 11, which cover purchased goods and services, upstream transportation and distribution, and the use of sold products, and says the Science Based Targets initiative validated the target (pages 4, 18 and 25). It aims for 67% of its direct suppliers, measured by spend with direct Tier 1 suppliers, to set Scope 1 and 2 emissions reduction targets by 2027 (page 4).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 94,656 metric tons of CO2e (page 25). Market-based Scope 2 emissions were 156,214 metric tons of CO2e, and location-based Scope 2 emissions were 277,106 metric tons of CO2e (page 25).",
+   "standards": "Stanley Black & Decker says the information in its GRI content index covers January 1, 2025 through December 31, 2025 and is reported with reference to the GRI Standards (page 26). It says it publishes disclosures under the SASB section Industrial Machinery and Goods, and the report includes a SASB index (pages 24 and 28).",
+   "assurance": "The report says data on the company's 2025 reduction in Scope 1 and 2 emissions is audited annually by a third-party assurance provider (page 15). The report refers to the company's 2025 Assurance Statement for external assurance (page 26)."
+  },
+  {
+   "ticker": "SWKS",
+   "reportUrl": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2025.pdf",
+   "reportYear": "2025",
+   "pages": 32,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Skyworks targets an 85% cut in the combined Scope 1 and 2 CO2e emissions of its factory operations by 2030, from a 2018 baseline (page 12). Skyworks says it is seeking to source more renewable energy as a key part of reaching its greenhouse gas emissions reduction target (page 11).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report says it aligns with the TCFD guidelines and with the topics that SASB sets for the semiconductor industry, and that its appendix notes omissions and variations where applicable (pages 8 and 28). Skyworks says it reports its CO2e reduction targets, its progress and its Scope 3 emissions for business travel through CDP (pages 12 and 27).",
+   "assurance": "Skyworks says it has Cameron-Cole, an independent environmental services firm, verify its CO2e emissions and water use data (page 10). The report prints a verification opinion in which Cameron-Cole found no evidence of material errors, omissions or misstatements in the company's FY2025 GHG statement and found that the inventory's methods, processes and systems conform to the GHG Protocol (page 10)."
   },
   {
    "ticker": "SYF",
@@ -2560,6 +2989,19 @@
    "emissions": "Scope 1 emissions were 512,659 metric tons of CO2e (pages 2 and 12). Market-based Scope 2 emissions were 200,418 metric tons of CO2e (pages 2 and 12). Scope 3 emissions were 3,574,196 metric tons of CO2e for the categories that the company reports (pages 2 and 12). The report, dated July 2026, lists its statement of FY2025 GHG emissions with assurance still to come (page 20).",
    "standards": "Molson Coors says it has aligned with the requirements of standards that include TCFD and SASB, and that disclosures against each are in its Disclosures Appendix (page 2). The report lists the UN Global Compact and a UN SDGs Impact Summary under its linked Disclosures Appendix, and it points to a CDP Climate Change submission for further details on climate-related risks (pages 14 and 20).",
    "assurance": "Molson Coors says it engaged Grant Thornton LLP for limited assurance over FY2025 Scope 1, location-based and market-based Scope 2, and Scope 3 Categories 3 and 9 emissions, and the report, dated July 2026, marks the assurance as still to come (pages 2 and 20). It says that, except for the GHG emissions metrics identified in the limited assurance statement, the report's information has not been independently assured (page 2)."
+  },
+  {
+   "ticker": "TDY",
+   "reportUrl": "https://www.teledyne.com/en-us/About-Us/Documents/teledyne-technologies-incorporated-corporate-social-responsibility-2026.pdf",
+   "reportYear": "2026",
+   "pages": 12,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Teledyne aims to cut Scope 1 and Scope 2 greenhouse gas emissions from its operations, normalized for revenue, to 40% below 2020 levels by fiscal year 2040 (page 5).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 61,181 metric tons of CO2e (pages 4 and 6). Scope 2 emissions were 59,211 metric tons of CO2e (pages 4 and 6). Teledyne says its total emissions for fiscal years 2020 through 2025 include emissions from businesses acquired after 2020, as if those businesses had been owned in 2020 (page 6).",
+   "standards": "Teledyne says its emissions were calculated according to the methodology in the March 2004 revised edition of the GHG Protocol corporate accounting and reporting standard (page 4). The report lists SASB and GRI standard codes in its 2025 tables of greenhouse gas emissions and energy (page 4).",
+   "assurance": "Teledyne says the data in the report are good-faith estimates that have not been externally audited (page 12)."
   },
   {
    "ticker": "TGT",
@@ -2627,6 +3069,19 @@
    "assurance": "Take-Two reports limited assurance from Apex Companies LLC against ISO 14064-3 for its estimated fiscal year 2026 emissions from capital goods (Scope 3.2), purchased goods and services (Scope 3.1), Scope 1 and Scope 2 (page 36)."
   },
   {
+   "ticker": "TWLO",
+   "reportUrl": "https://www.twilio.com/content/dam/twilio-com/2025-gir/2025%20Twilio%20Impact%20Factsheet.pdf",
+   "reportYear": "2025",
+   "pages": 18,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Twilio has a target to cut absolute Scope 1 and 2 emissions 54.6% by 2032 from a 2019 base year, and reports that by 2025 it had achieved a 90.8% reduction, which includes utility sourced renewable energy and renewable energy certificates (page 9). Twilio says that in 2025 it exceeded its 2032 Scope 3 goals, from a 2019 base year, to cut absolute emissions from upstream leased assets and fuel- and energy-related activities by 32.5%, and emissions from commuting and business travel, excluding accommodations and home offices, by 61.1% per full-time employee (pages 9, 12 and 13). Twilio says the Science Based Targets initiative validated its near-term emissions reduction target at the end of 2023, and it has a target for 61.8% of its suppliers by emissions, covering capital goods and purchased goods and services, to have science-based targets by 2027 (page 9).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 633.3 metric tons of CO2e (pages 12 and 13). Market-based Scope 2 emissions were 0.0 metric tons of CO2e, and location-based Scope 2 emissions were 3,726.7 metric tons of CO2e (pages 12 and 13). Scope 3 emissions were 333,249.5 metric tons of CO2e for the categories that the company reports (pages 12 and 13).",
+   "standards": "The report includes a Sustainability Accounting Standards Board (SASB) index and names nine UN Sustainable Development Goals that Twilio believes its work contributes most to addressing (pages 8 and 14). Twilio says it measured its 2019-2025 carbon footprint in accordance with the GHG Protocol's Corporate Accounting and Reporting Standard and its Corporate Value Chain (Scope 3) standard (page 12).",
+   "assurance": "Twilio says its 2025 Scope 1 and 2 emissions are verified (page 12)."
+  },
+  {
    "ticker": "TXN",
    "reportUrl": "https://www.ti.com/lit/ml/szzo174b/szzo174b.pdf?ts=1788037765816&ref_url=https%253A%252F%252Fwww.ti.com%252Fabout-ti%252Fcitizenship-community%252Foverview.html",
    "reportYear": "2025",
@@ -2638,6 +3093,19 @@
    "emissions": "Scope 1 emissions were 884,291 metric tons of CO2e (page 41). Market-based Scope 2 emissions were 806,899 metric tons of CO2e, and location-based Scope 2 emissions were 1,516,220 metric tons of CO2e (page 41). Scope 3 emissions were 2,260,095 metric tons of CO2e for the categories that the company reports (pages 41 and 42). TI says its Scope 1 figures exclude fluorinated heat transfer fluids, whose emissions it estimates were approximately 7% of its total 2025 Scope 1 and Scope 2 emissions (pages 41 and 75).",
    "standards": "TI reports the 2025 information in its GRI content index with reference to the GRI Standards and uses the SASB Standards in an index of topics for semiconductor companies (pages 52 and 68). The report partially applies IFRS S2, the climate disclosure standard issued by the International Sustainability Standards Board (ISSB), integrates the company's prior TCFD disclosure, and names CDP among the frameworks its reporting aligns with (pages 4 and 69).",
    "assurance": "TI says ERM Certification and Verification Services (ERM CVS) provided limited assurance of the company's 2025 data on Scope 1, Scope 2 and Scope 3 emissions, energy and renewable energy (page 41)."
+  },
+  {
+   "ticker": "TYL",
+   "reportUrl": "https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2025-CRR-Report.pdf",
+   "reportYear": "2025",
+   "pages": 60,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 2,123 metric tons of CO2e (pages 44, 46 and 53). Market-based Scope 2 emissions were 5,073 metric tons of CO2e, and location-based Scope 2 emissions were 6,374 metric tons of CO2e (pages 44, 46 and 53). Scope 3 emissions were 36,953 metric tons of CO2e for the categories that the company reports (pages 44, 46 and 53).",
+   "standards": "Tyler says it reported the information in its GRI content index for January 1 to December 31, 2025 with reference to the GRI Standards, and the report also presents the company's responses to the SASB Software & IT Services Standard (pages 49 and 55). Tyler says its greenhouse gas inventory is conducted in accordance with the GHG Protocol (page 53).",
+   "assurance": "Tyler says the information disclosed in its 2025 report is not externally assured (page 49). Tyler says its greenhouse gas inventory is not verified by an independent third party (page 53)."
   },
   {
    "ticker": "UBER",
@@ -2692,6 +3160,19 @@
    "assurance": "The report says Deloitte & Touche, LLP externally assured select 2024 environmental and social data, as marked in the performance table or in the footnotes of individual metrics (page 87). The report marks its 2024 Scope 1, Scope 2 and Scope 3 emissions as externally assured for the year ended December 31, 2024 (pages 81 and 82)."
   },
   {
+   "ticker": "UNP",
+   "reportUrl": "https://www.up.com/content/dam/upcom/strategy-sustainability/documents/building-america-report.pdf",
+   "reportYear": "2025",
+   "pages": 46,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Union Pacific says it has an SBTi-approved target to cut its Scope 1 and Scope 2 emissions 50.4% by 2030, measured from a 2018 baseline (page 30). Union Pacific says it has an SBTi-approved target for a 50.4% reduction by 2030, from a 2018 baseline, in Scope 3 categories 1, 2 and 3, which it describes as purchased goods and services, capital investments and well-to-tank fuel-related emissions (page 30). Union Pacific says it is committed to a target of using renewable fuel for 10-20% of its total diesel consumption by 2030 (page 33).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 9,290 thousand metric tons of CO2e (page 32).",
+   "standards": "Union Pacific says the updated climate scenario analysis that it completed in 2025 was conducted in alignment with the TCFD framework and IFRS S2 (page 24).",
+   "assurance": ""
+  },
+  {
    "ticker": "V",
    "reportUrl": "https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf",
    "reportYear": "2025",
@@ -2744,6 +3225,19 @@
    "assurance": ""
   },
   {
+   "ticker": "VRSK",
+   "reportUrl": "https://www.verisk.com/496a53/siteassets/media/corporate-social-responsibility/downloads/verisk-corporate-responsibility-report-2025.pdf",
+   "reportYear": "2025",
+   "pages": 45,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Verisk aims to cut absolute Scope 1 and 2 greenhouse gas emissions 58.8% by 2034 from a 2022 base year, and absolute Scope 3 emissions from capital goods and from purchased goods and services 58.8% over the same period (page 29). Verisk aims to cut Scope 3 emissions from business travel 63.8% per FTE by 2034 from a 2022 base year (page 29). Verisk's long-term net-zero target is to cut absolute Scope 1, 2 and 3 greenhouse gas emissions 90% by 2050 from a 2022 base year, and the report says the SBTi validated Verisk's reduction targets in January 2025 (page 29).",
+   "emissionsFor": "2024",
+   "emissions": "Scope 1 emissions were 2,387.6 metric tons of CO2e (page 28). Market-based Scope 2 emissions were 317.7 metric tons of CO2e, and location-based Scope 2 emissions were 2,983.5 metric tons of CO2e (page 28).",
+   "standards": "The report says it is in accordance with the SASB standards for Professional & Commercial Services, and its SASB disclosure says the information in the report follows guidance from that industry standard (pages 5 and 40). Verisk says it calculates its emissions using the principles and guidance of the GHG Protocol, and that it conducted a climate risk scenario analysis in 2025 in line with TCFD guidance (pages 13 and 27).",
+   "assurance": "The report says an external third party performed limited assurance on certain of Verisk's 2024 greenhouse gas emissions (page 27). The report says third-party assurance for the years 2022-2024 covered all of Verisk's Scope 1 and 2 emissions and portions of Scope 3, namely Category 6 air travel and Category 13 (page 28)."
+  },
+  {
    "ticker": "VRT",
    "reportUrl": "https://www.vertiv.com/49bc41/globalassets/documents/reports/vertiv-responsible-business-report-2025_corporate-information_global-english.pdf",
    "reportYear": "2025",
@@ -2794,6 +3288,19 @@
    "emissions": "Scope 1 emissions were 265,859 metric tons of CO2e (page 18). Market-based Scope 2 emissions were 1,458,535 metric tons of CO2e, and location-based Scope 2 emissions were 3,596,917 metric tons of CO2e (page 18). Scope 3 emissions were 13,743,238 metric tons of CO2e for the categories that the company reports (page 18).",
    "standards": "The report contains a SASB Standards index that lists metrics by SASB code for 2022, 2023 and 2024 (page 19). The report refers readers to Verizon's latest TCFD Report for more information about business continuity planning and disaster response (page 15).",
    "assurance": "Verizon says it obtains independent limited assurance of its Scope 1, 2 and 3 greenhouse gas emissions each year (page 18). Verizon says it also obtains independent limited assurance of its annual water withdrawal results, which exclude sites that do not routinely use water (page 16)."
+  },
+  {
+   "ticker": "WBD",
+   "reportUrl": "https://static-wbd-cdn.wbd.com/s3_assets/docs/2025-06/wbd_2024_impact_report.pdf",
+   "reportYear": "2024",
+   "pages": 57,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "WBD says it is committed to lowering its greenhouse gas emissions and to investing in renewable energy (page 24). The report refers to WBD's ongoing evaluation of enterprise-level GHG emissions reduction targets (page 24).",
+   "emissionsFor": "fiscal 2024",
+   "emissions": "Scope 1 emissions were 130,342 metric tons of CO2e (pages 6 and 25). Market-based Scope 2 emissions were 147,622 metric tons of CO2e, and location-based Scope 2 emissions were 139,622 metric tons of CO2e (pages 6 and 25). Scope 3 emissions were 1,084,957 metric tons of CO2e for the categories that the company reports (pages 6 and 25).",
+   "standards": "WBD says it is guided by third-party frameworks, including the SASB Media & Entertainment standard and the TCFD, and the report includes an index for each (pages 6, 51 and 52). The report says the Scope 1, Scope 2 and Scope 3 emissions inventories were prepared using guidance in the GHG Protocol (page 25).",
+   "assurance": ""
   },
   {
    "ticker": "WDC",
@@ -2913,6 +3420,19 @@
    "assurance": "The report states that no independent third party has externally assured or verified it (pages 63 and 65)."
   },
   {
+   "ticker": "WYNN",
+   "reportUrl": "https://cdn.wynnresorts.com/image/upload/visitwynn_pdfs_files/2025_ESG_Report_Wynn_Resorts.pdf",
+   "reportYear": "2025",
+   "pages": 46,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Wynn Resorts has a goal of net-zero by 2050 for its North American operations, which means reducing or offsetting all carbon dioxide that those operations produce (page 5). It aims to stop and reverse the year-over-year growth of carbon dioxide emissions from its North American operations by 2030 (page 5). It aims to raise the renewable energy that it produces or procures to at least 50 percent of total consumption by 2030 in its North American operations (page 5).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 40,308 metric tons of CO2e (page 25). Market-based Scope 2 emissions were 32,519 metric tons of CO2e, and location-based Scope 2 emissions were 64,462 metric tons of CO2e (page 25). Wynn Resorts reports its 2025 Scope 1 and Scope 2 totals for its North America properties, Wynn Las Vegas and Encore Boston Harbor, lists Wynn Aviation's emissions separately, and covers its Asia-based operations in a separate Wynn Macau, Limited report (pages 3, 24 and 25).",
+   "standards": "Wynn Resorts says it discloses information with reference to the GRI universal standards and the SASB standards, and its report presents disclosure indexes for these frameworks (page 3). It says that direct and indirect emissions from its North American operations are reported in accordance with the Corporate Accounting and Reporting Standard of the Greenhouse Gas Protocol (page 24).",
+   "assurance": "The report states that it is not externally assured (page 38)."
+  },
+  {
    "ticker": "XOM",
    "reportUrl": "https://corporate.exxonmobil.com/-/media/global/files/sustainability-report/2026/2026-sustainability-report.pdf",
    "reportYear": "2026",
@@ -2963,6 +3483,19 @@
    "emissions": "Scope 1 emissions were 3,781 metric tons of CO2e (pages 45 and 53). Market-based Scope 2 emissions were 9,857 metric tons of CO2e, and location-based Scope 2 emissions were 19,558 metric tons of CO2e (pages 45 and 53). Zebra says its report excludes data from Elo Touch Solutions, which it acquired in 2025, unless otherwise specified (page 4).",
    "standards": "Zebra says the report's narrative is aligned with frameworks including SASB and TCFD, and that it discloses its environmental impacts through annual reporting under CDP (page 4). The report includes a TCFD index and a SASB index, and says Zebra measures and reports its climate impact in alignment with the GHG Protocol (pages 10, 47 and 50).",
    "assurance": "The report states that Apex Companies, LLC verified Zebra's 2025 Scope 1, Scope 2 and Scope 3 greenhouse gas emissions at a limited level of assurance (pages 9 and 53). Zebra engaged Apex Companies, LLC to provide limited assurance of SASB metrics in its 2025 report and of its total water withdrawal for 2025, which includes data from 24 of its 131 locations (pages 54 and 55)."
+  },
+  {
+   "ticker": "ZTS",
+   "reportUrl": "https://www.zoetis.com/our-company/corporate-sustainability/downloads/zoetis-2025-sustainability-report.pdf",
+   "reportYear": "2025",
+   "pages": 35,
+   "checked": "2026-12-27",
+   "changed": "2026-12-28",
+   "goals": "Zoetis aims to become carbon neutral in its own operations by 2030, a commitment based on its Scope 1 and market-based Scope 2 emissions (pages 18 and 30). It says its approach to carbon neutrality prioritizes absolute reductions, and that it may buy third-party-verified carbon offsets as a last resort for residual Scope 1 emissions that remain by 2030 (page 19). It aims to source 100% renewable electricity across its global operations by 2030, using a mix that includes financial power purchase agreements, retail supply contracts and on-site solar (pages 18 and 21).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 122,311 metric tons of CO2e (page 30). Market-based Scope 2 emissions were 27,069 metric tons of CO2e, and location-based Scope 2 emissions were 121,287 metric tons of CO2e (page 30). Zoetis says its reported emissions totals do not include the Veterinary Pathology Group, which it acquired in 2025, except for commuting by colleagues associated with that acquisition (page 30).",
+   "standards": "Zoetis says it reports in line with the SASB standards, the TCFD framework and the UN SDGs, and that some SASB standards are not applicable to its operations as an animal health company (pages 2 and 24). It says it responds to the CDP Climate and Water questionnaire and calculates its global greenhouse gas emissions with the GHG Protocol Corporate Accounting and Reporting Standard as a basis (pages 2 and 30).",
+   "assurance": "Zoetis reports that its Scope 1 and 2 emissions received independent third-party limited assurance for the first time in 2025 (page 2). Its environment data table marks the 2025 Scope 1, market-based Scope 2 and location-based Scope 2 figures as subject to independent third-party limited assurance and refers readers to an assurance report (page 30)."
   }
  ]
 }
