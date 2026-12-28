@@ -742,6 +742,19 @@
    "assurance": "The report includes a statement in which LRQA gives limited assurance on Carnival Corporation's Category 1 (direct) and Category 2 (imported energy) greenhouse gas emissions and selected sustainability data for fiscal year 2025 (pages 76 and 77). The report says LRQA gave limited assurance on the company's other indirect greenhouse gas emissions, listed as Categories 3, 4, 5 and 6, for June 1, 2024 to May 31, 2025 (page 76)."
   },
   {
+   "ticker": "CDW",
+   "reportUrl": "https://webobjects2.cdw.com/is/content/CDW/cdw/on-domain-ca/cdw-branded/cdwbrreport110626.pdf",
+   "reportYear": "2025",
+   "pages": 37,
+   "checked": "2026-12-28",
+   "changed": "2026-12-28",
+   "goals": "CDW lists a target, validated by the Science Based Targets initiative, to cut absolute Scope 1 and Scope 2 emissions 42% by 2030 from a 2022 baseline, excluding R-22 emissions, and says it has achieved its Scope 1 and 2 reduction targets by using renewable energy (pages 24 and 27). CDW lists a target to cut total Scope 3 emissions by 25% by 2030 from a 2022 baseline in categories other than purchased goods and services, and says it achieved its Scope 3 absolute reduction target in 2025 (page 24). CDW lists a Scope 3 supply chain engagement target under which partners representing 80% of emissions from purchased goods and services will have science-based targets by 2028 (page 24).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 2,676 metric tons of CO2e (page 27). Market-based Scope 2 emissions were 8,440 metric tons of CO2e, and location-based Scope 2 emissions were 15,510 metric tons of CO2e (page 27). Scope 3 emissions were 5,138,323 metric tons of CO2e for the categories that the company reports (page 27).",
+   "standards": "The report says it aligns with the SASB framework and presents a 2025 SASB index based on two standards, Software and IT Services and Multiline and Specialty Retailers & Distributors, with omissions listed for certain metrics (pages 30 and 34). CDW says its reported emissions were calculated in accordance with applicable standards and guidance of the Greenhouse Gas Protocol, and it lists a 2025 TCFD report and a 2025 CDP questionnaire among its additional disclosures (pages 24, 27 and 36).",
+   "assurance": "CDW says it received third-party limited assurance of its 2025 Scope 1 and Scope 2 emissions data, including both market-based and location-based figures, and it refers readers to its greenhouse gas emissions verification statement (pages 24, 27 and 36)."
+  },
+  {
    "ticker": "CEG",
    "reportUrl": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2026-Sustainability-Report.pdf",
    "reportYear": "2026",
