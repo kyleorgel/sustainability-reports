@@ -399,7 +399,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const tmp = name => fs.mkdtempSync(path.join(os.tmpdir(), 'orgel-' + name + '-'));
 const walk = (dir, base = dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(dir, e.name), base) : [path.relative(base, path.join(dir, e.name)).split(path.sep).join('/')]);
-const NOT_PUBLISHED = /^(\.|dist\/|test\/|node_modules\/|build\.mjs$|pages\.css$|README\.md$)/;
+const NOT_PUBLISHED = /^(\.|dist\/|test\/|node_modules\/|build\.mjs$|pages\.css$|README\.md$|summaries\.json$)/;
 let OUT = null, SUMMARY = null;
 const built = () => { if (!OUT) { OUT = tmp('dist'); SUMMARY = B.build({ root: ROOT, out: OUT, now: new Date('2026-11-25T16:00:00Z') }); } return OUT; };
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
@@ -423,7 +423,7 @@ test('build: every published file of the repository is in the output, unchanged'
 });
 test('build: nothing that is only for building is published', () => {
   const files = walk(built());
-  for (const f of files) assert.ok(!/^(build\.mjs|pages\.css|README\.md|test\/|\.git)/.test(f), f);
+  for (const f of files) assert.ok(!/^(build\.mjs|pages\.css|README\.md|summaries\.json|test\/|\.git)/.test(f), f);
 });
 test('build: the sitemap dates the index with meta.json’s last update', () => {
   const meta = JSON.parse(fs.readFileSync(path.join(ROOT, 'meta.json'), 'utf8')), day = String(meta.updatedAt).slice(0, 10);
@@ -742,4 +742,140 @@ test('addGuard puts the guard right after the charset line and never twice', () 
   const once = B.addGuard('<head>\n  <meta charset="UTF-8"/>\n  <title>t</title>', g);
   assert.equal(once, '<head>\n  <meta charset="UTF-8"/>\n' + g + '  <title>t</title>');
   assert.equal(B.addGuard(once, g), once);
+});
+
+// ---------- what the report says (summaries.json, written by SR13 from the "Summaries" tab; Kyle, 2026-12-23) ----------
+const ACME_REPORT = 'https://www.example.com/files/acme-2025-report.pdf';
+const ACME_RECORD = { fields: { 'Company Name': 'Acme Energy', 'Ticker': 'ACME', 'Sector / Industry': 'Energy', 'Report Name': '2025 Sustainability Report',
+  'Report Year': '2025', 'Report URL': ACME_REPORT, 'Landing Page URL': 'https://www.example.com/sustainability', 'Status': 'Active' } };
+const ACME = B.normalize(ACME_RECORD);
+const SAYS = { ticker: 'ACME', reportUrl: ACME_REPORT, reportYear: 2025, pages: 88, checked: '2026-12-23', changed: '2026-12-24',
+  goals: 'Acme Energy aims to cut its Scope 1 and 2 emissions by 30% by 2030 (page 9).',
+  emissionsFor: '2025', emissions: 'Scope 1: 1.2 million metric tons of CO2e; Scope 2 (location-based): 0.4 million metric tons of CO2e (page 40).',
+  standards: 'The report uses the GRI Standards and SASB (page 60).',
+  assurance: 'ERM CVS gave limited assurance on the 2025 emissions (page 85).' };
+const ACME_EVENTS = [{ date: '2026-09-10', ticker: 'ACME', type: 'report-added', reportName: '2025 Sustainability Report', previousYear: 2024 }];
+const sayPage = (says, row = ACME, events = []) => B.companyPage(row, B.makeContext([row], events, says ? [says] : []));
+const mainOf = h => h.split('<main')[1].split('</main>')[0];
+const partOf = h => (/<section class="pg-says"[\s\S]*?<\/section>/.exec(h) || [''])[0];
+const graphPage = h => JSON.parse(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(h)[1])['@graph'].find(x => x['@type'] === 'WebPage');
+const descriptionOf = h => /<meta name="description" content="([^"]*)"/.exec(h)[1];
+
+test('summary: the four lines stand on the page with their labels, in the order of the sheet', () => {
+  const part = partOf(sayPage(SAYS));
+  assert.ok(part.includes('<h2>What the 2025 report says</h2>'), part);
+  const lines = [...part.matchAll(/<p><b>([^<]*)<\/b> ([^<]*)<\/p>/g)].map(m => [m[1], m[2]]);
+  assert.deepEqual(lines, [['Climate goals:', SAYS.goals], ['Emissions reported for 2025:', SAYS.emissions], ['Reporting standards:', SAYS.standards], ['Outside assurance:', SAYS.assurance]]);
+});
+test('summary: it stands below the buttons and above the list of changes', () => {
+  const m = mainOf(sayPage(SAYS, ACME, ACME_EVENTS));
+  const at = ['class="pg-facts"', 'class="pg-actions"', 'class="pg-says"', 'Changes on the index'].map(x => m.indexOf(x));
+  assert.ok(at.every(i => i > 0), String(at));
+  assert.deepEqual(at, at.slice().sort((a, b) => a - b));
+});
+test('summary: the source line links the report and gives its length, the day and how the summary was made', () => {
+  const src = /<p class="pg-src">([\s\S]*?)<\/p>/.exec(partOf(sayPage(SAYS)))[1];
+  assert.equal(src, 'Source: Acme Energy, <a href="' + ACME_REPORT + '" target="_blank" rel="noopener">2025 Sustainability Report</a> (88 pages). Page numbers are pages of the PDF file. '
+    + 'This summary was written and checked against the report with AI tools on December 23rd, 2026. The statements are the company\u2019s own.');
+});
+test('summary: a line without a text is left out, and with no text at all there is no such part', () => {
+  const part = partOf(sayPage({ ...SAYS, goals: '', assurance: null }));
+  assert.deepEqual([...part.matchAll(/<p><b>([^<]*)<\/b>/g)].map(m => m[1]), ['Emissions reported for 2025:', 'Reporting standards:']);
+  assert.ok(!/undefined|null/.test(part));
+  assert.equal(partOf(sayPage({ ...SAYS, goals: ' ', emissions: '', standards: null, assurance: undefined })), '');
+});
+test('summary: emissions without the year they are for are not shown', () => {
+  assert.ok(!partOf(sayPage({ ...SAYS, emissionsFor: '' })).includes('Emissions reported'));
+});
+test('summary: it disappears by itself when the index holds another report or another year', () => {
+  assert.notEqual(partOf(sayPage(SAYS)), '');
+  assert.equal(partOf(sayPage(SAYS, { ...ACME, reportUrl: 'https://www.example.com/files/acme-2026-report.pdf' })), '');
+  assert.equal(partOf(sayPage(SAYS, { ...ACME, reportYear: 2026 })), '');
+  assert.equal(partOf(sayPage(SAYS, { ...ACME, reportUrl: null })), '');
+});
+test('summary: a company without one keeps the page it has today', () => {
+  const plain = B.companyPage(ACME, B.makeContext([ACME], ACME_EVENTS));
+  assert.equal(B.companyPage(ACME, B.makeContext([ACME], ACME_EVENTS, [{ ...SAYS, ticker: 'OTHER' }])), plain);
+  assert.ok(!plain.includes('pg-says'));
+  assert.ok(descriptionOf(plain).startsWith('Latest sustainability report from Acme Energy (ACME)'));
+});
+test('summary: the text for search results names what the page holds', () => {
+  assert.equal(descriptionOf(sayPage(SAYS)), 'Acme Energy (ACME) 2025 Sustainability Report: climate goals, emissions for 2025, reporting standards and outside assurance, with page numbers and a direct link to the report.');
+  assert.equal(descriptionOf(sayPage({ ...SAYS, goals: '', assurance: '' })), 'Acme Energy (ACME) 2025 Sustainability Report: emissions for 2025 and reporting standards, with page numbers and a direct link to the report.');
+  assert.equal(descriptionOf(sayPage({ ...SAYS, emissions: '', standards: '', assurance: '' })), 'Acme Energy (ACME) 2025 Sustainability Report: climate goals, with page numbers and a direct link to the report.');
+});
+test('summary: the structured data holds the same words, and the day the page last changed', () => {
+  const page = graphPage(sayPage(SAYS, ACME, ACME_EVENTS));
+  assert.equal(page.mainEntity.abstract, 'Climate goals: ' + SAYS.goals + ' Emissions reported for 2025: ' + SAYS.emissions + ' Reporting standards: ' + SAYS.standards + ' Outside assurance: ' + SAYS.assurance);
+  assert.equal(page.dateModified, '2026-12-24');
+  assert.equal(graphPage(sayPage(SAYS, ACME, [{ ...ACME_EVENTS[0], date: '2027-01-05' }])).dateModified, '2027-01-05');
+  assert.equal(graphPage(sayPage(null)).mainEntity.abstract, undefined);
+});
+test('summary: text from the sheet cannot break out of the page or of the structured data', () => {
+  const h = sayPage({ ...SAYS, goals: 'A <b>bold</b> goal & </script><script>alert(1)</script> (page 1).', emissionsFor: '<i>2025</i>' });
+  assert.ok(!/<script>alert|<i>2025/.test(h));
+  assert.ok(partOf(h).includes('A &lt;b&gt;bold&lt;/b&gt; goal &amp; &lt;/script&gt;'));
+  assert.ok(graphPage(h).mainEntity.abstract.startsWith('Climate goals: A <b>bold</b> goal & </script>'));
+});
+test('summary: the day is written out in the way ORGEL writes dates', () => {
+  const day = d => /tools on ([A-Z][a-z]+ \d+[a-z]+, \d{4})\./.exec(partOf(sayPage({ ...SAYS, checked: d })))[1];
+  assert.deepEqual(['2027-01-01', '2027-02-02', '2027-03-03', '2027-04-04', '2027-05-11', '2027-06-12', '2027-07-13', '2027-08-21', '2027-09-22', '2027-10-30', '2027-12-31'].map(day),
+    ['January 1st, 2027', 'February 2nd, 2027', 'March 3rd, 2027', 'April 4th, 2027', 'May 11th, 2027', 'June 12th, 2027', 'July 13th, 2027', 'August 21st, 2027', 'September 22nd, 2027', 'October 30th, 2027', 'December 31st, 2027']);
+});
+test('summary: a report of one page, and a summary without a page count or a day, still read as whole sentences', () => {
+  const src = s => /<p class="pg-src">([\s\S]*?)<\/p>/.exec(partOf(sayPage(s)))[1].replace(/<[^>]*>/g, '');
+  assert.ok(src({ ...SAYS, pages: 1 }).startsWith('Source: Acme Energy, 2025 Sustainability Report (1 page). Page numbers'));
+  assert.equal(src({ ...SAYS, pages: null, checked: '' }), 'Source: Acme Energy, 2025 Sustainability Report. Page numbers are pages of the PDF file. This summary was written and checked against the report with AI tools. The statements are the company\u2019s own.');
+});
+test('sitemap: the date of a company page is the day its summary changed when that is the later day', () => {
+  const dates = (events, says) => { const m = /<loc>https:\/\/reports\.orgel\.us\/company\/acme-energy<\/loc>(?:<lastmod>([^<]*)<\/lastmod>)?/.exec(B.sitemap(B.makeContext([ACME], events, says), '2027-01-01')); return m && m[1]; };
+  assert.equal(dates(ACME_EVENTS, []), '2026-09-10');
+  assert.equal(dates(ACME_EVENTS, [SAYS]), '2026-12-24');
+  assert.equal(dates([{ ...ACME_EVENTS[0], date: '2027-01-05' }], [SAYS]), '2027-01-05');
+  assert.equal(dates(ACME_EVENTS, [{ ...SAYS, reportYear: 2024 }]), '2026-09-10');
+});
+
+// ---------- the build itself ----------
+function buildSays(summariesText) {
+  const root = tmp('says'), out = path.join(root, 'dist');
+  for (const f of ['index.html', 'pages.css']) fs.copyFileSync(path.join(ROOT, f), path.join(root, f));
+  fs.writeFileSync(path.join(root, 'data.json'), JSON.stringify([ACME_RECORD]));
+  fs.writeFileSync(path.join(root, 'changes.json'), JSON.stringify({ events: ACME_EVENTS }));
+  if (summariesText !== undefined) fs.writeFileSync(path.join(root, 'summaries.json'), summariesText);
+  const summary = B.build({ root, out });
+  const got = { summary, page: fs.readFileSync(path.join(out, 'company/acme-energy.html'), 'utf8'), published: fs.readdirSync(out) };
+  fs.rmSync(root, { recursive: true, force: true });
+  return got;
+}
+test('build: summaries.json fills the pages, is counted in build.json, and is not itself published', () => {
+  const g = buildSays(JSON.stringify({ summaries: [SAYS] }));
+  assert.equal(g.summary.ok, true); assert.deepEqual(g.summary.problems, []);
+  assert.equal(g.summary.summaries, 1);
+  assert.ok(partOf(g.page).includes('What the 2025 report says'));
+  assert.ok(!g.published.includes('summaries.json'));
+});
+test('build: a summary of a report that is no longer on the index is not counted', () => {
+  const g = buildSays(JSON.stringify({ summaries: [{ ...SAYS, reportYear: 2024 }] }));
+  assert.equal(g.summary.summaries, 0); assert.equal(partOf(g.page), ''); assert.deepEqual(g.summary.problems, []);
+});
+test('build: without summaries.json the pages are built as before and nothing is reported', () => {
+  const g = buildSays(undefined);
+  assert.equal(g.summary.ok, true); assert.deepEqual(g.summary.problems, []); assert.equal(g.summary.summaries, 0);
+  assert.equal(partOf(g.page), '');
+});
+test('build: a summaries.json that cannot be read costs only the summaries, and build.json says so', () => {
+  for (const bad of ['{ not json', '{"summaries": 7}', '[]']) {
+    const g = buildSays(bad);
+    assert.equal(g.summary.ok, true, bad); assert.equal(g.summary.companyPages, 1, bad);
+    assert.equal(g.summary.problems.length, 1, bad); assert.match(g.summary.problems[0], /^summaries\.json could not be read, pages built without summaries: /, bad);
+    assert.equal(partOf(g.page), '', bad);
+  }
+});
+test('build: one broken entry does not cost the others', () => {
+  const g = buildSays(JSON.stringify({ summaries: [null, 'x', { ticker: 'ACME' }, SAYS] }));
+  assert.equal(g.summary.ok, true); assert.ok(partOf(g.page).includes('Climate goals:'));
+});
+test('styles: the summary part has its rules in pages.css', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'pages.css'), 'utf8');
+  for (const rule of ['.pg-says {', '.pg-says p {', '.pg-says p b {', '.pg-says p.pg-src {']) assert.ok(css.includes(rule), rule);
 });
