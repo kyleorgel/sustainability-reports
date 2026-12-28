@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-28T18:00:09.791Z",
- "count": 132,
+ "updatedAt": "2026-12-28T19:00:11.800Z",
+ "count": 137,
  "events": [
   {
    "date": "2026-12-28",
@@ -56,6 +56,30 @@
   {
    "date": "2026-12-28",
    "type": "new-report",
+   "company": "Camden Property Trust",
+   "ticker": "CPT",
+   "sector": "Real Estate",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2025 2026 Sustainability Report",
+   "reportUrl": "https://s28.q4cdn.com/425223795/files/content_files/2025-2026-Sustainability-Report-FINAL.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Camden%20Property%20Trust"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "new-report",
+   "company": "CoStar Group",
+   "ticker": "CSGP",
+   "sector": "Real Estate",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "Corporate Responsibility Report 2026",
+   "reportUrl": "https://investors.costargroup.com/static-files/84390c2f-7625-47d5-9457-27b4ae3ba57d",
+   "indexUrl": "https://reports.orgel.us/?q=CoStar%20Group"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "new-report",
    "company": "NetApp",
    "ticker": "NTAP",
    "sector": "Information Technology",
@@ -64,6 +88,42 @@
    "reportName": "FY26 Annual Impact Report",
    "reportUrl": "https://www.netapp.com/pdf.html?item=/media/79434-NetApp-esg-report.pdf",
    "indexUrl": "https://reports.orgel.us/?q=NetApp"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "new-report",
+   "company": "NextEra Energy",
+   "ticker": "NEE",
+   "sector": "Utilities",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Sustainability Resource: Environmental Stewardship",
+   "reportUrl": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2026/Environmental%20Stewardship.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=NextEra%20Energy"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "new-report",
+   "company": "NVR, Inc.",
+   "ticker": "NVR",
+   "sector": "Consumer Discretionary",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Sustainability Priorities and Climate Disclosure Framework",
+   "reportUrl": "https://nvri.gcs-web.com/static-files/73ac9004-125f-41a2-ab1e-78bfd209ff9b",
+   "indexUrl": "https://reports.orgel.us/?q=NVR%2C%20Inc."
+  },
+  {
+   "date": "2026-12-28",
+   "type": "new-report",
+   "company": "Wabtec",
+   "ticker": "WAB",
+   "sector": "Industrials",
+   "reportYear": 2026,
+   "previousYear": 2025,
+   "reportName": "2026 Sustainability Highlights",
+   "reportUrl": "https://www.wabteccorp.com/2026_Sustainability_Highlights?inline",
+   "indexUrl": "https://reports.orgel.us/?q=Wabtec"
   },
   {
    "date": "2026-12-26",
@@ -362,7 +422,7 @@
    "reportYear": 2026,
    "previousYear": 2025,
    "reportName": "2026 GHG Emissions Data",
-   "reportUrl": "",
+   "reportUrl": "https://www.veeva.com/ghg-emissions-data/",
    "indexUrl": "https://reports.orgel.us/?q=Veeva%20Systems"
   },
   {
@@ -938,7 +998,7 @@
    "reportYear": 2025,
    "previousYear": 2024,
    "reportName": "2025 Global Impact Report",
-   "reportUrl": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2025-Global-Impact-Report.pdf",
+   "reportUrl": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2025-Global-Impact-Report_Final.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Hormel%20Foods"
   },
   {
@@ -1238,7 +1298,7 @@
    "reportYear": 2025,
    "previousYear": 2024,
    "reportName": "2025 Corporate Responsibility Report",
-   "reportUrl": "https://corporate.lowes.com/sites/lowes-corp/files/2026-09/Lowes_2025_CRR_9.21.26.pdf",
+   "reportUrl": "https://corporate.lowes.com/sites/lowes-corp/files/2026-09/lowes-2025-crr-9-21-26.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Lowe's"
   },
   {
@@ -1310,7 +1370,7 @@
    "reportYear": 2025,
    "previousYear": 2024,
    "reportName": "2025 Corporate Responsibility Report",
-   "reportUrl": "https://www.key.com/content/dam/kco/documents/about/esg-reports/2025-keycorp-cr-report.pdf",
+   "reportUrl": "https://www.key.com/content/dam/kco/documents/about/cr-reports/2025-keycorp-cr-report.pdf",
    "indexUrl": "https://reports.orgel.us/?q=KeyCorp"
   },
   {
@@ -1417,8 +1477,8 @@
    "sector": "Real Estate",
    "reportYear": 2025,
    "previousYear": 2024,
-   "reportName": "Sustainability Report 2025",
-   "reportUrl": "https://welltower.com/wp-content/uploads/2026/09/Welltower_Sustainability_2025_HR.pdf",
+   "reportName": "2025 Annual Sustainability Report",
+   "reportUrl": "https://welltower.com/wp-content/uploads/2026/11/Welltower_Sustainability_2025_LR.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Welltower"
   },
   {
@@ -1430,7 +1490,7 @@
    "reportYear": 2025,
    "previousYear": 2024,
    "reportName": "2025 Sustainability Report",
-   "reportUrl": "https://s2.q4cdn.com/859568992/files/doc_downloads/2025/2025_CSX_Sustainability_Report.pdf",
+   "reportUrl": "https://investors.csx.com/static-files/a30aac2b-384a-426a-ae93-ebe46c11a593",
    "indexUrl": "https://reports.orgel.us/?q=CSX%20Corporation"
   },
   {
