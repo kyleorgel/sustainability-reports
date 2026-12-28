@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:21:03.183Z",
+  "generatedAt": "2026-12-28T18:21:02.197Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -190,6 +190,46 @@
     }
   ],
   "updates": [
+    {
+      "company": "Allegion",
+      "ticker": "ALLE",
+      "report": "2025 Environmental Metrics",
+      "year": "2025",
+      "date": "2026-12-28",
+      "url": "https://www.allegion.com/en/esg/progress-actions"
+    },
+    {
+      "company": "American Express",
+      "ticker": "AXP",
+      "report": "2025-2026 Sustainability Disclosure",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://s26.q4cdn.com/747928648/files/doc_downloads/2026/10/AXP_2025-2026_Sustainability-Disclosure.pdf"
+    },
+    {
+      "company": "Ameriprise Financial",
+      "ticker": "AMP",
+      "report": "2025 Emissions and Assurance Statements",
+      "year": "2025",
+      "date": "2026-12-28",
+      "url": "https://www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise-ghg-assurance-statement.pdf"
+    },
+    {
+      "company": "Automatic Data Processing",
+      "ticker": "ADP",
+      "report": "2026 Corporate Responsibility Report",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://s205.q4cdn.com/887941133/files/content_files/ADP-2026-corporate-responsibility-report.pdf"
+    },
+    {
+      "company": "NetApp",
+      "ticker": "NTAP",
+      "report": "FY26 Annual Impact Report",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://www.netapp.com/pdf.html?item=/media/79434-NetApp-esg-report.pdf"
+    },
     {
       "company": "Atmos Energy",
       "ticker": "ATO",
