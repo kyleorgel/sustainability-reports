@@ -122,7 +122,7 @@ const ldScript = obj => '<script type="application/ld+json">' + JSON.stringify(o
 
 // Everything the pages need to know about each other: each company's address, the sectors, the changes.
 // A sector has no page of its own: its link opens the index with that sector chosen (/?sector=Energy).
-export function makeContext(rows, events) {
+export function makeContext(rows, events, summaries) {
   const slugs = assignSlugs(rows);
   const sectors = new Map();
   rows.forEach(r => {
@@ -134,7 +134,8 @@ export function makeContext(rows, events) {
     .slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
   const byTicker = new Map();
   evs.forEach(e => { if (!byTicker.has(e.ticker)) byTicker.set(e.ticker, []); byTicker.get(e.ticker).push(e); });
-  return { rows, slugs, sectors, events: evs, byTicker, total: rows.length,
+  const says = new Map((Array.isArray(summaries) ? summaries : []).filter(s => s && s.ticker).map(s => [String(s.ticker), s]));
+  return { rows, slugs, sectors, events: evs, byTicker, summaries: says, total: rows.length,
     pathOf: r => '/company/' + slugs.get(r.ticker), sectorLink: name => '/?sector=' + encodeURIComponent(name) };
 }
 
@@ -201,6 +202,40 @@ const outLink = (url, label, cls) => '<a' + (cls ? ' class="' + cls + '"' : '') 
 // has a report or a sustainability page for the company.
 const nothingPublished = r => !httpOnly(r.reportUrl) && !httpOnly(r.landingPageUrl);
 
+// ---------- what the report says ----------
+// summaries.json is written by SR13 from the sheet's "Summaries" tab. A summary belongs to one report: as soon as
+// the index holds another link or another year for the company, the old summary is left out by itself.
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+function writtenDate(iso) {                              // 2026-12-23 -> December 23rd, 2026
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || '')), month = m && MONTH_NAMES[m[2] - 1], d = m && +m[3];
+  return month ? month + ' ' + d + (d > 10 && d < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][d % 10] || 'th') + ', ' + m[1] : '';
+}
+const words = v => (typeof v === 'string' ? v : '').replace(/\s+/g, ' ').trim();
+function saysLines(s) {                                  // [label, text, its name in the text for search results]
+  const period = words(s.emissionsFor);
+  return [['Climate goals', words(s.goals), 'climate goals'],
+    ['Emissions reported for ' + period, period && words(s.emissions), 'emissions for ' + period],
+    ['Reporting standards', words(s.standards), 'reporting standards'],
+    ['Outside assurance', words(s.assurance), 'outside assurance']].filter(x => x[1]);
+}
+export function summaryOf(r, ctx) {
+  const s = ctx.summaries.get(r.ticker);
+  return s && r.reportUrl && cleanUrl(s.reportUrl) === r.reportUrl && String(s.reportYear || '') === String(r.reportYear || '') && saysLines(s).length ? s : null;
+}
+function saysPart(r, s, name, report) {
+  const n = Number(s.pages), day = writtenDate(s.checked);
+  return '<section class="pg-says" id="report-says">\n<h2>What the ' + (r.reportYear ? r.reportYear + ' ' : '') + 'report says</h2>\n'
+    + saysLines(s).map(x => '<p><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</p>\n').join('')
+    + '<p class="pg-src">Source: ' + esc(name) + ', ' + outLink(report, esc(r.reportName || 'sustainability report')) + (n > 0 ? ' (' + n + (n === 1 ? ' page)' : ' pages)') : '')
+    + '. Page numbers are pages of the PDF file. This summary was written and checked against the report with AI tools' + (day ? ' on ' + day : '')
+    + '. The statements are the company\u2019s own.</p>\n</section>\n';
+}
+// The day a company's page last changed: its newest entry on the list of changes, or its summary when that is newer.
+function lastChanged(r, ctx) {
+  const h = ctx.byTicker.get(r.ticker), s = summaryOf(r, ctx);
+  return [h ? String(h[0].date).slice(0, 10) : '', s && /^\d{4}-\d{2}-\d{2}$/.test(s.changed) ? s.changed : ''].sort()[1];
+}
+
 // ---------- a company's own page ----------
 // Laid out as Kyle asked on 2026-11-26: one plain sentence, the report's name is the link to the
 // report, and the second button opens the index with the company's sector chosen.
@@ -224,6 +259,11 @@ export function companyPage(r, ctx) {
     lead = 'ORGEL has not found a published sustainability report from ' + esc(who) + '.';
     description = 'ORGEL has not found a published sustainability report from ' + who + '. The company is rechecked twice a week.';
   }
+  const says = summaryOf(r, ctx);
+  if (says) {
+    const parts = saysLines(says).map(x => x[2]), last = parts.pop();
+    description = who + ' ' + (r.reportName || 'sustainability report') + ': ' + (parts.length ? parts.join(', ') + ' and ' : '') + last + ', with page numbers and a direct link to the report.';
+  }
   const fact = (k, v) => '<tr><th scope="row">' + k + '</th><td>' + v + '</td></tr>';
   const none = '<span class="pg-none">\u2014</span>';
   let body = '<table class="pg-facts"><tbody>'
@@ -240,6 +280,7 @@ export function companyPage(r, ctx) {
     sectorLink ? '<a class="pg-btn pg-btn-line" href="' + esc(sectorLink) + '">All ' + peers + ' ' + esc(sector) + ' compan' + (peers === 1 ? 'y' : 'ies') + '</a>' : ''
   ].filter(Boolean);
   if (buttons.length) body += '<p class="pg-actions">' + buttons.join(' ') + '</p>\n';
+  if (says) body += saysPart(r, says, name, report);
   if (hist.length) {
     body += '<h2>Changes on the index</h2>\n<ul class="pg-list">'
       + hist.map(e => '<li><span class="pg-date">' + esc(prettyDate(e.date)) + '</span> ' + (e.type === 'company-added' ? 'Added to the index when the company joined the S&amp;P&nbsp;500.'
@@ -251,7 +292,9 @@ export function companyPage(r, ctx) {
     isPartOf: { '@type': 'WebSite', name: 'ORGEL Sustainability Report Index', url: SITE + '/' },
     publisher: { '@type': 'Organization', name: 'ORGEL', url: HOME }, about: corp };
   if (report) page.mainEntity = { '@type': 'Report', name: r.reportName || (name + ' Sustainability Report'), url: report, publisher: corp };
-  if (hist.length) page.dateModified = String(hist[0].date).slice(0, 10);
+  if (says) page.mainEntity.abstract = saysLines(says).map(x => x[0] + ': ' + x[1]).join(' ');
+  const changed = lastChanged(r, ctx);
+  if (changed) page.dateModified = changed;
   const trail = [{ name: 'Sustainability Report Index', item: SITE + '/' }].concat(sectorLink ? [{ name: sector, item: SITE + sectorLink }] : [], [{ name: name }]);
   const crumbs = { '@type': 'BreadcrumbList', itemListElement: trail.map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) };
   return shell({ title, description, path, h1: name + ' Sustainability Report', lead, body, signup: ctx.signup, noindex: nothingPublished(r),
@@ -295,7 +338,7 @@ export function sitemap(ctx, today) {
   const u = (p, lastmod) => '  <url><loc>' + esc(SITE + p) + '</loc>' + (lastmod ? '<lastmod>' + esc(lastmod) + '</lastmod>' : '') + '</url>';
   const newest = ctx.events.length ? String(ctx.events[0].date).slice(0, 10) : today;
   const lines = [u('/', ctx.dataUpdated || today), u('/developers'), u('/new', newest)];
-  ctx.rows.filter(r => !nothingPublished(r)).sort(byName).forEach(r => { const h = ctx.byTicker.get(r.ticker); lines.push(u(ctx.pathOf(r), h ? String(h[0].date).slice(0, 10) : '')); });
+  ctx.rows.filter(r => !nothingPublished(r)).sort(byName).forEach(r => lines.push(u(ctx.pathOf(r), lastChanged(r, ctx))));
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + lines.join('\n') + '\n</urlset>\n';
 }
 const CSV_COLS = [['company', 'Company'], ['ticker', 'Ticker'], ['sector', 'Sector'], ['reportName', 'Report Name'], ['reportYear', 'Report Year'], ['status', 'Status'], ['reportUrl', 'Report URL'], ['landingPageUrl', 'Landing Page URL']];
@@ -331,7 +374,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // Not published: anything hidden, the output itself, and what is only for building.
-const NOT_PUBLISHED = new Set(['dist', 'test', 'node_modules', 'build.mjs', 'pages.css', 'README.md']);
+const NOT_PUBLISHED = new Set(['dist', 'test', 'node_modules', 'build.mjs', 'pages.css', 'README.md', 'summaries.json']);
 function copyTree(src, dst, skip) {
   fs.mkdirSync(dst, { recursive: true });
   for (const e of fs.readdirSync(src, { withFileTypes: true })) {
@@ -347,7 +390,7 @@ function copyTree(src, dst, skip) {
 // what gets published - the index page then draws its table with its own script, as it always did -
 // and build.json says ok: false with the reason. The build itself never fails a deploy.
 export function build({ root, out, now = new Date() }) {
-  const summary = { ok: false, builtAt: now.toISOString(), companies: 0, companyPages: 0, problems: [] };
+  const summary = { ok: false, builtAt: now.toISOString(), companies: 0, companyPages: 0, summaries: 0, problems: [] };
   const outAbs = path.resolve(out);
   fs.rmSync(outAbs, { recursive: true, force: true });
   copyTree(root, outAbs, (name, full) => name.startsWith('.') || NOT_PUBLISHED.has(name) || path.resolve(full) === outAbs);
@@ -361,7 +404,12 @@ export function build({ root, out, now = new Date() }) {
     if (!rows.length) throw new Error('data.json has no companies');
     let events = [];
     try { events = JSON.parse(read('changes.json')).events || []; } catch (e) { summary.problems.push('changes.json could not be read, pages built without the list of changes: ' + e.message); }
-    const ctx = makeContext(rows, events), indexHtml = read('index.html');
+    let summaries = [];
+    if (fs.existsSync(path.join(root, 'summaries.json'))) {
+      try { const list = JSON.parse(read('summaries.json')).summaries; if (!Array.isArray(list)) throw new Error('it holds no list of summaries'); summaries = list; }
+      catch (e) { summary.problems.push('summaries.json could not be read, pages built without summaries: ' + e.message); }
+    }
+    const ctx = makeContext(rows, events, summaries), indexHtml = read('index.html');
     // SR13 writes meta.json only when it publishes new data, so its date is when the index's rows last changed.
     try { const d = String(JSON.parse(read('meta.json')).updatedAt || '').slice(0, 10); if (/^\d{4}-\d{2}-\d{2}$/.test(d)) ctx.dataUpdated = d; } catch (e) { /* no meta.json: the sitemap dates the index with the build day */ }
     try { ctx.signup = signupBox(indexHtml); } catch (e) { summary.problems.push(e.message); }
@@ -382,6 +430,7 @@ export function build({ root, out, now = new Date() }) {
     for (const [f, t] of files) if (f.endsWith('.html') && f !== 'index.html') files.set(f, addGuard(t, guard));
     for (const [f, text] of files) { const to = path.join(outAbs, f); fs.mkdirSync(path.dirname(to), { recursive: true }); fs.writeFileSync(to, text, 'utf8'); }
     summary.companies = rows.length;
+    summary.summaries = rows.filter(r => summaryOf(r, ctx)).length;
     summary.ok = true;
   } catch (e) {
     summary.problems.push(String((e && e.message) || e));
