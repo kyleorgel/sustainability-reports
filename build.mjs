@@ -205,11 +205,6 @@ const nothingPublished = r => !httpOnly(r.reportUrl) && !httpOnly(r.landingPageU
 // ---------- what the report says ----------
 // summaries.json is written by SR13 from the sheet's "Summaries" tab. A summary belongs to one report: as soon as
 // the index holds another link or another year for the company, the old summary is left out by itself.
-const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-function writtenDate(iso) {                              // 2026-12-23 -> December 23rd, 2026
-  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || '')), month = m && MONTH_NAMES[m[2] - 1], d = m && +m[3];
-  return month ? month + ' ' + d + (d > 10 && d < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][d % 10] || 'th') + ', ' + m[1] : '';
-}
 const words = v => (typeof v === 'string' ? v : '').replace(/\s+/g, ' ').trim();
 function saysLines(s) {                                  // [label, text, its name in the text for search results]
   const period = words(s.emissionsFor);
@@ -223,12 +218,11 @@ export function summaryOf(r, ctx) {
   return s && r.reportUrl && cleanUrl(s.reportUrl) === r.reportUrl && String(s.reportYear || '') === String(r.reportYear || '') && saysLines(s).length ? s : null;
 }
 function saysPart(r, s, name, report) {
-  const n = Number(s.pages), day = writtenDate(s.checked);
+  const n = Number(s.pages);
   return '<section class="pg-says" id="report-says">\n<h2>What the ' + (r.reportYear ? r.reportYear + ' ' : '') + 'report says</h2>\n'
     + saysLines(s).map(x => '<p><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</p>\n').join('')
     + '<p class="pg-src">Source: ' + esc(name) + ', ' + outLink(report, esc(r.reportName || 'sustainability report')) + (n > 0 ? ' (' + n + (n === 1 ? ' page)' : ' pages)') : '')
-    + '. Page numbers are pages of the PDF file. This summary was written and checked against the report with AI tools' + (day ? ' on ' + day : '')
-    + '. The statements are the company\u2019s own.</p>\n</section>\n';
+    + '. Page numbers are pages of the PDF file. The statements are the company\u2019s own.</p>\n</section>\n';
 }
 // The day a company's page last changed: its newest entry on the list of changes, or its summary when that is newer.
 function lastChanged(r, ctx) {
