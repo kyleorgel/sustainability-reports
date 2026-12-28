@@ -24,6 +24,10 @@
 .pg-main p.pg-actions a:hover, .pg-btn:hover { background: #C4202C; border-color: #C4202C; color: #fff; }
 .pg-main p.pg-actions a.pg-btn-line { background: #fff; color: #1c1c1c; }
 .pg-main p.pg-actions a.pg-btn-line:hover { background: #C4202C; border-color: #C4202C; color: #fff; }
+.pg-says { max-width: 74ch; }
+.pg-says p { margin: 0 0 12px; }
+.pg-says p b { font-weight: 500; color: #111; }      /* the page loads this font in 400 and 500 only */
+.pg-main .pg-says p.pg-src { max-width: none; font-size: 13.5px; line-height: 1.55; color: #6b7280; margin: 18px 0 0; padding-top: 12px; border-top: 1px solid #f0f0f0; }
 .pg-list { list-style: none; margin: 0; padding: 0; max-width: 900px; }
 .pg-list li { font-size: 15px; line-height: 1.55; padding: 10px 0; border-bottom: 1px solid #f0f0f0; color: #333; }
 .pg-date { display: inline-block; min-width: 104px; color: #6b7280; font-size: 13.5px; font-variant-numeric: tabular-nums; }
