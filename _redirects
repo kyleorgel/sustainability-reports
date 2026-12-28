@@ -3,3 +3,6 @@
 # top of the index page, so old links (and anything bookmarked) land there.
 /subscribe       /   301
 /subscribe.html  /   301
+# A company's page address comes from its name in the index. When a company gets another name there,
+# its old address leads to the new one (the page answers "not found" otherwise).
+/company/pypl    /company/paypal   301
