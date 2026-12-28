@@ -27,7 +27,8 @@ The reports the links point to belong to the companies that published them.
 
 ## How the site is put together
 
-- `data.json`, `changes.json`, `meta.json`, `feed.xml` and `quotes.json` are written by ORGEL's own automation. Do not edit them by hand.
+- `data.json`, `changes.json`, `meta.json`, `feed.xml`, `quotes.json` and `summaries.json` are written by ORGEL's own automation. Do not edit them by hand.
+- `summaries.json` holds what each report says about climate goals, emissions, reporting standards and outside assurance. The automation (SR13) writes it from the "Summaries" tab of ORGEL's sheet. `build.mjs` shows a summary on a company's page only while the index holds the same report (same link, same year), so an outdated summary disappears by itself. The file is not published. If it is missing, the pages are built without summaries; if it cannot be read, `build.json` says so as well.
 - `index.html`, `developers.html` and the other pages in the top folder are written by hand.
 - `build.mjs` builds the published site into `dist/`: it copies everything, writes the table rows into the index page, and makes one page per company, the new-reports page, `sitemap.xml`, `data.csv` and `build.json`. It needs Node only, no packages.
 - A sector has no page of its own: `/?sector=Energy` opens the index with that sector chosen (the company pages link there). The addresses `/sector/<name>` existed for a few hours in November 2026; `_worker.js` answers them "not found".
