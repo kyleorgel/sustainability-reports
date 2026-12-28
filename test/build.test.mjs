@@ -627,6 +627,14 @@ test('the worker still hands every other page address to the site untouched', as
     assert.equal(r.status, 200, p); assert.deepEqual(asked, [p]);
   }
 });
+// A company's address comes from its name, so a new name in the index gives a new address (PYPL became PayPal on 2026-12-28).
+// Cloudflare Pages forwards before it looks for a page, so a forward from an address that is still in use would hide that page.
+test('renamed companies: the old address leads to the page under the new name', () => {
+  const rules = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8').split('\n').map(l => l.trim().split(/\s+/)).filter(l => /^\/company\//.test(l[0]));
+  assert.deepEqual(rules.find(l => l[0] === '/company/pypl'), ['/company/pypl', '/company/paypal', '301']);
+  const pages = new Set([...B.assignSlugs(JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8')).map(B.normalize)).values()].map(x => '/company/' + x));
+  for (const [from, to] of rules) { assert.ok(pages.has(to), to + ' is a page'); assert.ok(!pages.has(from), from + ' is no longer a page'); }
+});
 test('build: the redirects file is published as it is', () => {
   assert.ok(fs.readFileSync(path.join(ROOT, '_redirects')).equals(fs.readFileSync(path.join(built(), '_redirects'))));
 });
@@ -773,10 +781,13 @@ test('summary: it stands below the buttons and above the list of changes', () =>
   assert.ok(at.every(i => i > 0), String(at));
   assert.deepEqual(at, at.slice().sort((a, b) => a - b));
 });
-test('summary: the source line links the report and gives its length, the day and how the summary was made', () => {
+test('summary: the source line links the report, gives its length and says whose statements these are', () => {
   const src = /<p class="pg-src">([\s\S]*?)<\/p>/.exec(partOf(sayPage(SAYS)))[1];
   assert.equal(src, 'Source: Acme Energy, <a href="' + ACME_REPORT + '" target="_blank" rel="noopener">2025 Sustainability Report</a> (88 pages). Page numbers are pages of the PDF file. '
-    + 'This summary was written and checked against the report with AI tools on December 23rd, 2026. The statements are the company\u2019s own.');
+    + 'The statements are the company\u2019s own.');
+});
+test('summary: the page does not say how the summary was made (Kyle, 2026-12-28)', () => {
+  assert.ok(!/\bAI\b|tools|written and checked|December 23rd/.test(partOf(sayPage(SAYS))));
 });
 test('summary: a line without a text is left out, and with no text at all there is no such part', () => {
   const part = partOf(sayPage({ ...SAYS, goals: '', assurance: null }));
@@ -817,15 +828,10 @@ test('summary: text from the sheet cannot break out of the page or of the struct
   assert.ok(partOf(h).includes('A &lt;b&gt;bold&lt;/b&gt; goal &amp; &lt;/script&gt;'));
   assert.ok(graphPage(h).mainEntity.abstract.startsWith('Climate goals: A <b>bold</b> goal & </script>'));
 });
-test('summary: the day is written out in the way ORGEL writes dates', () => {
-  const day = d => /tools on ([A-Z][a-z]+ \d+[a-z]+, \d{4})\./.exec(partOf(sayPage({ ...SAYS, checked: d })))[1];
-  assert.deepEqual(['2027-01-01', '2027-02-02', '2027-03-03', '2027-04-04', '2027-05-11', '2027-06-12', '2027-07-13', '2027-08-21', '2027-09-22', '2027-10-30', '2027-12-31'].map(day),
-    ['January 1st, 2027', 'February 2nd, 2027', 'March 3rd, 2027', 'April 4th, 2027', 'May 11th, 2027', 'June 12th, 2027', 'July 13th, 2027', 'August 21st, 2027', 'September 22nd, 2027', 'October 30th, 2027', 'December 31st, 2027']);
-});
-test('summary: a report of one page, and a summary without a page count or a day, still read as whole sentences', () => {
+test('summary: a report of one page, and a summary without a page count, still read as whole sentences', () => {
   const src = s => /<p class="pg-src">([\s\S]*?)<\/p>/.exec(partOf(sayPage(s)))[1].replace(/<[^>]*>/g, '');
   assert.ok(src({ ...SAYS, pages: 1 }).startsWith('Source: Acme Energy, 2025 Sustainability Report (1 page). Page numbers'));
-  assert.equal(src({ ...SAYS, pages: null, checked: '' }), 'Source: Acme Energy, 2025 Sustainability Report. Page numbers are pages of the PDF file. This summary was written and checked against the report with AI tools. The statements are the company\u2019s own.');
+  assert.equal(src({ ...SAYS, pages: null }), 'Source: Acme Energy, 2025 Sustainability Report. Page numbers are pages of the PDF file. The statements are the company\u2019s own.');
 });
 test('sitemap: the date of a company page is the day its summary changed when that is the later day', () => {
   const dates = (events, says) => { const m = /<loc>https:\/\/reports\.orgel\.us\/company\/acme-energy<\/loc>(?:<lastmod>([^<]*)<\/lastmod>)?/.exec(B.sitemap(B.makeContext([ACME], events, says), '2027-01-01')); return m && m[1]; };
