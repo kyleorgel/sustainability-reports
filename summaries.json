@@ -105,19 +105,6 @@
    "assurance": "ADM engaged Apex Companies, LLC to verify its reported Scope 1, 2 and 3 GHG emissions for January 1, 2025 to December 31, 2025, at a limited level of assurance (pages 55 and 56). ADM engaged Apex Companies, LLC to provide limited assurance over select environmental and safety data for calendar year 2025, including energy use, water use, waste by disposition and safety metrics (page 52)."
   },
   {
-   "ticker": "ADP",
-   "reportUrl": "https://s205.q4cdn.com/887941133/files/doc_downloads/adp-2025-corporate-responsibility-report.pdf",
-   "reportYear": "2025",
-   "pages": 41,
-   "checked": "2026-12-23",
-   "changed": "2026-12-28",
-   "goals": "ADP states a commitment to reach net-zero greenhouse gas emissions by 2050, covering Scopes 1, 2, and 3 (page 26). ADP states a goal of cutting its absolute global Scope 1 and Scope 2 emissions 50 percent by 2030 from a 2019 baseline (page 26).",
-   "emissionsFor": "2024",
-   "emissions": "Scope 1 emissions were 12,703 metric tons of CO2e (page 27). Market-based Scope 2 emissions were 60,517 metric tons of CO2e, and location-based Scope 2 emissions were 69,256 metric tons of CO2e (page 27).",
-   "standards": "ADP states that it reported in accordance with GRI Standards for the period from July 1, 2024 to June 30, 2025 (page 32). The report also contains a SASB disclosure table and a UN Sustainable Development Goals index, and it says its emissions reporting adheres to Greenhouse Gas Protocol methodologies (pages 26, 38 and 40).",
-   "assurance": "ADP says its global Scope 1, 2, and 3 greenhouse gas emissions are verified independently, with limited assurance (page 26). ADP states in its GRI index that it decided not to seek external assurance for the report itself (page 32)."
-  },
-  {
    "ticker": "ADSK",
    "reportUrl": "https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/fy26-autodesk-impact-report.pdf",
    "reportYear": "2026",
@@ -196,17 +183,17 @@
    "assurance": "AIG reports that it obtained limited assurance over its Scope 1 and location-based Scope 2 GHG emissions for the year ending December 31, 2025, and refers to a Report of Independent Accountants for the assurance statement (page 26)."
   },
   {
-   "ticker": "AIZ",
-   "reportUrl": "https://azure-na-assets.contentstack.com/v3/assets/blt87461b8270f4f92b/blt37fbfde59abfcc85/6a3da5d6610602028c36af62/COR-89116-0526-2026_Sustainability_Report-Final_Rev062526.pdf",
-   "reportYear": "2026",
+   "ticker": "AKAM",
+   "reportUrl": "https://akasus-wp-objectstore.us-ord-1.linodeobjects.com/uploads/20260803150246/Akamai-Sustainability-Report-FY25.pdf",
+   "reportYear": "2025",
    "pages": 71,
-   "checked": "2026-12-23",
+   "checked": "2026-12-28",
    "changed": "2026-12-28",
-   "goals": "Assurant states a science-based goal, announced in 2022, of cutting its enterprise Scope 1 and 2 greenhouse gas (GHG) emissions 40% by 2030 against a 2021 baseline (pages 52 and 62).",
+   "goals": "Akamai says its 2030 targets include net-zero emissions and powering its operations with 100% renewable energy (pages 8, 20 and 33). Akamai targets a 100% reduction by 2030 in its combined absolute emissions from Scope 1, market-based Scope 2 and Scope 3 (Category 3 and Category 8), compared with its base annual inventory (page 69). Akamai targets a 100% reduction by 2040 in its combined absolute emissions from Scope 1, market-based Scope 2 and Scope 3, compared with its base annual inventory (page 69).",
    "emissionsFor": "fiscal 2025",
-   "emissions": "Scope 1 emissions were 1,124 metric tons of CO2e (pages 41, 62 and 70). Market-based Scope 2 emissions were 10,394 metric tons of CO2e, and location-based Scope 2 emissions were 9,474 metric tons of CO2e (pages 41 and 62).",
-   "standards": "The report includes an index responding to the disclosures recommended by the Task Force on Climate-Related Financial Disclosures (TCFD), and an index of disclosures it describes as aligned with Sustainability Accounting Standards Board (SASB) standards for insurance and telecommunication services (pages 52 and 63). The report says its Scope 1, 2 and 3 emissions are calculated according to the Greenhouse Gas Protocol (page 62).",
-   "assurance": "Assurant reports that an independent third party gave limited assurance for 2025 over its greenhouse gas (GHG) emissions, excluding the Category 15 investment portfolio, and over its energy, waste and water metrics (pages 41 and 70)."
+   "emissions": "Scope 1 emissions were 70 metric tons of CO2e (pages 67 and 68). Market-based Scope 2 emissions were 173,000 metric tons of CO2e, and location-based Scope 2 emissions were 322,800 metric tons of CO2e (pages 67 and 68). Scope 3 emissions were 180,350 metric tons of CO2e for the categories that the company reports (pages 67 and 68).",
+   "standards": "Akamai says the metrics in its Key Metrics Addendum are compiled in alignment with Greenhouse Gas Protocol (GHGP) standards (page 68). Akamai says that it reports annually through CDP disclosures and that it published an IFRS S2 with TCFD disclosure for FY25 as its first step toward the transition to IFRS S1 and S2, which it is preparing to adopt (pages 15 and 62).",
+   "assurance": "Akamai says an external independent auditor verified its 2025 energy and emissions values as of June 10, 2026 (page 68). Akamai says it is pursuing reasonable assurance for its energy and network greenhouse gas emissions inventories (page 41)."
   },
   {
    "ticker": "ALB",
@@ -233,19 +220,6 @@
    "emissions": "",
    "standards": "Allstate says it is committed to continuing to report all relevant emissions under the TCFD and the CDP (page 5). The report refers readers to Allstate's TCFD report for further detail on the company's greenhouse gas emissions (page 5).",
    "assurance": ""
-  },
-  {
-   "ticker": "ALLE",
-   "reportUrl": "https://www.allegion.com/content/dam/allegion-corp/migration/esg/Allegion_ESG_Sustainability_Update.pdf",
-   "reportYear": "2024",
-   "pages": 21,
-   "checked": "2026-12-27",
-   "changed": "2026-12-28",
-   "goals": "Allegion has a goal to achieve carbon neutral emissions globally by 2050 without requiring carbon offsets, and aims for carbon neutrality at 50% of what the report calls its current sites by 2035 as interim progress (page 8). Allegion has a goal to reduce its greenhouse gas emissions intensity 25% by 2030, with 2020 as the benchmark year, and says its intensity calculation covers Scope 1 and 2 emissions except those of the company vehicle fleet (pages 8 and 20). Allegion aims to use 100% carbon-free electricity by 2030, which it describes as energy from a non-fossil fuel source that generates no carbon emissions (pages 8 and 10).",
-   "emissionsFor": "",
-   "emissions": "",
-   "standards": "The report says Sustainability Accounting Standards Board (SASB) factors were the basis of Allegion's materiality assessment completed in 2021, and it lists a SASB-UNSDG discussion guide among downloadable reports (pages 6 and 7). The report lists CDP reporting and disclosure on water and climate change, beginning in 2016 (page 6).",
-   "assurance": "The report says its performance updates are based on internal company records and that no third party has audited them (pages 2 and 9)."
   },
   {
    "ticker": "AMAT",
@@ -519,19 +493,6 @@
    "emissions": "Scope 1 emissions were 327 metric tons of CO2e (pages 2 and 40). Location-based Scope 2 emissions were 3,342 metric tons of CO2e (pages 2 and 40).",
    "standards": "The report says it references the GRI Standards and the SASB frameworks as guidance, and that Axon applies them where relevant (page 2). The report includes a table of GRI disclosures and a table of SASB metrics that point to its own sections and to additional references such as the SEC Form 10-K (pages 48 and 52).",
    "assurance": ""
-  },
-  {
-   "ticker": "AXP",
-   "reportUrl": "https://s26.q4cdn.com/747928648/files/doc_downloads/2025/11/21/AXP_2024-2025_Sustainability-Disclosure.pdf",
-   "reportYear": "2025",
-   "pages": 30,
-   "checked": "2026-12-23",
-   "changed": "2026-12-28",
-   "goals": "American Express states a commitment to net-zero greenhouse gas emissions by 2050, and says the Science Based Targets initiative (SBTi) validated its net-zero target, made up of near-term and long-term reduction targets, and its partner engagement target in 2024 (page 11). American Express says its validated targets follow the SBTi's minimum boundaries, which generally cover 95% of Scope 1 and 2 emissions for near-term and long-term targets, and 67% of Scope 3 emissions for near-term and 90% for long-term targets (page 11).",
-   "emissionsFor": "2024",
-   "emissions": "Scope 1 emissions were 21,817 metric tons of CO2e (page 21). Market-based Scope 2 emissions were 1,758 metric tons of CO2e, and location-based Scope 2 emissions were 107,869 metric tons of CO2e (page 21). Scope 3 emissions were 1,901,592 metric tons of CO2e for the categories that the company reports (pages 21 and 22).",
-   "standards": "The report says it follows the reporting guidelines of the Global Reporting Initiative (GRI) and the Sustainability Accounting Standards Board (SASB), and it includes an index for each (page 3). The report's GRI index says the disclosure references the GRI Standards, and its SASB index says it reflects the report in accordance with SASB's Industry Standards Version 2018-10, while noting that not all metrics in the industry standards used are currently disclosed (pages 26 and 28).",
-   "assurance": "American Express says Apex Companies, LLC was engaged to independently verify its reported energy consumption and greenhouse gas emissions for calendar year 2024, and the report refers to the resulting document as a Limited Assurance Statement of GHG Emissions (page 28)."
   },
   {
    "ticker": "AZO",
@@ -1210,17 +1171,17 @@
    "assurance": "ConocoPhillips reports that LRQA Inc. gave independent limited assurance over the GHG metrics in the report's performance tables for 2025 data (page 73)."
   },
   {
-   "ticker": "COST",
-   "reportUrl": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A5c1ef75c-bc32-48ab-9696-a0f4993793b0/original/as/costco-sustainability-report-2025.pdf",
+   "ticker": "COR",
+   "reportUrl": "https://www.cencora.com/-/media/assets/corporate/page-bundles/corporate-responsibility/fy25-annual-corporate-responsibility-report.pdf",
    "reportYear": "2025",
-   "pages": 86,
-   "checked": "2026-12-23",
+   "pages": 99,
+   "checked": "2026-12-28",
    "changed": "2026-12-28",
-   "goals": "Costco has a target to reduce Scope 1 and 2 emissions from its direct operations 39% in absolute terms by 2030, against a calendar year 2020 baseline (page 28). Costco has a target to cut its Scope 3 emissions intensity 20% by 2030 from an FY20 baseline, a target that is adjusted for inflation and excludes fuel (pages 7 and 28). Costco has a target to operate with 100% of its electricity from clean energy sources by 2035, and the report says that the U.S. Department of Energy's definition of clean energy includes nuclear and bioenergy (page 28).",
-   "emissionsFor": "fiscal 2024",
-   "emissions": "Scope 1 emissions were 1.3 million metric tons of CO2e (pages 30 and 72). Market-based Scope 2 emissions were 1.3 million metric tons of CO2e, and location-based Scope 2 emissions were 1.5 million metric tons of CO2e (pages 30 and 72). Scope 3 emissions were 180 million metric tons of CO2e for the categories that the company reports (pages 30 and 72).",
-   "standards": "Costco says it follows SASB guidance for reporting on sustainability metrics and reports under SASB v2023-12 (page 84). The report describes Costco's FY25 Climate Risk Statement as TCFD aligned and says its greenhouse gas inventory meets the standards and practices of the GHG Protocol Corporate Accounting and Reporting Standard (pages 27 and 72).",
-   "assurance": "The report states that Costco's Scope 1, 2 and 3 emissions are verified at a limited assurance level by an independent verification firm in accordance with ISO 14064-3 (page 72)."
+   "goals": "Cencora aims to cut its absolute market-based Scope 1 and 2 emissions by 54.6 percent by fiscal 2032, compared with a fiscal 2019 base year that it recalculated in 2025 (pages 45 and 69). Cencora commits that, for purchased goods and services, 82 percent of its suppliers by spend will have Science Based Targets by fiscal 2027 (page 69). The report says that Alliance Healthcare in the UK, a part of Cencora, has committed to reaching net zero Scope 1 and 2 emissions by 2040 (page 45).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 189,955 metric tons of CO2e (pages 87 and 95). Market-based Scope 2 emissions were 79,881 metric tons of CO2e, and location-based Scope 2 emissions were 83,157 metric tons of CO2e (pages 87 and 95). Scope 3 emissions were 46,143,672 metric tons of CO2e for the categories that the company reports (pages 71, 87 and 95). Cencora says that its fiscal 2025 statement of Scope 1 and 2 emissions excludes Retina Consultants of America, which it acquired in January 2025, and that data for this business are not included in the report unless otherwise noted (pages 60 and 96).",
+   "standards": "The report says it was prepared with reference to the GRI Universal Standards 2021 and is aligned with frameworks including SASB, TCFD, the World Economic Forum Stakeholder Capitalism Metrics and the United Nations Sustainable Development Goals (page 55). Cencora says its fiscal 2025 Scope 1 and 2 emissions are presented in accordance with Greenhouse Gas Protocol criteria, including the Scope 2 Guidance (page 96).",
+   "assurance": "The report includes a limited assurance review by Ernst & Young LLP of Cencora's energy consumption and Scope 1 and 2 emissions for the year ended September 30, 2025 (pages 92 and 94). The report says that its information other than Cencora's fiscal 2025 statements of energy and greenhouse gas emissions was not subjected to the Ernst & Young LLP review procedures (page 94)."
   },
   {
    "ticker": "CPRT",
@@ -2120,6 +2081,19 @@
    "assurance": "Flex commissioned DNV Business Assurance USA Inc. for independent assurance of its 2026 Sustainability Report, including verification of selected performance indicators for 2025, and DNV states its opinion at a limited level of assurance (pages 94 and 95). The report says DNV verified 2025 Scope 1 emissions, Scope 2 emissions and the Scope 3 categories that it lists, in accordance with ISO 14064-3:2019, and gave its opinion on these data in a separate statement dated 16 September 2026 (page 96)."
   },
   {
+   "ticker": "FOX",
+   "reportUrl": "https://media.foxcorporation.com/wp-content/uploads/prod/2026/08/25110557/CSR_Aug-25_2026.pdf",
+   "reportYear": "2026",
+   "pages": 49,
+   "checked": "2026-12-23",
+   "changed": "2026-12-28",
+   "goals": "",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 13,966 metric tons of CO2e (pages 39 and 48). Location-based Scope 2 emissions were 53,784 metric tons of CO2e (pages 39 and 48).",
+   "standards": "The report says it addresses and is guided by the SASB standard relevant to the company's business, and it includes an index for the Media & Entertainment industry (pages 7 and 47). FOX says it continues to provide responses to the CDP Questionnaire (page 38).",
+   "assurance": "The report states that CVenture, an independent third-party verification company, verified the Scope 1, location-based Scope 2 and Scope 3 business air travel emissions data to a limited level of assurance, for the fiscal year ended June 30, 2025 (page 48)."
+  },
+  {
    "ticker": "FOXA",
    "reportUrl": "https://media.foxcorporation.com/wp-content/uploads/prod/2026/08/25110557/CSR_Aug-25_2026.pdf",
    "reportYear": "2026",
@@ -2300,6 +2274,19 @@
    "emissions": "Scope 1 emissions were 41,889 metric tons of CO2e (page 79). Location-based Scope 2 emissions were 29,134 metric tons of CO2e (page 79).",
    "standards": "Generac says it reports with reference to the GRI Standards for January to December 2025, and in alignment with material topics across frameworks that include SASB, TCFD and the United Nations Sustainable Development Goals (pages 4 and 86). It says it reports its Scope 1 and Scope 2 emissions in accordance with the GHG Protocol Corporate Standard, applying an operational control boundary (pages 37 and 84).",
    "assurance": "Generac says the data in its 2025 report are not externally assured, and that its Internal Audit function has reviewed select data and content (page 4)."
+  },
+  {
+   "ticker": "GOOG",
+   "reportUrl": "https://sustainability.google/files/google-2026-environmental-report.pdf",
+   "reportYear": "2026",
+   "pages": 117,
+   "checked": "2026-12-23",
+   "changed": "2026-12-28",
+   "goals": "Alphabet aims to reach net-zero emissions by 2030 across all of its operations and its value chain, with certain Scope 3 activities excluded (pages 69, 74 and 77). Alphabet aims over time to cut its absolute, combined Scope 1, Scope 2 (market-based) and Scope 3 emissions by 50% from a 2019 base year, with certain Scope 3 activities excluded, and it plans to invest in carbon removal solutions to neutralize the emissions that remain (pages 74 and 77). The report states an aim to use 24/7 carbon-free energy by 2030 on every grid where the company operates (page 72).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 86,100 metric tons of CO2e (pages 82, 90 and 110). Market-based Scope 2 emissions were 2,815,000 metric tons of CO2e, and location-based Scope 2 emissions were 15,148,700 metric tons of CO2e (pages 82, 90 and 110). Scope 3 emissions were 15,946,000 metric tons of CO2e for the categories that the company reports (pages 82, 90 and 110).",
+   "standards": "The report says that greenhouse gas emissions are calculated according to the standards and guidance of the Greenhouse Gas Protocol (GHGP) (page 82). The report says that the company has aligned its climate risk assessment process closely with the TCFD recommendations (page 108).",
+   "assurance": "The report says that Ernst & Young LLP reviewed certain environmental metrics, including select greenhouse gas emissions, energy and water metrics, for the fiscal year ended December 31, 2025, and it describes this as limited third-party assurance (page 89)."
   },
   {
    "ticker": "GOOGL",
