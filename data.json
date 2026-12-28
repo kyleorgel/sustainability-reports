@@ -884,7 +884,7 @@
    "Report Year": "2025",
    "Report URL": "https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-Impact-Report-2025.pdf",
    "Landing Page URL": "https://www.esg.bms.com/",
-   "Status": "Candidate Pending Review"
+   "Status": ""
   }
  },
  {
@@ -4040,7 +4040,7 @@
    "Report Year": "2026",
    "Report URL": "https://www.netapp.com/pdf.html?item=/media/79434-NetApp-esg-report.pdf",
    "Landing Page URL": "https://www.netapp.com/responsibility/sustainability/",
-   "Status": "Candidate Pending Review"
+   "Status": ""
   }
  },
  {
@@ -4429,6 +4429,18 @@
  },
  {
   "fields": {
+   "Company Name": "PayPal",
+   "Ticker": "PYPL",
+   "Sector / Industry": "Financials",
+   "Report Name": "2025 Global Impact Report",
+   "Report Year": "2025",
+   "Report URL": "https://s205.q4cdn.com/210152132/files/doc_downloads/2026/05/PayPal-2025-Global-Impact-Report-FINAL-05-08-26.pdf",
+   "Landing Page URL": "https://about.pypl.com/our-impact/Communities/",
+   "Status": ""
+  }
+ },
+ {
+  "fields": {
    "Company Name": "Pentair",
    "Ticker": "PNR",
    "Sector / Industry": "Industrials",
@@ -4652,18 +4664,6 @@
    "Report Year": "2025",
    "Report URL": "https://s204.q4cdn.com/680895981/files/doc_document_list/2026/Aug/2025_Sustainability_Report_Final.pdf",
    "Landing Page URL": "https://pultegroupinc.com/sustainability/sustainability-reports/default.aspx",
-   "Status": ""
-  }
- },
- {
-  "fields": {
-   "Company Name": "PYPL",
-   "Ticker": "PYPL",
-   "Sector / Industry": "Financials",
-   "Report Name": "2025 Global Impact Report",
-   "Report Year": "2025",
-   "Report URL": "https://s205.q4cdn.com/210152132/files/doc_downloads/2026/05/PayPal-2025-Global-Impact-Report-FINAL-05-08-26.pdf",
-   "Landing Page URL": "https://about.pypl.com/our-impact/Communities/",
    "Status": ""
   }
  },
