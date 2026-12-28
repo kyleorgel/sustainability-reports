@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:21:02.197Z",
+  "generatedAt": "2026-12-28T22:21:03.101Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -156,18 +156,18 @@
     {
       "key": "nasa:gistemp-global-monthly",
       "label": "Global Temperature",
-      "value": 1.72,
+      "value": 1.74,
       "unit": "°C vs 1951–80",
       "prefix": "+",
       "asOf": "2026-11-30",
       "decimals": 2,
-      "change": 0.51,
+      "change": 0.54,
       "changePct": null,
       "changeFmt": "abs",
       "changeUnit": "°C",
       "changeDecimals": 2,
       "changeLabel": "y/y",
-      "changeBasis": "vs November 2025 (+1.21 °C)",
+      "changeBasis": "vs November 2025 (+1.20 °C)",
       "source": "NASA GISTEMP v4 global monthly anomaly, November 2026, relative to the 1951–1980 average",
       "manual": false
     },
@@ -223,12 +223,52 @@
       "url": "https://s205.q4cdn.com/887941133/files/content_files/ADP-2026-corporate-responsibility-report.pdf"
     },
     {
+      "company": "Camden Property Trust",
+      "ticker": "CPT",
+      "report": "2025 2026 Sustainability Report",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://s28.q4cdn.com/425223795/files/content_files/2025-2026-Sustainability-Report-FINAL.pdf"
+    },
+    {
+      "company": "CoStar Group",
+      "ticker": "CSGP",
+      "report": "Corporate Responsibility Report 2026",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://investors.costargroup.com/static-files/84390c2f-7625-47d5-9457-27b4ae3ba57d"
+    },
+    {
       "company": "NetApp",
       "ticker": "NTAP",
       "report": "FY26 Annual Impact Report",
       "year": "2026",
       "date": "2026-12-28",
       "url": "https://www.netapp.com/pdf.html?item=/media/79434-NetApp-esg-report.pdf"
+    },
+    {
+      "company": "NextEra Energy",
+      "ticker": "NEE",
+      "report": "2026 Sustainability Resource: Environmental Stewardship",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2026/Environmental%20Stewardship.pdf"
+    },
+    {
+      "company": "NVR, Inc.",
+      "ticker": "NVR",
+      "report": "2026 Sustainability Priorities and Climate Disclosure Framework",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://nvri.gcs-web.com/static-files/73ac9004-125f-41a2-ab1e-78bfd209ff9b"
+    },
+    {
+      "company": "Wabtec",
+      "ticker": "WAB",
+      "report": "2026 Sustainability Highlights",
+      "year": "2026",
+      "date": "2026-12-28",
+      "url": "https://www.wabteccorp.com/2026_Sustainability_Highlights?inline"
     },
     {
       "company": "Atmos Energy",
