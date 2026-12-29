@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:21:02.957Z",
+  "generatedAt": "2026-12-29T06:21:07.390Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -197,6 +197,14 @@
       "year": "2025",
       "date": "2026-12-29",
       "url": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf"
+    },
+    {
+      "company": "Live Nation Entertainment",
+      "ticker": "LYV",
+      "report": "Environmental Sustainability Charter",
+      "year": "2019",
+      "date": "2026-12-29",
+      "url": "https://assets.livenationcdn.com/uploads/2130eaf9-376a-4f59-b035-89617af3413e.pdf"
     },
     {
       "company": "Allegion",
