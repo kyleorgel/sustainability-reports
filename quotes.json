@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:21:09.645Z",
+  "generatedAt": "2026-12-29T18:21:11.279Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -205,6 +205,14 @@
       "year": "2019",
       "date": "2026-12-29",
       "url": "https://assets.livenationcdn.com/uploads/2130eaf9-376a-4f59-b035-89617af3413e.pdf"
+    },
+    {
+      "company": "Verizon",
+      "ticker": "VZ",
+      "report": "2025 Emissions Reporting",
+      "year": "2025",
+      "date": "2026-12-29",
+      "url": "https://www.verizon.com/about/investors/responsible-business-reporting/emissions-reporting"
     },
     {
       "company": "Allegion",
