@@ -4486,19 +4486,6 @@
    "assurance": "The report describes third-party verification of PG&E's voluntary greenhouse gas emissions inventory for 2025 as still under way, to be completed before the inventory is finalized with The Climate Registry (page 56)."
   },
   {
-   "ticker": "PEG",
-   "reportUrl": "https://corporate.pseg.com/-/media/PSEG/Corporate/EnvironmentalSocialGovernance/climate-progress-update2026.ashx",
-   "reportYear": "2026",
-   "pages": 12,
-   "checked": "2026-12-27",
-   "changed": "2026-12-28",
-   "goals": "PSEG says it is adjusting its 2030 net zero climate target to a goal of net zero greenhouse gas emissions by 2050, and that the 2050 goal includes direct (Scope 1) and indirect (Scope 2) emissions across its business operations (page 2). PSEG says its ability to achieve its 2050 net zero goal, and the pace of its progress, could, and likely will, be affected by transition risks, including federal or state policy and regulation, the availability and affordability of technology, market demands and customer needs (page 2).",
-   "emissionsFor": "",
-   "emissions": "",
-   "standards": "",
-   "assurance": ""
-  },
-  {
    "ticker": "PEP",
    "reportUrl": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/esg-topics/ESG-Summary-2025.pdf",
    "reportYear": "2025",
@@ -5953,19 +5940,6 @@
    "emissions": "Scope 1 emissions were 96.1 thousand metric tons of CO2e (page 67). Market-based Scope 2 emissions were 265.6 thousand metric tons of CO2e (page 67). Viatris says its Scope 1 and 2 emissions figures have been adjusted to account for divestitures completed in 2025, and that its emissions data reflect the sale of sites in 2021, 2023, 2024 and 2025 (page 67).",
    "standards": "Viatris states that it reported in reference with the GRI Standards for January 1 to December 31, 2025 (pages 81 and 92). The report says it references the SASB standards for Biotechnology & Pharmaceuticals and gives disclosure in accordance with the TCFD (page 3).",
    "assurance": "Viatris says a third party verified its 2025 Scope 1 and 2 emissions to a reasonable level of assurance under ISO 14064-3:2019 (page 92). It states that its 2025 Global Sustainability Report as a whole was not assured by a third party (page 81)."
-  },
-  {
-   "ticker": "VZ",
-   "reportUrl": "https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf",
-   "reportYear": "2024",
-   "pages": 23,
-   "checked": "2026-12-23",
-   "changed": "2026-12-28",
-   "goals": "Verizon refers readers to its Emissions Reporting website for progress towards its emissions reduction and renewable energy sourcing targets (page 19).",
-   "emissionsFor": "2024",
-   "emissions": "Scope 1 emissions were 265,859 metric tons of CO2e (page 18). Market-based Scope 2 emissions were 1,458,535 metric tons of CO2e, and location-based Scope 2 emissions were 3,596,917 metric tons of CO2e (page 18). Scope 3 emissions were 13,743,238 metric tons of CO2e for the categories that the company reports (page 18).",
-   "standards": "The report contains a SASB Standards index that lists metrics by SASB code for 2022, 2023 and 2024 (page 19). The report refers readers to Verizon's latest TCFD Report for more information about business continuity planning and disaster response (page 15).",
-   "assurance": "Verizon says it obtains independent limited assurance of its Scope 1, 2 and 3 greenhouse gas emissions each year (page 18). Verizon says it also obtains independent limited assurance of its annual water withdrawal results, which exclude sites that do not routinely use water (page 16)."
   },
   {
    "ticker": "WAB",

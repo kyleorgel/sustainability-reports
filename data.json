@@ -5022,10 +5022,10 @@
    "Company Name": "Public Service Enterprise Group",
    "Ticker": "PEG",
    "Sector / Industry": "Utilities",
-   "Report Name": "Climate Progress Update 2026",
+   "Report Name": "2026 Sustainability Report",
    "Report Year": "2026",
-   "Report URL": "https://corporate.pseg.com/-/media/PSEG/Corporate/EnvironmentalSocialGovernance/climate-progress-update2026.ashx",
-   "Landing Page URL": "https://investor.pseg.com/sustainability/sustainability-and-climate-disclosures/default.aspx",
+   "Report URL": "https://corporate.pseg.com/-/media/pseg/corporate/corporate-citzenship/environmentalpolicyandinitiatives/sustainability/pseg_sustainability_report.ashx",
+   "Landing Page URL": "https://corporate.pseg.com/esg",
    "Status": "",
    "S&P 500 Member": "Yes"
   }
@@ -6283,10 +6283,10 @@
    "Company Name": "Verizon",
    "Ticker": "VZ",
    "Sector / Industry": "Communication Services",
-   "Report Name": "2024 Responsible Business Report",
-   "Report Year": "2024",
-   "Report URL": "https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf",
-   "Landing Page URL": "https://www.verizon.com/about/investors/responsible-business-reporting",
+   "Report Name": "2025 Emissions Reporting",
+   "Report Year": "2025",
+   "Report URL": "https://www.verizon.com/about/investors/responsible-business-reporting/emissions-reporting",
+   "Landing Page URL": "https://www.verizon.com/about/investors/responsible-business-reporting/emissions-reporting",
    "Status": "Candidate Pending Review",
    "S&P 500 Member": "Yes"
   }

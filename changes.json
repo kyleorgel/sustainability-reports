@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-29T16:00:09.504Z",
- "count": 139,
+ "updatedAt": "2026-12-29T18:00:10.482Z",
+ "count": 140,
  "events": [
   {
    "date": "2026-12-29",
@@ -28,6 +28,18 @@
    "reportName": "Environmental Sustainability Charter",
    "reportUrl": "https://assets.livenationcdn.com/uploads/2130eaf9-376a-4f59-b035-89617af3413e.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Live%20Nation%20Entertainment"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "new-report",
+   "company": "Verizon",
+   "ticker": "VZ",
+   "sector": "Communication Services",
+   "reportYear": 2025,
+   "previousYear": 2024,
+   "reportName": "2025 Emissions Reporting",
+   "reportUrl": "https://www.verizon.com/about/investors/responsible-business-reporting/emissions-reporting",
+   "indexUrl": "https://reports.orgel.us/?q=Verizon"
   },
   {
    "date": "2026-12-28",
