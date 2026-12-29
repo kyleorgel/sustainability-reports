@@ -2211,6 +2211,19 @@
    "assurance": "Fastenal says it obtained limited assurance from an external third party over its Scope 1 emissions and its location-based and market-based Scope 2 emissions for the year ended December 31, 2025 (pages 3 and 33). The report says it was not externally assured or verified by an independent third party, apart from certain metrics that it notes (page 62)."
   },
   {
+   "ticker": "FCX",
+   "reportUrl": "https://fcx.com/sites/fcx/files/documents/sustainability/2025-annual-report-on-sustainability.pdf",
+   "reportYear": "2025",
+   "pages": 162,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "FCX states a 2050 net zero aspiration, says its illustrative pathway covers only Scope 1 and 2 emissions, and anticipates needing offsets and removals to balance residual emissions (page 70). It has 2030 intensity targets to cut Scope 1 and 2 emissions per metric ton of copper by 15% in its Americas copper operations and by 30% in PT Freeport Indonesia's operations in the Grasberg minerals district, both from 2018 baselines (pages 2, 71 and 72). It has 2030 absolute targets to cut Scope 1 and 2 emissions by 50% at its Atlantic Copper smelter and refinery and by 35% at its primary molybdenum sites, both from 2018 baselines (page 71).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 5,060 thousand metric tons of CO2e (page 118). Market-based Scope 2 emissions were 2,292 thousand metric tons of CO2e, and location-based Scope 2 emissions were 2,892 thousand metric tons of CO2e (page 118). Scope 3 emissions were 6,040 thousand metric tons of CO2e for the categories that the company reports (pages 114 and 118). FCX says its 2025 emissions figures leave out its oil and gas operations, corporate offices, discontinued operations, remediation projects and exploration activities because their impacts are minor, and count PT Freeport Indonesia's smelter and precious metals refinery in Scope 1 and 2 from August 1, 2025 (pages 2, 114 and 118).",
+   "standards": "The report says it was prepared in reference to the GRI Standards (2021) and GRI 14 for the mining sector, and in alignment with the SASB Standards for the Metals & Mining industry (2023) (page 110). FCX says its greenhouse gas emissions data were calculated based on Greenhouse Gas Protocol criteria, and that it is committed to aligning its disclosures with the recommendations of the former TCFD and of the TNFD (page 110).",
+   "assurance": "FCX says Ernst & Young LLP gave reasonable assurance over its Scope 1 and Scope 2 emissions and limited assurance over its Scope 3 emissions for the year ended December 31, 2025 (pages 110, 113 and 117). The report says Ernst & Young LLP gave limited assurance over certain of its disclosures, including its 2025 GRI Content Index and SASB performance data tables (pages 110 and 112)."
+  },
+  {
    "ticker": "FDS",
    "reportUrl": "https://www.factset.com/resources/asset/9693c540-04a7-4fa5-9a28-2e50a38839e3/FactSet-2025-Impact-Report.pdf",
    "reportYear": "2025",
@@ -3576,6 +3589,19 @@
    "assurance": "The report includes a limited assurance review of management's assertion on metrics for the year ended December 31, 2025, covering greenhouse gas emissions, energy consumption and mix, employee demographics, and health and safety (page 120). Its scope 3 emissions in the reviewed management assertion are the sum of categories 1, 11, 12 and 15 (pages 120 and 122)."
   },
   {
+   "ticker": "LYV",
+   "reportUrl": "https://assets.livenationcdn.com/uploads/2130eaf9-376a-4f59-b035-89617af3413e.pdf",
+   "reportYear": "2019",
+   "pages": 4,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Live Nation states an overarching goal of cutting its Scope 1 and 2 greenhouse gas emissions 50% by 2030 (page 2). Live Nation aims to power all of its owned and operated venues, offices and live events with 100% renewable energy (page 2). The report sets out a plan to measure greenhouse gas emissions in 2019 at all of Live Nation's owned and operated venues and live events, with the goal of setting science-based targets (page 2).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "Live Nation says it will align its efforts and goals with established global standards and frameworks such as the United Nations Sustainable Development Goals and the Science Based Targets Initiative (page 2). The report says each of Live Nation's eight sustainability priority areas has been assessed for its impact on, and contribution to, relevant UN Sustainable Development Goals, and it lists eleven of the seventeen goals as directly relevant to live music events (page 2).",
+   "assurance": ""
+  },
+  {
    "ticker": "MA",
    "reportUrl": "https://mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf",
    "reportYear": "2025",
@@ -4341,6 +4367,19 @@
    "emissions": "Scope 1 emissions were 310,164 metric tons of CO2e (pages 7 and 39). Market-based Scope 2 emissions were 184,573 metric tons of CO2e (pages 7 and 39). Scope 3 emissions were 3,111,384 metric tons of CO2e for the categories that the company reports (pages 7, 39 and 40). O’Reilly says its 2025 emissions figures, as part of the quantitative data in its report, reflect U.S. operations only (page 7).",
    "standards": "O’Reilly says it has not adopted any specific framework for environmental, social and governance data, but it provides a reference table informed by the recommendations of SASB’s October 2018 standard for multiline and specialty retailers and distributors (page 49). The report includes a TCFD index prepared in consideration of the TCFD’s June 2017 final report and a 2021 Annex on implementing its recommendations, and the index refers to a 2025 CDP Response (page 53).",
    "assurance": ""
+  },
+  {
+   "ticker": "OTIS",
+   "reportUrl": "https://www.otis.com/documents/d/company/connect-and-thrive",
+   "reportYear": "2025",
+   "pages": 54,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Otis has a near-term science-based target to cut absolute Scope 1 and 2 greenhouse gas emissions 55% by 2033 from a 2021 baseline, within a boundary that includes biogenic land-related emissions and removals from bioenergy feedstocks (page 12). Otis has a near-term science-based target to lower absolute Scope 3 emissions from purchased goods and services, the use of sold products, and business travel by 33% by 2033 from a 2021 baseline (page 12). Otis says SBTi validated its near-term science-based targets in April 2024 (page 33).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 119,254 metric tons of CO2e (pages 20, 48 and 50). Market-based Scope 2 emissions were 20,458 metric tons of CO2e, and location-based Scope 2 emissions were 30,171 metric tons of CO2e (pages 20 and 50). Scope 3 emissions were 12,200,978 metric tons of CO2e for the categories that the company reports (pages 20 and 48).",
+   "standards": "Otis says it reports in reference to the GRI Standards, applicable SASB guidelines for the Resource Transformation sector, and the TCFD recommendations (pages 8, 24 and 42). Otis says it uses the GHG Protocol Corporate Accounting and Reporting Standard to report its greenhouse gas emissions, with an operational control boundary and a calendar-year period (page 12).",
+   "assurance": "The report includes a limited assurance statement from Apex Companies, LLC on select sustainability metrics for January 1 to December 31, 2025, including Scope 1 emissions, location-based and market-based Scope 2 emissions, and select Scope 3 emissions (pages 33 and 48). The report's assurance statement, dated April 30, 2026, says Apex performed its work in accordance with ISAE 3000 Revised and its own standard procedures and guidelines (page 49)."
   },
   {
    "ticker": "OXY",
