@@ -2,9 +2,21 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-28T19:00:11.800Z",
- "count": 137,
+ "updatedAt": "2026-12-29T01:00:10.646Z",
+ "count": 138,
  "events": [
+  {
+   "date": "2026-12-29",
+   "type": "new-report",
+   "company": "Invesco",
+   "ticker": "IVZ",
+   "sector": "Financials",
+   "reportYear": 2025,
+   "previousYear": 2024,
+   "reportName": "2025 TCFD Disclosures Report",
+   "reportUrl": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf",
+   "indexUrl": "https://reports.orgel.us/?q=Invesco"
+  },
   {
    "date": "2026-12-28",
    "type": "new-report",

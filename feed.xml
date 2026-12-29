@@ -5,9 +5,20 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-28T12:00:00Z</updated>
+  <updated>2026-12-29T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Invesco (IVZ): 2025 TCFD Disclosures Report (2025)</title>
+    <link href="https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Invesco" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-29:new-report:IVZ:2025</id>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <published>2026-12-29T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Financials"/>
+    <summary>Invesco now lists its 2025 report (previously 2024) - &quot;2025 TCFD Disclosures Report&quot;. Indexed 2026-12-29. The link goes to the company’s own disclosure page.</summary>
+  </entry>
   <entry>
     <title>Allegion (ALLE): 2025 Environmental Metrics (2025)</title>
     <link href="https://www.allegion.com/en/esg/progress-actions" rel="alternate"/>
@@ -537,16 +548,5 @@
     <category term="new-report"/>
     <category term="Materials"/>
     <summary>CF Industries now lists its 2025 report (previously 2023) - &quot;2025 Corporate Stewardship Report&quot;. Indexed 2026-11-21. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Coca-Cola Company (The) (KO): 2025 Environmental Update (2025)</title>
-    <link href="https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Coca-Cola%20Company%20(The)" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-11-21:new-report:KO:2025</id>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <published>2026-11-21T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Consumer Staples"/>
-    <summary>Coca-Cola Company (The) now lists its 2025 report (previously 2024) - &quot;2025 Environmental Update&quot;. Indexed 2026-11-21. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>

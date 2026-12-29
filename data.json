@@ -2872,9 +2872,9 @@
    "Company Name": "Home Depot (The)",
    "Ticker": "HD",
    "Sector / Industry": "Consumer Discretionary",
-   "Report Name": "2025 Living Our Values",
+   "Report Name": "FY2025 Living Our Values",
    "Report Year": "2025",
-   "Report URL": "https://corporate.homedepot.com/sites/default/files/2025-08/2025_Home%20Depot_Living_Our_Values.pdf",
+   "Report URL": "https://corporate.homedepot.com/sites/default/files/2026-09/THD_LOV_vF9.17_0.pdf",
    "Landing Page URL": "https://ir.homedepot.com/sustainability",
    "Status": ""
   }
@@ -3184,9 +3184,9 @@
    "Company Name": "Invesco",
    "Ticker": "IVZ",
    "Sector / Industry": "Financials",
-   "Report Name": "2024 Global Stewardship Report",
-   "Report Year": "2024",
-   "Report URL": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/Global_Stewardship_Report.pdf",
+   "Report Name": "2025 TCFD Disclosures Report",
+   "Report Year": "2025",
+   "Report URL": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf",
    "Landing Page URL": "None Published",
    "Status": ""
   }
@@ -4266,7 +4266,7 @@
    "Sector / Industry": "Energy",
    "Report Name": "2026 Sustainability Report",
    "Report Year": "2026",
-   "Report URL": "https://online.flippingbook.com/view/851064034/",
+   "Report URL": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf",
    "Landing Page URL": "https://www.oxy.com/sustainability/",
    "Status": ""
   }
@@ -5419,7 +5419,7 @@
    "Report Name": "Environment Performance Metrics",
    "Report Year": "2025",
    "Report URL": "https://www.texaspacific.com/esg/performance-data-indices",
-   "Landing Page URL": "https://www.texaspacific.com/sustainability-reports",
+   "Landing Page URL": "https://www.texaspacific.com/esg/about-tpl",
    "Status": ""
   }
  },

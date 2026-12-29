@@ -2679,6 +2679,19 @@
    "assurance": "The report states that Apex verified, with limited assurance, Huntington's 2025 emissions for Scope 1, Scope 2 and business travel (Category 6 of Scope 3) (page 36)."
   },
   {
+   "ticker": "HD",
+   "reportUrl": "https://corporate.homedepot.com/sites/default/files/2026-09/THD_LOV_vF9.17_0.pdf",
+   "reportYear": "2025",
+   "pages": 103,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "The Home Depot says it is reassessing its SBTi-validated goals to cut combined absolute Scope 1 and 2 emissions 42% by 2030 and absolute Scope 3 Category 11 emissions, from the use of sold products, 42% by 2030, both from a 2020 base year (pages 13 and 32). The Home Depot says it is reassessing its goal to produce or procure, by 2030, 100% renewable electricity equivalent to the electricity needs of all its facilities worldwide, counting on-site and off-site renewable electricity provided that it retains and retires the associated energy attribute certificates (pages 13, 32 and 102).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 917,000 metric tons of CO2e (pages 81 and 83). Market-based Scope 2 emissions were 630,000 metric tons of CO2e, and location-based Scope 2 emissions were 928,000 metric tons of CO2e (pages 81 and 83). Scope 3 emissions were 234,778,000 metric tons of CO2e for the categories that the company reports (pages 81 and 83). The Home Depot says its report focuses only on its U.S. retail operations unless otherwise noted, and a note to its emissions figures says the fiscal 2023 and fiscal 2024 emissions were restated to include GMS Distribution, acquired in September 2025 (pages 4 and 102).",
+   "standards": "The Home Depot says it reported the information cited in its GRI content index with reference to the GRI Standards for the period from February 3, 2025, to February 1, 2026 (page 84). The report says it contains disclosures informed by GRI, SASB industry standards, the TCFD and TNFD frameworks and the United Nations Sustainable Development Goals (page 4).",
+   "assurance": "The Home Depot says an external third party independently verifies its Scope 1, 2 and 3 emissions data at a limited level of assurance (page 84)."
+  },
+  {
    "ticker": "HIG",
    "reportUrl": "https://assets.thehartford.com/image/upload/sustainability_highlight_report.pdf",
    "reportYear": "2025",
@@ -3066,6 +3079,19 @@
    "emissionsFor": "2025",
    "emissions": "Scope 1 emissions were 285,187 metric tons of CO2e (page 19). Market-based Scope 2 emissions were 136,441 metric tons of CO2e, and location-based Scope 2 emissions were 437,204 metric tons of CO2e (page 19).",
    "standards": "The report says it was developed in alignment with SASB standards and that it also aligns with the TCFD recommendations (page 2).",
+   "assurance": ""
+  },
+  {
+   "ticker": "IVZ",
+   "reportUrl": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf",
+   "reportYear": "2025",
+   "pages": 24,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Invesco says it monitors progress on its Scope 1, Scope 2 and relevant Scope 3 operational emissions against a 2019 baseline and a 2030 reference pathway, and that the Scope 3 element leaves out emissions associated with investments (page 22). Invesco says that Invesco Real Estate manages assets in line with decarbonization pathways specific to the real estate sector, with the aim, for relevant strategies, of Net Zero carbon emissions by 2050 or sooner (page 23).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 407 metric tons of CO2e (page 22). Market-based Scope 2 emissions were 6,569 metric tons of CO2e, and location-based Scope 2 emissions were 7,179 metric tons of CO2e (page 22). Scope 3 emissions were 187,495 metric tons of CO2e for the categories that this figure covers (page 22). Invesco says its Scope 3 figure leaves out emissions associated with investments made on behalf of clients, and the report gives emissions for its Aggregate Portfolio, excluding sovereign debt, separately from that figure (pages 21 and 22).",
+   "standards": "The report says it is prepared in accordance with the regulatory framework of the Task Force on Climate-related Financial Disclosures (TCFD) (page 5). Invesco says it has reported against the TCFD framework since 2020 (page 5).",
    "assurance": ""
   },
   {
@@ -3706,6 +3732,19 @@
    "assurance": ""
   },
   {
+   "ticker": "MO",
+   "reportUrl": "https://www.altria.com/responsibility/esg-reporting-and-data",
+   "reportYear": "2025",
+   "pages": 39,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Altria reports a goal of net-zero emissions by 2050 and says the Science Based Targets Initiative (SBTi) validated its 2030 near-term, 2050 long-term and net zero targets in 2024 (pages 24 and 25). It aims to cut absolute Scope 1 and market-based Scope 2 emissions 90% by 2050, from 238,124 tonnes CO2e in its 2022 base year, with a 2030 target of 83,343 tonnes CO2e, and to source 100% renewable electricity annually by 2030 (page 26). It aims to cut absolute Scope 3 energy and industrial emissions 42% by 2030 and 90% by 2050, and absolute Scope 3 forest, land and agriculture emissions 30.3% by 2030 (reported as met in 2025) and 72% by 2050, all from a 2022 base year (page 26).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "Altria says it aligns its reporting with the GRI, SASB (Tobacco and Agricultural Products) and TCFD frameworks and responds to surveys like CDP (page 10). It says the reporting disclosures linked from the report are created with reference to the GRI and SASB standards (page 4).",
+   "assurance": "Altria says that its environmental management approach over the 2021-2025 goal cycle included engaging third-party firms for annual assurance of environmental data (page 24)."
+  },
+  {
    "ticker": "MOS",
    "reportUrl": "https://mosaicco.com/fileLibrary/publicFiles/0-Mosaic-2025-Sustainability-Disclosure-and-GRI-Report_REV-1-FINAL2.pdf",
    "reportYear": "2025",
@@ -4083,6 +4122,32 @@
    "assurance": "The report says that the information it presents has not been reviewed or audited by a third party (page 13). NVR says that its 2025 greenhouse gas emissions metrics are unaudited (page 12)."
   },
   {
+   "ticker": "NWS",
+   "reportUrl": "https://newscorp.com/wp-content/uploads/2026/09/News-Corp-2026-Social-Impact-Report-1.pdf",
+   "reportYear": "2026",
+   "pages": 47,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "News Corp aims to reduce its Scope 1 and 2 carbon emissions by 37.08% and its Scope 3 carbon emissions by 29.4% by fiscal 2031, both from a fiscal 2024 base year (page 7). News Corp aims to reach net zero carbon emissions by fiscal 2050 or earlier, covering all three scopes of emissions (page 7). The report says News Corp plans to submit its updated emissions targets for SBTi validation by the end of January 2027 (page 7).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 16,354 metric tons of CO2e (pages 8 and 37). Market-based Scope 2 emissions were 53,111 metric tons of CO2e, and location-based Scope 2 emissions were 48,465 metric tons of CO2e (pages 8 and 37). Scope 3 emissions were 821,350 metric tons of CO2e for the categories that the company reports (pages 8 and 37). News Corp says its aggregated carbon footprint reporting leaves out emissions attributed to Foxtel Group, whose sale to DAZN Group Limited it completed as of April 2, 2025 (page 37).",
+   "standards": "The report includes a GRI content index with select GRI indicators, and News Corp says it reports on the SASB Media & Entertainment Sustainability Accounting Standard and the TCFD core recommendations (pages 40, 45 and 46). News Corp says its carbon footprint methodology follows the Greenhouse Gas Protocol and that it responded to CDP Climate and Forests surveys in 2025 (pages 7 and 38).",
+   "assurance": "News Corp says Cventure LLC independently verified its fiscal 2025 carbon footprint analysis to a limited assurance level, and that the verification statement is on its website (pages 8 and 38)."
+  },
+  {
+   "ticker": "NWSA",
+   "reportUrl": "https://newscorp.com/wp-content/uploads/2026/09/News-Corp-2026-Social-Impact-Report-1.pdf",
+   "reportYear": "2026",
+   "pages": 47,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "News Corp aims to reduce its Scope 1 and 2 carbon emissions by 37.08% and its Scope 3 carbon emissions by 29.4% by fiscal 2031, both from a fiscal 2024 base year (page 7). News Corp aims to reach net zero carbon emissions by fiscal 2050 or earlier, covering all three scopes of emissions (page 7). The report says News Corp plans to submit its updated emissions targets for SBTi validation by the end of January 2027 (page 7).",
+   "emissionsFor": "fiscal 2025",
+   "emissions": "Scope 1 emissions were 16,354 metric tons of CO2e (pages 8 and 37). Market-based Scope 2 emissions were 53,111 metric tons of CO2e, and location-based Scope 2 emissions were 48,465 metric tons of CO2e (pages 8 and 37). Scope 3 emissions were 821,350 metric tons of CO2e for the categories that the company reports (pages 8 and 37). News Corp says its aggregated carbon footprint reporting leaves out emissions attributed to Foxtel Group, whose sale to DAZN Group Limited it completed as of April 2, 2025 (page 37).",
+   "standards": "The report includes a GRI content index with select GRI indicators, and News Corp says it reports on the SASB Media & Entertainment Sustainability Accounting Standard and the TCFD core recommendations (pages 40, 45 and 46). News Corp says its carbon footprint methodology follows the Greenhouse Gas Protocol and that it responded to CDP Climate and Forests surveys in 2025 (pages 7 and 38).",
+   "assurance": "News Corp says Cventure LLC independently verified its fiscal 2025 carbon footprint analysis to a limited assurance level, and that the verification statement is on its website (pages 8 and 38)."
+  },
+  {
    "ticker": "NXPI",
    "reportUrl": "https://nxp.com/docs/en/supporting-information/Climate-Transition-Plan-2026.pdf",
    "reportYear": "2026",
@@ -4211,6 +4276,19 @@
    "emissions": "Scope 1 emissions were 119,254 metric tons of CO2e (pages 20, 48 and 50). Market-based Scope 2 emissions were 20,458 metric tons of CO2e, and location-based Scope 2 emissions were 30,171 metric tons of CO2e (pages 20 and 48). Scope 3 emissions were 12,200,978 metric tons of CO2e for the categories that the company reports (pages 20 and 48).",
    "standards": "Otis says its voluntary reporting is done in reference to the GRI Standards, the TCFD recommendations and SASB guidelines for the Resource Transformation sector (pages 8, 24 and 42). Otis says it calculates its greenhouse gas emissions using the GHG Protocol standards, on the basis of operational control and calendar-year reporting (pages 12 and 20).",
    "assurance": "The report includes a limited assurance statement by Apex Companies, LLC that covers Otis's Scope 1, location-based and market-based Scope 2, and select Scope 3 greenhouse gas emissions for 2025 (page 48). The report says that Apex Companies, LLC provided limited assurance over select Otis metrics on greenhouse gas emissions, renewable electricity, waste, water and safety for 2025, in accordance with ISAE 3000 Revised and the firm's own standard procedures (pages 48 and 49)."
+  },
+  {
+   "ticker": "OXY",
+   "reportUrl": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf",
+   "reportYear": "2026",
+   "pages": 68,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Oxy has a goal to reach net-zero for its direct (Scope 1) and indirect energy use (Scope 2) GHG emissions by 2040 and an ambition to do so by 2035, both intended to cover greater than 95% of emission source types at facilities it operates (pages 25 and 38). Oxy has a 2050 target to reach net-zero for its total carbon inventory, including from the use of its products, with an ambition to do so before 2050 (page 25). Oxy has an interim target to cut the CO2e emissions intensity of its operated oil and gas assets 35% by 2030 from an adjusted 2019 baseline (pages 25 and 27).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 12.97 million metric tons of CO2e (pages 38 and 42). Market-based Scope 2 emissions were 2.53 million metric tons of CO2e, and location-based Scope 2 emissions were 2.92 million metric tons of CO2e (pages 38 and 42). Oxy says its GHG emissions estimates exclude OxyChem, its former chemical segment divested on January 2, 2026, for all years presented (pages 37 and 54).",
+   "standards": "Oxy says its sustainability reporting process is informed by TCFD, the IPIECA-API-IOGP Sustainability Reporting Guidance and SASB Standards for the Oil & Gas sector (page 37). Oxy says its quantitative sustainability metrics are mapped to relevant topics in the GRI Universal Standards 2021 and to applicable topic-specific and standard-specific GRI metrics (page 37).",
+   "assurance": "Oxy says ERM Certification and Verification Services, Inc. (ERM CVS) provided limited assurance for certain 2025 GHG emissions estimates, including Scope 1, Scope 2, methane emissions from operated assets, and Scope 3 categories 9, 10 and 11 (pages 25 and 51). The report's assurance statement says the engagement covers selected information for 2025 and does not extend to earlier periods or to any other information in the report (page 56)."
   },
   {
    "ticker": "P",
@@ -4887,6 +4965,19 @@
    "emissions": "Scope 1 emissions were 96,886 metric tons of CO2e (pages 3, 60 and 66). Market-based Scope 2 emissions were 24,475 metric tons of CO2e, and location-based Scope 2 emissions were 89,424 metric tons of CO2e (pages 3, 60 and 66). Scope 3 emissions were 1,796,961 metric tons of CO2e for the categories that the company reports (pages 3, 60 and 66). Solventum says its 2025 emissions figures leave out the Purification & Filtration business, which it sold in September 2025, and Acera Surgical, which it acquired in 2025 (pages 3, 57 and 59).",
    "standards": "The report says it was prepared with reference to the GRI standards and that it also references the TCFD recommendations and the SASB standards (page 3). Solventum says it follows the GHG Protocol Corporate Accounting and Reporting Standard, Revised Edition, and the Scope 2 Guidance that amends it (page 36).",
    "assurance": "The report says ERM Certification & Verification Services Incorporated (ERM CVS) performed a limited assurance engagement under ISAE 3000 (Revised) on selected 2025 and 2021 data, including total Scope 1 emissions, total Scope 2 emissions and Scope 3 emissions from listed categories (page 70)."
+  },
+  {
+   "ticker": "SPGI",
+   "reportUrl": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/2025-Impact-Report.pdf",
+   "reportYear": "2025",
+   "pages": 56,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "S&P Global states an overarching goal of net-zero total GHG emissions by 2040 (page 18). S&P Global says it exceeded its 2025 targets to cut absolute Scope 1 and 2 emissions by 25.2% and absolute Scope 3 emissions from employee travel by 25%, from a 2019 baseline in which Scope 2 is market-based (pages 18 and 34). S&P Global says it partially met its 2025 target of allocating 81% of spend to suppliers that set their own science-based targets, reaching 55% (pages 18 and 20).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 1,278 metric tons of CO2e (page 34). Market-based Scope 2 emissions were 61 metric tons of CO2e, and location-based Scope 2 emissions were 22,640 metric tons of CO2e (page 34). Scope 3 emissions were 413,430 metric tons of CO2e for the categories that the company reports (page 34).",
+   "standards": "The report says it was prepared with reference to the GRI Standards, the SASB Standard for Professional & Commercial Services, and the TCFD recommendations (pages 2 and 38). S&P Global says it calculates its Scope 1, 2 and 3 GHG emissions in accordance with the Greenhouse Gas Protocol (page 46).",
+   "assurance": "The report includes a statement by SLR Consulting, which provided limited assurance under ISAE 3000 and ISAE 3410 of selected sustainability indicators for 2025, including Scope 1, Scope 2 and Scope 3 GHG emissions (page 54)."
   },
   {
    "ticker": "SRE",
