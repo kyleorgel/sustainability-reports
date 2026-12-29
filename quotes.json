@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:21:03.101Z",
+  "generatedAt": "2026-12-29T02:21:02.957Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -190,6 +190,14 @@
     }
   ],
   "updates": [
+    {
+      "company": "Invesco",
+      "ticker": "IVZ",
+      "report": "2025 TCFD Disclosures Report",
+      "year": "2025",
+      "date": "2026-12-29",
+      "url": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf"
+    },
     {
       "company": "Allegion",
       "ticker": "ALLE",
