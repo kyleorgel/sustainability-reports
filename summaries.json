@@ -287,6 +287,19 @@
    "assurance": ""
   },
   {
+   "ticker": "ALLE",
+   "reportUrl": "https://www.allegion.com/en/esg/progress-actions",
+   "reportYear": "2025",
+   "pages": 0,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Allegion aims to cut the intensity of its Scope 1 and Scope 2 greenhouse gas emissions by 40% by 2030, with 2020 as the baseline year. The page lists a goal of using 100% carbon-free electricity by 2030. Allegion aims for carbon neutral emissions globally by 2050 without requiring carbon offsets, and, as interim progress toward its long-term goal, for carbon neutrality by 2035 at 50% of what the page calls its current sites.",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 24,914 metric tons of CO2e. Market-based Scope 2 emissions were 29,221 metric tons of CO2e, and location-based Scope 2 emissions were 45,272 metric tons of CO2e. Allegion says its 2025 emissions data exclude acquisitions made in 2024 and 2025, fleet fuel usage, and non-routine activities not related to production, assembly or distribution.",
+   "standards": "",
+   "assurance": ""
+  },
+  {
    "ticker": "AMAT",
    "reportUrl": "https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2025_impact_report.pdf.coredownload.inline.pdf",
    "reportYear": "2025",
@@ -2926,6 +2939,19 @@
    "assurance": "The report includes a limited assurance verification opinion by Ramboll Americas Engineering Solutions, Inc. on the company's FY2025 greenhouse gas statement, covering Scope 1, Scope 2 and selected Scope 3 categories (page 46). The report says Ramboll's verification of the FY2025 GHG statement was performed in accordance with ISO 14064-3:2019, and it names the GHG Protocol Corporate Accounting and Reporting Standard among the criteria used to compile and assess that statement (page 46)."
   },
   {
+   "ticker": "IBM",
+   "reportUrl": "https://www.ibm.com/responsibility/data-and-policies",
+   "reportYear": "2025",
+   "pages": 0,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "IBM lists a goal of net zero operational greenhouse gas emissions by 2030, and says its total operational emissions cover all of its Scope 1 and market-based Scope 2 emissions. IBM lists a goal for renewable electricity procurement to equal 90% of its total electricity consumption by 2030, and says this counts both contracted purchases and renewable electricity that arrives through routine grid power.",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 57,000 metric tons of CO2e. Market-based Scope 2 emissions were 134,000 metric tons of CO2e, and location-based Scope 2 emissions were 512,000 metric tons of CO2e. Scope 3 emissions were 9,005,000 metric tons of CO2e for the categories that the company reports. IBM says that certain data on the page may not include certain acquired or non-wholly owned subsidiaries.",
+   "standards": "",
+   "assurance": "IBM says it engaged an external third party for an attest review engagement on certain metrics for the year ended December 31, 2025, and that the third-party report is available as the Greenhouse Gas Independent Limited Assurance Statement. The page says in a note that an external third party was engaged to review certain 2025 metrics, and it attaches this note to its greenhouse gas emissions inventory and its percent reduction in operational greenhouse gas emissions."
+  },
+  {
    "ticker": "ICE",
    "reportUrl": "https://www.ice.com/publicdocs/2025_TCFD_Report.pdf",
    "reportYear": "2025",
@@ -4811,6 +4837,19 @@
    "assurance": "Regency engaged Cventure LLC, which verified its 2025 Scope 1 and Scope 2 greenhouse gas emissions and, within Scope 3, its emissions from waste generated in operations, at a limited level of assurance (page 74). The report says Cventure LLC verified Regency's 2025 energy consumption, water withdrawal and waste disposal data at a limited level of assurance (page 74)."
   },
   {
+   "ticker": "REGN",
+   "reportUrl": "https://documents.regeneron.com/pdf?name=2025RR",
+   "reportYear": "2025",
+   "pages": 80,
+   "checked": "2026-12-29",
+   "changed": "2026-12-29",
+   "goals": "Regeneron states a 2030 target of a 15% reduction in its combined Scope 1 and 2 GHG emissions (pages 11 and 53). Regeneron aims to source 100% of its purchased electricity from certified renewable sources by 2030 (page 54). Its 2030 goals include ensuring that 75% of its suppliers have targets to reduce their Scope 1, 2 and 3 GHG emissions (page 11).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 89,990 metric tons of CO2e (page 69). Market-based Scope 2 emissions were 35,020 metric tons of CO2e, and location-based Scope 2 emissions were 60,110 metric tons of CO2e (page 69). Scope 3 emissions were 1,103,000 metric tons of CO2e for the categories that the company reports (page 69).",
+   "standards": "Regeneron states that its reporting for January 1 to December 31, 2025 is in accordance with the GRI Standards (page 75). The report says it aligns with the SASB standard for Biotechnology & Pharmaceuticals, and it includes a TCFD index in its appendix (page 61).",
+   "assurance": "Regeneron says ERM Certification and Verification Services (ERM CVS) provided limited assurance for its data on GHG emissions, energy usage, water withdrawals, waste generation, STEM programming, and health and safety (page 61). The report says ERM CVS used the International Standard on Assurance Engagements (ISAE) 3000 (Revised) in its assessment (page 61)."
+  },
+  {
    "ticker": "RF",
    "reportUrl": "https://www.regions.com/-/media/pdfs/about-regions/our-shared-value-approach/Shared-Value-Report.pdf",
    "reportYear": "2025",
@@ -5396,6 +5435,19 @@
    "assurance": "TJX reports third-party limited assurance over its Scope 1 emissions, its location-based and market-based Scope 2 emissions, and 2 Scope 3 categories, for February 1, 2025 to January 31, 2026: Category 6 (air travel only) and Category 9 (downstream transportation and distribution) (page 42). TJX says the third-party limited assurance over a portion of its reported GHG emissions data, for February 1, 2025 to January 31, 2026, followed attestation standards of the American Institute of Certified Public Accountants (AICPA) (page 42)."
   },
   {
+   "ticker": "TMO",
+   "reportUrl": "https://corporate.thermofisher.com/csr/csr-report/data-summary",
+   "reportYear": "2025",
+   "pages": 0,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Thermo Fisher lists a target to reduce its Scope 1 and 2 emissions 50.4% by 2030 from a 2018 base year. Thermo Fisher lists a target for renewable electricity to make up 80% of its total electricity by 2030. The page lists a target for suppliers with science-based targets, or with at least three years of aligned Scope 1 and 2 reductions, to reach 90% of addressable spend by 2027, covering purchased goods and services and capital goods.",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 324,463 metric tons of CO2e. Market-based Scope 2 emissions were 150,583 metric tons of CO2e, and location-based Scope 2 emissions were 429,711 metric tons of CO2e. Scope 3 emissions were 7,148,147 metric tons of CO2e for the categories that the company reports. Thermo Fisher says its environmental data leave out data related to its acquisition of Solventum's Purification and Filtration business.",
+   "standards": "Thermo Fisher says baseline adjustments to its environmental data are conducted in accordance with the Greenhouse Gas Protocol, using the protocol's reporting boundaries. The page says the emission values it presents do not take carbon offsets and credits into account, in accordance with the SBTi Corporate Net Zero Standard.",
+   "assurance": "The page says Bureau Veritas provided limited assurance for selected 2025 environmental values, which it marks with an asterisk, including Scope 1, market-based and location-based Scope 2, and Scope 3 emissions."
+  },
+  {
    "ticker": "TMUS",
    "reportUrl": "https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/T-Mobile_2025_Corporate_Responsibility_Report.pdf",
    "reportYear": "2025",
@@ -5407,6 +5459,19 @@
    "emissions": "Scope 1 emissions were 94,243 metric tons of CO2e (page 39). Market-based Scope 2 emissions were 0 metric tons of CO2e, and location-based Scope 2 emissions were 2,618,452 metric tons of CO2e (page 39). Scope 3 emissions were 4,991,221 metric tons of CO2e for the categories that the company reports (page 39). T-Mobile says it recast its emissions data for 2020 to 2025 to reflect changes to its organizational boundary in 2025 from acquiring Ka’ena, Vistar Media, Blis and UScellular’s wireless operations (page 40).",
    "standards": "The report says it was prepared with reference to the GRI Standards and supports the disclosure requirements of the SASB Standards for T-Mobile's industry (page 2). T-Mobile says it recast its emissions data for 2020 to 2025, to reflect acquisitions, in accordance with the GHG Protocol Corporate Accounting and Reporting Standard (page 40).",
    "assurance": "The report, which covers calendar year 2025, says Apex Companies, LLC provided reasonable assurance over T-Mobile's Scope 1 and 2 emissions and energy metrics and limited assurance over its Scope 3 emissions metrics (pages 2 and 47)."
+  },
+  {
+   "ticker": "TPL",
+   "reportUrl": "https://www.texaspacific.com/esg/performance-data-indices",
+   "reportYear": "2025",
+   "pages": 0,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 13,361 metric tons of CO2e. Scope 2 emissions were 17,314 metric tons of CO2e.",
+   "standards": "The page includes a Task Force on Climate-related Financial Disclosures (TCFD) index that lists recommended disclosures on governance, strategy, risk management, and metrics and targets. The page includes a GRI index that lists disclosures by GRI standard, including GRI 102: Climate Change 2025 and GRI 103: Energy 2025.",
+   "assurance": ""
   },
   {
    "ticker": "TPR",
@@ -5745,6 +5810,19 @@
    "emissions": "Scope 1 emissions were 12,635 metric tons of CO2e (pages 39 and 42). Market-based Scope 2 emissions were 369 metric tons of CO2e, and location-based Scope 2 emissions were 71,312 metric tons of CO2e (pages 39 and 42). Scope 3 emissions were 611,319 metric tons of CO2e for the categories that the company reports (pages 39 and 42).",
    "standards": "The report states that Visa reported with reference to the GRI Standards for October 1, 2024 through September 30, 2025, and that it discloses elements of metrics from the SASB Software and IT Services standard (pages 46 and 51). The report says it was prepared with reference to the ISSB's IFRS standards, and that Visa is working toward alignment with IFRS S1 and S2 (page 4).",
    "assurance": "Visa reports that its Scope 1, Scope 2 and select Scope 3 greenhouse gas emissions for fiscal year 2025 (October 1, 2024 through September 30, 2025) were verified by Apex at the limited assurance level (pages 4, 39, 45 and 46)."
+  },
+  {
+   "ticker": "VEEV",
+   "reportUrl": "https://www.veeva.com/ghg-emissions-data/",
+   "reportYear": "2026",
+   "pages": 0,
+   "checked": "2026-12-28",
+   "changed": "2026-12-29",
+   "goals": "Veeva says it has committed to cut absolute Scope 1 and 2 emissions 58.8% by FY2035. Veeva says it has committed to cut, by FY2035, Scope 3 emissions from purchased goods and services and from capital goods by 63.8% per million USD gross profit added. The page says the Science Based Targets initiative has validated Veeva's emissions reduction targets.",
+   "emissionsFor": "fiscal 2026",
+   "emissions": "Scope 1 emissions were 230 metric tons of CO2e. Location-based Scope 2 emissions were 242 metric tons of CO2e. Scope 3 emissions were 67,193 metric tons of CO2e for the categories that the company reports.",
+   "standards": "Veeva says it tracks and discloses its greenhouse gas emissions in accordance with the GHG Protocol.",
+   "assurance": "The page says external verification of Veeva's greenhouse gas emissions results for fiscal 2026 is available."
   },
   {
    "ticker": "VICI",
