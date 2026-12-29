@@ -4,7 +4,7 @@
 
 ## Facts
 
-- Coverage: every company in the S&P 500, plus every company that has left the S&P 500 since the index began. A company is added when it joins and is never removed, so the index lists more than 500 companies. The data does not mark which companies are current members.
+- Coverage: every company in the S&P 500, plus every company that has left the S&P 500 since the index began. A company is added when it joins and is never removed, so the index lists more than 500 companies. The index page labels the companies that have left "Former S&P 500", and data.json says "No" in their field "S&P 500 Member".
 - Accuracy: every link is traced to the company's own disclosure page, every entry is rechecked twice a week, and new reports are confirmed by a person before they are published.
 - Scope: each company's latest report only. The reports themselves are not hosted here; each link goes to the report where the company published it.
 - Cost: free. No key and no sign-up.

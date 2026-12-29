@@ -259,6 +259,10 @@
 
     a.company-name:hover { color: #9c1822; text-decoration-thickness: 2px; }
 
+    /* 2026-12-29: a company that has left the S&P 500 keeps its row and carries this small label beside its name (build.mjs writes the same one). */
+
+    .former { display: inline-block; margin-left: .55rem; padding: .08rem .5rem; font-size: .66rem; font-weight: 600; letter-spacing: .02em; color: #6b7280; background: #F3F4F6; border: 1px solid #d1d5db; border-radius: 999px; white-space: nowrap; vertical-align: middle; }
+
     .ticker {
       font-size: 0.75rem;
       font-weight: 600;
@@ -541,7 +545,7 @@ header.orgel-bar.stuck{box-shadow:0 1px 0 #E8E8E8,0 6px 16px rgba(0,0,0,.05)}
 
       return `
         <tr>
-          <td>${page ? `<a class="company-name" data-t="${esc(f['Ticker'] || '')}" href="${esc(page)}">${name}</a>` : `<span class="company-name">${name}</span>`}</td>
+          <td>${page ? `<a class="company-name" data-t="${esc(f['Ticker'] || '')}" href="${esc(page)}">${name}</a>` : `<span class="company-name">${name}</span>`}${/^\s*no\s*$/i.test(f['S&P 500 Member'] || '') ? '<span class="former">Former S&amp;P&nbsp;500</span>' : ''}</td>
           <td><span class="ticker">${esc(f['Ticker'] || '')}</span></td>
           <td><span class="sector-tag">${esc(f['Sector / Industry'] || '')}</span></td>
           <td><span class="report-name">${esc(f['Report Name'] || '')}</span></td>

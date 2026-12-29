@@ -885,3 +885,55 @@ test('styles: the summary part has its rules in pages.css', () => {
   const css = fs.readFileSync(path.join(ROOT, 'pages.css'), 'utf8');
   for (const rule of ['.pg-says {', '.pg-says p {', '.pg-says p b {', '.pg-says p.pg-src {']) assert.ok(css.includes(rule), rule);
 });
+
+// ---------- a report that is a web page (2026-12-29): no page numbers, and the day it was read, because a web page can change at any time ----------
+const WEB = { ...SAYS, pages: 0, checked: '2026-12-28', goals: 'Acme Energy aims to cut its Scope 1 and 2 emissions by 30% by 2030.', emissions: 'Scope 1 emissions were 1.2 million metric tons of CO2e.',
+  standards: 'The page names the GRI Standards.', assurance: 'ERM CVS gave limited assurance on the 2025 emissions.' };
+const sourceOf = h => /<p class="pg-src">([\s\S]*?)<\/p>/.exec(partOf(h))[1];
+test('summary of a web page: the source line names the day on which it was read, and speaks of no PDF file', () => {
+  const link = 'Source: Acme Energy, <a href="' + ACME_REPORT + '" target="_blank" rel="noopener">2025 Sustainability Report</a> ';
+  assert.equal(sourceOf(sayPage(WEB)), link + '(web page, read on December 28th, 2026). The statements are the company\u2019s own.');
+  assert.equal(sourceOf(sayPage({ ...WEB, checked: '' })), link + '(web page). The statements are the company\u2019s own.');
+  assert.ok(!/PDF|page number/i.test(text(partOf(sayPage(WEB)))));
+});
+test('summary of a web page: the text for search results promises no page numbers', () => {
+  assert.equal(descriptionOf(sayPage(WEB)), 'Acme Energy (ACME) 2025 Sustainability Report: climate goals, emissions for 2025, reporting standards and outside assurance, with a direct link to the web page.');
+});
+test('longDate: a day as Kyle writes it, and nothing for a text that is no day', () => {
+  const days = { '2026-12-01': 'December 1st, 2026', '2026-01-02': 'January 2nd, 2026', '2026-03-03': 'March 3rd, 2026', '2026-02-04': 'February 4th, 2026', '2026-07-11': 'July 11th, 2026', '2026-08-12': 'August 12th, 2026',
+    '2026-09-13': 'September 13th, 2026', '2026-05-21': 'May 21st, 2026', '2026-06-22': 'June 22nd, 2026', '2026-10-23': 'October 23rd, 2026', '2026-08-31': 'August 31st, 2026' };
+  for (const [iso, said] of Object.entries(days)) assert.equal(B.longDate(iso), said);
+  for (const none of ['', null, undefined, 'soon', '2026-13-01', '2026-00-10']) assert.equal(B.longDate(none), '');
+});
+
+// ---------- former members of the S&P 500 (Kyle, 2026-12-28: "Label plus a sentence") ----------
+const LABEL = '<span class="former">Former S&amp;P&nbsp;500</span>';
+const GONE = { ...F, 'S&P 500 Member': 'No' };
+test('former member: a small label stands beside the name on the index, and no other company has one', () => {
+  assert.match(B.rowHtml(GONE, '/company/3m'), /<td><a class="company-name" data-t="MMM" href="\/company\/3m">3M<\/a><span class="former">Former S&amp;P&nbsp;500<\/span><\/td>/);
+  assert.ok(B.rowHtml({ ...GONE, 'S&P 500 Member': ' no ' }, '').includes('3M</span>' + LABEL + '</td>'));
+  for (const v of ['Yes', '', undefined, null, 'Renamed (VMRK)', 'Yes, missing since 2026-12-29']) assert.equal(B.rowHtml({ ...F, 'S&P 500 Member': v }, '/company/3m'), B.rowHtml(F, '/company/3m'), String(v));
+});
+test('former member: the first sentence of the company page is followed by one that says so', () => {
+  const leadOf = h => text(/<h1>[^<]*<\/h1><p>([\s\S]*?)<\/p>/.exec(h)[1]);
+  const page = f => B.companyPage(B.normalize({ fields: f }), B.makeContext([B.normalize({ fields: f })], []));
+  assert.equal(leadOf(page(GONE)), 'The latest sustainability report from 3M (MMM) is the 2026 Global Impact Report. 3M is no longer in the S&P 500.');
+  assert.equal(leadOf(page({ ...GONE, 'Report URL': 'None Published' })), 'The index has no report file for 3M (MMM). Its sustainability page is linked below. 3M is no longer in the S&P 500.');
+  assert.equal(leadOf(page({ ...GONE, 'Company Name': 'Mosaic Company (The)' })), 'The latest sustainability report from The Mosaic Company (MMM) is the 2026 Global Impact Report. The Mosaic Company is no longer in the S&P 500.');
+  assert.ok(!page(F).includes('no longer in the S&amp;P')); assert.ok(!page({ ...F, 'S&P 500 Member': 'Yes' }).includes('no longer in the S&amp;P'));
+});
+test('former member: only the company page and the index carry the mark; the record, the CSV file and the API stay as they are', () => {
+  assert.equal(B.normalize({ fields: GONE }).formerMember, true);
+  assert.deepEqual(B.normalize({ fields: { ...F, 'S&P 500 Member': 'Yes' } }), B.normalize({ fields: F }));
+  assert.equal(B.csv([B.normalize({ fields: GONE })]), B.csv([B.normalize({ fields: F })]));
+});
+test('former member: the page\u2019s own script draws the same label, and the label has its style', () => {
+  assert.ok(INDEX_SRC.includes("/^\\s*no\\s*$/i.test(f['S&P 500 Member']"), 'the script reads the same field');
+  assert.ok(INDEX_SRC.includes(LABEL), 'the script draws the same label');
+  assert.match(INDEX_SRC, /\.former \{[^}]*white-space: nowrap;[^}]*\}/);
+});
+test('former member: the data page and the summary file say how the data marks them', () => {
+  const dev = fs.readFileSync(path.join(ROOT, 'developers.html'), 'utf8'), llms = fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8');
+  for (const t of [dev, llms]) assert.ok(!/does not mark which companies/.test(t));
+  assert.ok(dev.includes('<code>S&amp;P 500 Member</code>')); assert.ok(llms.includes('"S&P 500 Member"'));
+});

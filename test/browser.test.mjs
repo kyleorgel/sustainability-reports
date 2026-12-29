@@ -27,10 +27,14 @@ function serve(dir) {
 }
 let browser, built, plain;
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
+// The site is tested with three companies marked as former members of the S&P 500, whatever data.json holds today.
+const GONE = new Set(['AES', 'MOS', 'WBD']);
 before(async () => {
-  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'orgel-browser-'));
-  B.build({ root: ROOT, out, now: new Date('2026-11-25T16:00:00Z') });
-  built = await serve(out); plain = await serve(ROOT);
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'orgel-root-')), out = fs.mkdtempSync(path.join(os.tmpdir(), 'orgel-browser-'));
+  fs.cpSync(ROOT, root, { recursive: true, filter: src => !/^(dist|node_modules|\.git)(\/|$)/.test(path.relative(ROOT, src)) });
+  fs.writeFileSync(path.join(root, 'data.json'), JSON.stringify(DATA.map(r => ({ fields: { ...r.fields, 'S&P 500 Member': GONE.has(r.fields.Ticker) ? 'No' : 'Yes' } })), null, 1));
+  B.build({ root, out, now: new Date('2026-11-25T16:00:00Z') });
+  built = await serve(out); plain = await serve(root);
   browser = await chromium.launch();
 });
 after(async () => { await browser.close(); built.srv.close(); plain.srv.close(); });
@@ -241,5 +245,18 @@ test('an address already on the list is told so, and a wrong address is caught b
 test('the not-found page has no sign-up box', async () => {
   const page = await browser.newPage(); await page.goto(built.url + '/company/no-such-company');
   assert.equal(await page.locator('.ob-alerts').count(), 0);
+  await page.close();
+});
+test('former members: the label stands in the table that comes with the page and in every later drawing, and the company page says so', async () => {
+  const labelled = page => page.evaluate(() => [...document.querySelectorAll('#table-body tr')].filter(tr => tr.querySelector('.former')).map(tr => tr.querySelector('.ticker').innerText + ' ' + tr.querySelector('.former').innerText.replace(/\u00a0/g, ' ')));
+  const all = ['AES Former S&P 500', 'MOS Former S&P 500', 'WBD Former S&P 500'];
+  const off = await browser.newContext({ javaScriptEnabled: false }), p0 = await off.newPage(); await p0.goto(built.url + '/'); assert.deepEqual(await labelled(p0), all); await off.close();
+  const page = await browser.newPage(); await page.goto(built.url + '/'); await loaded(page); assert.deepEqual(await labelled(page), all);
+  await page.fill('#search', 'warner'); assert.deepEqual(await labelled(page), ['WBD Former S&P 500']);
+  await page.fill('#search', ''); await page.click('th[data-col="Ticker"]'); assert.deepEqual((await labelled(page)).slice().sort(), all);
+  const box = await page.evaluate(() => { const a = [...document.querySelectorAll('#table-body tr')].find(tr => tr.querySelector('.former')), n = a.querySelector('.company-name').getBoundingClientRect(), l = a.querySelector('.former').getBoundingClientRect(); return { gap: l.left - n.right, middle: Math.abs((l.top + l.bottom) / 2 - (n.top + n.bottom) / 2) }; });
+  assert.ok(box.gap >= 4 && box.gap <= 14 && box.middle <= 3, JSON.stringify(box));      // beside the name, on its line
+  await page.goto(built.url + '/company/warner-bros-discovery'); assert.match(await page.locator('.orgel-band').innerText(), /Warner Bros\. Discovery is no longer in the S&P\u00a0500\./);
+  await page.goto(built.url + '/company/apple'); assert.ok(!/no longer in the S&P/.test(await page.locator('body').innerText()));
   await page.close();
 });

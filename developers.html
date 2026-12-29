@@ -189,7 +189,7 @@ header.orgel-bar.stuck{box-shadow:0 1px 0 #E8E8E8,0 6px 16px rgba(0,0,0,.05)}
     <h2 id="freshness">How current is it?</h2>
     <p>Every entry on the index is rechecked twice a week by automated readers that watch each company's own disclosure page, and new reports are confirmed by hand before they are published. Any change to the index reaches every address below within an hour. <code>/api/v1/meta</code> and <code>meta.json</code> carry the time of the last update.</p>
     <h2 id="coverage">Which companies are included?</h2>
-    <p>Every company in the S&amp;P&nbsp;500, plus every company that has left the S&amp;P&nbsp;500 since the index began. A company is added when it joins and is never removed when it drops out, so the index lists more than 500 companies. Former members keep being checked like every other entry. The data does not mark which companies are current members.</p>
+    <p>Every company in the S&amp;P&nbsp;500, plus every company that has left the S&amp;P&nbsp;500 since the index began. A company is added when it joins and is never removed when it drops out, so the index lists more than 500 companies. Former members keep being checked like every other entry. The index page labels them &ldquo;Former S&amp;P&nbsp;500&rdquo;, and the raw file says <code>No</code> in their field <code>S&amp;P 500 Member</code>.</p>
   </div>
 
   <div class="cards">
@@ -283,11 +283,12 @@ df = pd.read_csv("https://reports.orgel.us/api/v1/reports?format=csv")     # pan
       <div class="card-head" role="button" tabindex="0" aria-expanded="false" aria-controls="raw-body"><span class="k">Raw file</span><a class="u" href="/data.json">reports.orgel.us/data.json</a><p>The exact file the index page renders from. Best for bulk or scheduled downloads.</p><span class="chev" aria-hidden="true"></span></div>
       <div class="card-body" id="raw-body">
         <h3>Format</h3>
-        <p>An array of records, one per company, each wrapped in a <code>fields</code> object that uses the index's own column names: <code>Company Name</code>, <code>Ticker</code>, <code>Sector / Industry</code>, <code>Report Name</code>, <code>Report Year</code>, <code>Report URL</code>, <code>Landing Page URL</code>. Values are strings; a company with no report has an empty or <code>None Published</code> value. About 220&nbsp;KB, cached for five minutes, cross-origin allowed.</p>
+        <p>An array of records, one per company, each wrapped in a <code>fields</code> object that uses the index's own column names: <code>Company Name</code>, <code>Ticker</code>, <code>Sector / Industry</code>, <code>Report Name</code>, <code>Report Year</code>, <code>Report URL</code>, <code>Landing Page URL</code>, <code>S&amp;P 500 Member</code> (<code>Yes</code>, or <code>No</code> for a company that has left the S&amp;P&nbsp;500). Values are strings; a company with no report has an empty or <code>None Published</code> value. About 220&nbsp;KB, cached for five minutes, cross-origin allowed.</p>
 <pre><code>[
   { "fields": { "Company Name": "3M", "Ticker": "MMM", "Sector / Industry": "Industrials",
                 "Report Name": "2026 Global Impact Report", "Report Year": "2026",
-                "Report URL": "https://...", "Landing Page URL": "https://..." } },
+                "Report URL": "https://...", "Landing Page URL": "https://...",
+                "S&amp;P 500 Member": "Yes" } },
   ...
 ]</code></pre>
         <p>Use this for nightly mirrors or one-off bulk analysis instead of calling the API repeatedly. <a href="/meta.json">meta.json</a> carries the last update time, so you can skip the download when nothing has changed.</p>

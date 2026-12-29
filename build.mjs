@@ -59,7 +59,7 @@ export function normalize(r) {
   const reportUrl = cleanUrl(f['Report URL']);
   const landingPageUrl = cleanUrl(f['Landing Page URL'] != null ? f['Landing Page URL'] : f['Landing Page']);
   const yearNum = parseInt(String(f['Report Year'] || ''), 10);
-  return {
+  const record = {
     company: String(f['Company Name'] || '').trim(),
     ticker: String(f['Ticker'] || '').trim(),
     sector: String(f['Sector / Industry'] || '').trim(),
@@ -69,7 +69,12 @@ export function normalize(r) {
     reportUrl,
     landingPageUrl
   };
+  if (leftTheIndex(f)) record.formerMember = true;      // for the pages only; the API and data.csv do not carry it
+  return record;
 }
+// The tracker writes "No" for a company that has left the S&P 500 (Kyle, 2026-12-28: a label on the index and a sentence on its page).
+function leftTheIndex(f) { return /^\s*no\s*$/i.test(f['S&P 500 Member'] || ''); }
+const FORMER = '<span class="former">Former S&amp;P&nbsp;500</span>';
 
 // ---------- html helpers ----------
 // esc: the same four characters the index page's own script escapes. attr adds the single quote.
@@ -90,7 +95,7 @@ export function rowHtml(f, href) {
   const link = rawLink(f);
   const name = esc(f['Company Name'] || '');
   return '<tr>'
-    + '<td>' + (href ? '<a class="company-name" data-t="' + esc(f['Ticker'] || '') + '" href="' + esc(href) + '">' + name + '</a>' : '<span class="company-name">' + name + '</span>') + '</td>'
+    + '<td>' + (href ? '<a class="company-name" data-t="' + esc(f['Ticker'] || '') + '" href="' + esc(href) + '">' + name + '</a>' : '<span class="company-name">' + name + '</span>') + (leftTheIndex(f) ? FORMER : '') + '</td>'
     + '<td><span class="ticker">' + esc(f['Ticker'] || '') + '</span></td>'
     + '<td><span class="sector-tag">' + esc(f['Sector / Industry'] || '') + '</span></td>'
     + '<td><span class="report-name">' + esc(f['Report Name'] || '') + '</span></td>'
@@ -116,6 +121,13 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 export function prettyDate(iso) {                       // 2026-11-22 -> Nov 22, 2026
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
   return m && MONTHS[Number(m[2]) - 1] ? MONTHS[Number(m[2]) - 1] + ' ' + Number(m[3]) + ', ' + m[1] : '';
+}
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+export function longDate(iso) {                         // 2026-12-28 -> December 28th, 2026
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || '')), month = m && MONTH_NAMES[Number(m[2]) - 1];
+  if (!month) return '';
+  const day = Number(m[3]), end = day > 10 && day < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][day % 10] || 'th';
+  return month + ' ' + day + end + ', ' + m[1];
 }
 // JSON for a <script type="application/ld+json"> block: "<" is written as < so no text can close the block.
 const ldScript = obj => '<script type="application/ld+json">' + JSON.stringify(obj).replace(/</g, '\\u003c') + '</script>';
@@ -217,12 +229,16 @@ export function summaryOf(r, ctx) {
   const s = ctx.summaries.get(r.ticker);
   return s && r.reportUrl && cleanUrl(s.reportUrl) === r.reportUrl && String(s.reportYear || '') === String(r.reportYear || '') && saysLines(s).length ? s : null;
 }
+// Some companies publish their figures on a web page and not in a PDF file. Such a summary has no page count and names no
+// page: the page then says on which day the web page was read, because a web page can change at any time.
+const isWebPage = s => !(Number(s.pages) > 0) && !/\(pages? \d/.test(saysLines(s).map(x => x[1]).join(' '));
 function saysPart(r, s, name, report) {
-  const n = Number(s.pages);
+  const n = Number(s.pages), read = longDate(s.checked);
   return '<section class="pg-says" id="report-says">\n<h2>What the ' + (r.reportYear ? r.reportYear + ' ' : '') + 'report says</h2>\n'
     + saysLines(s).map(x => '<p><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</p>\n').join('')
-    + '<p class="pg-src">Source: ' + esc(name) + ', ' + outLink(report, esc(r.reportName || 'sustainability report')) + (n > 0 ? ' (' + n + (n === 1 ? ' page)' : ' pages)') : '')
-    + '. Page numbers are pages of the PDF file. The statements are the company\u2019s own.</p>\n</section>\n';
+    + '<p class="pg-src">Source: ' + esc(name) + ', ' + outLink(report, esc(r.reportName || 'sustainability report'))
+    + (isWebPage(s) ? ' (web page' + (read ? ', read on ' + read : '') + ').' : (n > 0 ? ' (' + n + (n === 1 ? ' page)' : ' pages)') : '') + '. Page numbers are pages of the PDF file.')
+    + ' The statements are the company\u2019s own.</p>\n</section>\n';
 }
 // The day a company's page last changed: its newest entry on the list of changes, or its summary when that is newer.
 function lastChanged(r, ctx) {
@@ -253,10 +269,11 @@ export function companyPage(r, ctx) {
     lead = 'ORGEL has not found a published sustainability report from ' + esc(who) + '.';
     description = 'ORGEL has not found a published sustainability report from ' + who + '. The company is rechecked twice a week.';
   }
+  if (r.formerMember) lead += ' ' + esc(name) + ' is no longer in the S&amp;P&nbsp;500.';
   const says = summaryOf(r, ctx);
   if (says) {
     const parts = saysLines(says).map(x => x[2]), last = parts.pop();
-    description = who + ' ' + (r.reportName || 'sustainability report') + ': ' + (parts.length ? parts.join(', ') + ' and ' : '') + last + ', with page numbers and a direct link to the report.';
+    description = who + ' ' + (r.reportName || 'sustainability report') + ': ' + (parts.length ? parts.join(', ') + ' and ' : '') + last + (isWebPage(says) ? ', with a direct link to the web page.' : ', with page numbers and a direct link to the report.');
   }
   const fact = (k, v) => '<tr><th scope="row">' + k + '</th><td>' + v + '</td></tr>';
   const none = '<span class="pg-none">\u2014</span>';
