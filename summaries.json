@@ -4486,6 +4486,19 @@
    "assurance": "The report describes third-party verification of PG&E's voluntary greenhouse gas emissions inventory for 2025 as still under way, to be completed before the inventory is finalized with The Climate Registry (page 56)."
   },
   {
+   "ticker": "PEG",
+   "reportUrl": "https://corporate.pseg.com/-/media/pseg/corporate/corporate-citzenship/environmentalpolicyandinitiatives/sustainability/pseg_sustainability_report.ashx",
+   "reportYear": "2026",
+   "pages": 86,
+   "checked": "2026-12-29",
+   "changed": "2026-12-29",
+   "goals": "PSEG has a goal of net-zero GHG emissions by 2050 for the direct (Scope 1) and indirect (Scope 2) emissions from its operations, as stated in the report's climate strategy section, which does not include PSEG Long Island (page 48). It says that in January 2026 it moved the year of its net-zero GHG emissions goal for Scopes 1 and 2 from 2030 to 2050 (pages 15 and 48).",
+   "emissionsFor": "",
+   "emissions": "",
+   "standards": "The report says that PSEG's Sustainability Disclosures webpage, on its investor website, holds standardized disclosures in accordance with SASB, GRI, ISSB S1, TCFD and the EEI / AGA Sustainability template (page 11).",
+   "assurance": "The report states that none of its figures were audited, assured or independently verified by an auditor or a third-party assurance provider (page 84)."
+  },
+  {
    "ticker": "PEP",
    "reportUrl": "https://www.pepsico.com/docs/pepsico-5v9wci20/media/Files/esg-topics/ESG-Summary-2025.pdf",
    "reportYear": "2025",
@@ -5940,6 +5953,19 @@
    "emissions": "Scope 1 emissions were 96.1 thousand metric tons of CO2e (page 67). Market-based Scope 2 emissions were 265.6 thousand metric tons of CO2e (page 67). Viatris says its Scope 1 and 2 emissions figures have been adjusted to account for divestitures completed in 2025, and that its emissions data reflect the sale of sites in 2021, 2023, 2024 and 2025 (page 67).",
    "standards": "Viatris states that it reported in reference with the GRI Standards for January 1 to December 31, 2025 (pages 81 and 92). The report says it references the SASB standards for Biotechnology & Pharmaceuticals and gives disclosure in accordance with the TCFD (page 3).",
    "assurance": "Viatris says a third party verified its 2025 Scope 1 and 2 emissions to a reasonable level of assurance under ISO 14064-3:2019 (page 92). It states that its 2025 Global Sustainability Report as a whole was not assured by a third party (page 81)."
+  },
+  {
+   "ticker": "VZ",
+   "reportUrl": "https://www.verizon.com/about/investors/responsible-business-reporting/emissions-reporting",
+   "reportYear": "2025",
+   "pages": 0,
+   "checked": "2026-12-29",
+   "changed": "2026-12-29",
+   "goals": "Verizon expects to achieve net-zero operational emissions (Scopes 1 and 2) by 2035, an absolute target whose progress it evaluates using market-based Scope 2 emissions that account for its use of energy attribute certificates. Verizon lists SBTi-approved absolute targets, from a 2019 baseline, to cut Scope 3 emissions 40% by 2035 and Scope 1 and 2 emissions 53% by 2030, and it reports the 2030 target as met as of year-end 2025 with a 73% reduction (market-based). Verizon expects to source renewable energy equivalent to 100% of its annual electricity usage by year-end 2030, counting renewable electricity generated on-site or obtained as energy attribute certificates, and says that in 2024 it met its 50% target for year-end 2025.",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 283,397 metric tons of CO2e. Market-based Scope 2 emissions were 878,832 metric tons of CO2e, and location-based Scope 2 emissions were 3,335,994 metric tons of CO2e. Scope 3 emissions were 11,999,234 metric tons of CO2e for the categories that the company reports.",
+   "standards": "Verizon says it reports on progress toward its emissions reduction and sourcing targets in its responsible business and TCFD reporting.",
+   "assurance": "Verizon says it obtains independent limited assurance each year over key environmental indicators, including its Scope 1, Scope 2 (location-based and market-based) and Scope 3 emissions and its emissions intensity factors. Verizon says that for 2025 it obtained independent limited assurance over its adjusted 2019 Scope 3 emissions baseline."
   },
   {
    "ticker": "WAB",
