@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:21:11.279Z",
+  "generatedAt": "2026-12-30T02:21:20.832Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -333,14 +333,6 @@
       "year": "2026",
       "date": "2026-12-26",
       "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br037_-en-p.pdf"
-    },
-    {
-      "company": "Coherent Corp.",
-      "ticker": "COHR",
-      "report": "2026 Global Impact Report",
-      "year": "2026",
-      "date": "2026-12-23",
-      "url": "https://www.coherent.com/resources/file/view/key/2026-coherent-global-impact-report.pdf/"
     }
   ],
   "errors": []
