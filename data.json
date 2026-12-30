@@ -1706,7 +1706,7 @@
   "fields": {
    "Company Name": "Corpay",
    "Ticker": "CPAY",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Financials",
    "Report Name": "2024 Corporate Responsibility and Sustainability Report",
    "Report Year": "2024",
    "Report URL": "https://investor.corpay.com/static-files/4929642e-1b23-4873-8635-e5ea8c40f297",
@@ -2005,7 +2005,7 @@
   "fields": {
    "Company Name": "Dollar General",
    "Ticker": "DG",
-   "Sector / Industry": "Consumer Discretionary",
+   "Sector / Industry": "Consumer Staples",
    "Report Name": "2025 Corporate Social Responsibility & Sustainability Report",
    "Report Year": "2025",
    "Report URL": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/documents/ServingOthersReportFY25_MasterFinaUpdated.pdf",
@@ -2018,7 +2018,7 @@
   "fields": {
    "Company Name": "Dollar Tree",
    "Ticker": "DLTR",
-   "Sector / Industry": "Consumer Discretionary",
+   "Sector / Industry": "Consumer Staples",
    "Report Name": "2026 Sustainability & Social Impact Report",
    "Report Year": "2026",
    "Report URL": "https://corporate.dollartree.com/_assets/_973e711849c2dc70456589e619fb072b/dollartreeinfo/db/1177/11406/pdf/Dollar_Tree_2026_Sustainability_Report.pdf",
@@ -2122,7 +2122,7 @@
   "fields": {
    "Company Name": "DuPont",
    "Ticker": "DD",
-   "Sector / Industry": "Materials",
+   "Sector / Industry": "Industrials",
    "Report Name": "2026 Sustainability Report",
    "Report Year": "2026",
    "Report URL": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2026Sustainability/DuPont_2026SustainabilityReport.pdf",
@@ -2304,7 +2304,7 @@
   "fields": {
    "Company Name": "Equifax",
    "Ticker": "EFX",
-   "Sector / Industry": "Financials",
+   "Sector / Industry": "Industrials",
    "Report Name": "2025 Climate Report",
    "Report Year": "2025",
    "Report URL": "https://assets.equifax.com/assets/corp/equifax_2025_climate_report",
@@ -2668,7 +2668,7 @@
   "fields": {
    "Company Name": "Fiserv",
    "Ticker": "FISV",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Financials",
    "Report Name": "2025 Sustainability and Impact Report",
    "Report Year": "2025",
    "Report URL": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf",
@@ -3539,7 +3539,7 @@
   "fields": {
    "Company Name": "Jack Henry & Associates",
    "Ticker": "JKHY",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Financials",
    "Report Name": "Sustainability Report 2026",
    "Report Year": "2026",
    "Report URL": "https://discover.jackhenry.com/hubfs/landing-pages/sustainability/JH-CC-SustainabilityReport-2026.pdf",
@@ -4631,7 +4631,7 @@
   "fields": {
    "Company Name": "Okta, Inc.",
    "Ticker": "OKTA",
-   "Sector / Industry": "Consumer Staples",
+   "Sector / Industry": "Information Technology",
    "Report Name": "FY2026 Sustainability & Responsible Technology Fact Sheet",
    "Report Year": "2026",
    "Report URL": "https://www.okta.com/content/dam/okta-www/en_us/company/responsibility/sustainability-responsible-technology/FY2026-sustainability-responsible-technology-fact-sheet.pdf",
@@ -4787,7 +4787,7 @@
   "fields": {
    "Company Name": "Paychex",
    "Ticker": "PAYX",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Industrials",
    "Report Name": "2026 Corporate Responsibility Report",
    "Report Year": "2026",
    "Report URL": "https://www.paychex.com/sites/default/files/2026-09/paychex-corporate-responsibility-report-2026.pdf",
@@ -5788,7 +5788,7 @@
   "fields": {
    "Company Name": "Target Corporation",
    "Ticker": "TGT",
-   "Sector / Industry": "Consumer Discretionary",
+   "Sector / Industry": "Consumer Staples",
    "Report Name": "2026 Sustainability And Governance Report",
    "Report Year": "2026",
    "Report URL": "https://corporate.target.com/getmedia/effd34b8-94e8-4269-9718-1c5e675fe143/2026-Sustainability-and-Governance-Report.pdf",
@@ -6308,7 +6308,7 @@
   "fields": {
    "Company Name": "Vertiv",
    "Ticker": "VRT",
-   "Sector / Industry": "Information Technology",
+   "Sector / Industry": "Industrials",
    "Report Name": "Responsible Business Report 2025",
    "Report Year": "2025",
    "Report URL": "https://www.vertiv.com/49bc41/globalassets/documents/reports/vertiv-responsible-business-report-2025_corporate-information_global-english.pdf",
@@ -6399,7 +6399,7 @@
   "fields": {
    "Company Name": "Vylor",
    "Ticker": "VYLR",
-   "Sector / Industry": "Materials",
+   "Sector / Industry": "Consumer Staples",
    "Report Name": "None Published",
    "Report Year": "",
    "Report URL": "None Published",
