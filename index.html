@@ -478,7 +478,7 @@ header.orgel-bar.stuck{box-shadow:0 1px 0 #E8E8E8,0 6px 16px rgba(0,0,0,.05)}
   let sortDir    = 'asc';
 
   // ── REPORT LINK RESOLUTION ─────────────────────────────────────────────────
-  // Some rows have no real Report URL or Landing Page — Airtable stores that as
+  // Some rows have no real Report URL or Landing Page — the index stores that as
   // either an empty cell or the literal placeholder text "None Published".
   // Treat both the same way: if Report URL is unusable, fall back to Landing
   // Page; if both are unusable, the company still appears in the table (see
@@ -500,7 +500,7 @@ header.orgel-bar.stuck{box-shadow:0 1px 0 #E8E8E8,0 6px 16px rgba(0,0,0,.05)}
     return null;
   }
 
-  // ── FETCH ALL RECORDS (handles Airtable pagination) ──────────────────────
+  // ── FETCH ALL RECORDS ─────────────────────────────────────────────────────
   async function fetchAll() {
     const res = await fetch('data.json');
     if (!res.ok) throw new Error('Could not load data.json');
