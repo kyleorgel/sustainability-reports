@@ -5,9 +5,42 @@
   <link href="https://reports.orgel.us/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://reports.orgel.us/" rel="alternate" type="text/html"/>
   <id>https://reports.orgel.us/feed.xml</id>
-  <updated>2026-12-29T12:00:00Z</updated>
+  <updated>2026-12-30T12:00:00Z</updated>
   <author><name>ORGEL</name><uri>https://www.orgel.us/</uri></author>
   <generator uri="https://reports.orgel.us/developers">ORGEL Report Index</generator>
+  <entry>
+    <title>Alliant Energy (LNT): 2026 Corporate Responsibility Report (2026)</title>
+    <link href="https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?la=en&amp;sc_lang=en&amp;hash=952F8624F7DE900880B799EB9D4D859E" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=Alliant%20Energy" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-30:new-report:LNT:2026</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Utilities"/>
+    <summary>Alliant Energy now lists its 2026 report (previously 2025) - &quot;2026 Corporate Responsibility Report&quot;. Indexed 2026-12-30. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>CrowdStrike (CRWD): FY26 Sustainability Update (2026)</title>
+    <link href="https://assets.crowdstrike.com/is/content/crowdstrikeinc/crowdstrike-fy26-sustainability-reportpdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=CrowdStrike" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-30:new-report:CRWD:2026</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Information Technology"/>
+    <summary>CrowdStrike now lists its 2026 report (previously 2025) - &quot;FY26 Sustainability Update&quot;. Indexed 2026-12-30. The link goes to the company’s own disclosure page.</summary>
+  </entry>
+  <entry>
+    <title>UnitedHealth Group (UNH): 2025 Environmental Performance Report (2025)</title>
+    <link href="https://www.unitedhealthgroup.com/content/dam/UHG/PDF/sustainability/2026/Environmental-Performance-Data-Report.pdf" rel="alternate"/>
+    <link href="https://reports.orgel.us/?q=UnitedHealth%20Group" rel="related" title="Listing on reports.orgel.us"/>
+    <id>tag:reports.orgel.us,2026-12-30:new-report:UNH:2025</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <published>2026-12-30T12:00:00Z</published>
+    <category term="new-report"/>
+    <category term="Health Care"/>
+    <summary>UnitedHealth Group now lists its 2025 report (previously 2024) - &quot;2025 Environmental Performance Report&quot;. Indexed 2026-12-30. The link goes to the company’s own disclosure page.</summary>
+  </entry>
   <entry>
     <title>Invesco (IVZ): 2025 TCFD Disclosures Report (2025)</title>
     <link href="https://www.invesco.com/content/dam/invesco/emea/en/pdf/ivz_global-tcfd-report.pdf" rel="alternate"/>
@@ -515,38 +548,5 @@
     <category term="new-report"/>
     <category term="Communication Services"/>
     <summary>Take-Two Interactive now lists its 2026 report (previously 2025) - &quot;Impact Report 2026&quot;. Indexed 2026-11-22. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>A. O. Smith (AOS): 2026 Sustainability Report (2026)</title>
-    <link href="https://www.aosmith.com/on/demandware.static/-/Sites-aosmith-Library/default/dw9faf4a3d/pdf/sustainability/AOSmith-2026SusReport.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=A.%20O.%20Smith" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-11-21:new-report:AOS:2026</id>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <published>2026-11-21T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Industrials"/>
-    <summary>A. O. Smith now lists its 2026 report (previously 2024) - &quot;2026 Sustainability Report&quot;. Indexed 2026-11-21. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Adobe Inc. (ADBE): Adobe Corporate Social Responsibility Report 2024 (2024)</title>
-    <link href="https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-csr-report-2024.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Adobe%20Inc." rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-11-21:new-report:ADBE:2024</id>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <published>2026-11-21T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Information Technology"/>
-    <summary>Adobe Inc. now lists its 2024 report (previously 2023) - &quot;Adobe Corporate Social Responsibility Report 2024&quot;. Indexed 2026-11-21. The link goes to the company’s own disclosure page.</summary>
-  </entry>
-  <entry>
-    <title>Brown–Forman (BF.B): 2026 Integrated Annual Report (2026)</title>
-    <link href="https://s28.q4cdn.com/657950427/files/doc_financials/2026/ar/BFB-010_2026-Integrated-AR_v4a_wLinks_ADA_sprds_10K.pdf" rel="alternate"/>
-    <link href="https://reports.orgel.us/?q=Brown%E2%80%93Forman" rel="related" title="Listing on reports.orgel.us"/>
-    <id>tag:reports.orgel.us,2026-11-21:new-report:BF.B:2026</id>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <published>2026-11-21T12:00:00Z</published>
-    <category term="new-report"/>
-    <category term="Consumer Staples"/>
-    <summary>Brown–Forman now lists its 2026 report (previously 2023) - &quot;2026 Integrated Annual Report&quot;. Indexed 2026-11-21. The link goes to the company’s own disclosure page.</summary>
   </entry>
 </feed>

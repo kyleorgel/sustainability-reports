@@ -547,19 +547,6 @@
    "assurance": "Broadcom reports that Apex Companies LLC provided independent limited assurance for its 2025 Scope 1 and Scope 2 GHG emissions inventory (page 18). Broadcom states that its energy data, its Scope 3 GHG emissions data and the report as a whole were not verified or assured by an outside party (page 65)."
   },
   {
-   "ticker": "AVY",
-   "reportUrl": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2025-integrated-report.pdf",
-   "reportYear": "2025",
-   "pages": 252,
-   "checked": "2026-12-27",
-   "changed": "2026-12-28",
-   "goals": "Avery Dennison aims to cut its Scope 1 and 2 greenhouse gas emissions 70% by 2030 from a 2015 baseline (pages 40 and 150). It aims to work with its supply chain to cut Scope 3 emissions 30% by 2030 from a 2018 baseline, with an ambition of net zero by 2050, and says the 30% goal covers purchased goods and services and end-of-life treatment of sold products (pages 13 and 150). It says the Science Based Targets initiative (SBTi) has approved its Scope 1, 2 and 3 emissions reduction targets as consistent with the reductions needed to hold global warming to no more than 1.5°C (page 162).",
-   "emissionsFor": "",
-   "emissions": "",
-   "standards": "Avery Dennison says its sustainability data is indexed to the SASB framework, with notes on where those disclosures align with GRI and TCFD indexes (pages 148 and 162). It says it has preliminarily aligned its reporting with TCFD requirements and has annually responded to CDP Climate, Water Security and Forests (page 148).",
-   "assurance": "Avery Dennison says it engages an independent third party to validate its energy and greenhouse gas emissions data (page 148). The report states that its sustainability data have not been audited (page 4)."
-  },
-  {
    "ticker": "AWK",
    "reportUrl": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2026/2025-Sustainability-Report.pdf",
    "reportYear": "2025",
@@ -1403,19 +1390,6 @@
    "emissions": "Scope 1 emissions were 9,000 metric tons of CO2e (pages 8, 32 and 50). Market-based Scope 2 emissions were 54,000 metric tons of CO2e, and location-based Scope 2 emissions were 221,000 metric tons of CO2e (pages 8, 32 and 50). Salesforce says Informatica, which it acquired in FY26, will be included in the reporting boundary for its greenhouse gas emissions beginning in FY27 (page 50).",
    "standards": "Salesforce says its disclosures are informed by standards that include the ISSB's IFRS Sustainability Disclosure Standards, which incorporate the SASB Standards and the TCFD framework, and the GRI Standards (page 8). The report says Salesforce also looks to the United Nations' Sustainable Development Goals to connect its impact to global progress (page 8).",
    "assurance": "Salesforce says Ernst & Young LLP provided limited assurance on selected environmental and employee data in the report, and its emissions table marks the FY26 column as covered by that review (pages 8, 46 and 50). The report states that prior-year values in its emissions table were recast to reflect methodology changes and were not subject to limited assurance review by EY (page 50)."
-  },
-  {
-   "ticker": "CRWD",
-   "reportUrl": "https://www.crowdstrike.com/content/dam/crowdstrike/marketing/en-us/documents/pdfs/CrowdStrike-FY25-Sustainability-Update.pdf",
-   "reportYear": "2025",
-   "pages": 63,
-   "checked": "2026-12-27",
-   "changed": "2026-12-28",
-   "goals": "CrowdStrike reports that in January 2026 it submitted near-term emissions targets to the Science Based Targets initiative for validation, including targets to reduce Scope 1 and 2 emissions and its Scope 3 emissions from business travel and from purchased goods and services (page 43). The report, dated July 28, 2026, says CrowdStrike has submitted near-term emissions targets for validation but has not published any targets for assessing and managing relevant climate-related risks and opportunities (pages 3 and 62).",
-   "emissionsFor": "fiscal 2026",
-   "emissions": "Scope 1 emissions were 2,645 metric tons of CO2e (pages 3 and 52). Market-based Scope 2 emissions were 17,731 metric tons of CO2e, and location-based Scope 2 emissions were 31,103 metric tons of CO2e (pages 3 and 52). Scope 3 emissions were 155,694 metric tons of CO2e for the categories that the company reports (pages 3 and 52).",
-   "standards": "CrowdStrike says it reports against the Sustainability Accounting Standards Board (SASB) standards and includes disclosures related to the SASB industry standard for Software and Information Technology Services (page 54). The report includes a Task Force on Climate-related Financial Disclosures (TCFD) index, which CrowdStrike says it prepared in alignment with the final TCFD recommendations (page 58).",
-   "assurance": "CrowdStrike says it engaged an external third party for limited assurance procedures over selected greenhouse gas emissions and energy metrics for fiscal 2026 (pages 3 and 52). CrowdStrike says its fiscal 2026 report is the first to publish its Scope 1, 2 and 3 emissions with limited assurance (pages 3, 4 and 43)."
   },
   {
    "ticker": "CSCO",
@@ -5539,19 +5513,6 @@
    "assurance": ""
   },
   {
-   "ticker": "TSLA",
-   "reportUrl": "https://www.tesla.com/ns_videos/2025-tesla-impact-report.pdf",
-   "reportYear": "2025",
-   "pages": 45,
-   "checked": "2026-12-28",
-   "changed": "2026-12-29",
-   "goals": "Tesla aims to achieve net-zero GHG emissions by 2040 across its full value chain (page 10).",
-   "emissionsFor": "",
-   "emissions": "",
-   "standards": "",
-   "assurance": ""
-  },
-  {
    "ticker": "TSN",
    "reportUrl": "https://www.tysonfoods.com/content/dam/tyson-foods/tyson-foods-sustainability-report-2025.pdf",
    "reportYear": "2025",
@@ -5719,19 +5680,6 @@
    "emissions": "Scope 1 emissions were 10,047 metric tons of CO2e (pages 24 and 43). Scope 2 emissions were 81,117 metric tons of CO2e (pages 24 and 43). Scope 3 emissions were 2,091,393 metric tons of CO2e for the categories that the company reports (pages 24 and 43). Ulta Beauty says its fiscal 2025 emissions figures cover only its U.S. operations and exclude activities from its international expansion and UB Marketplace™ (pages 24 and 43).",
    "standards": "Ulta Beauty says its commitments, targets and disclosures remain aligned with ESG frameworks that include SASB and TCFD (page 2). The report includes a SASB index and a TCFD index (pages 45 and 48).",
    "assurance": ""
-  },
-  {
-   "ticker": "UNH",
-   "reportUrl": "https://www.unitedhealthgroup.com/content/dam/sustainability-report/2024/pdf/UHG%202024%20Sustainibility%20Report.pdf",
-   "reportYear": "2024",
-   "pages": 87,
-   "checked": "2026-12-23",
-   "changed": "2026-12-28",
-   "goals": "UnitedHealth Group lists a commitment to cut Scope 1 and market-based Scope 2 emissions 60% by 2030 from a 2023 base year, and says the target is validated by the Science Based Targets initiative (SBTi) (pages 33 and 84). It lists commitments to reach operational net zero (Scope 1 and market-based Scope 2) by 2035 and net zero across its value chain (adding Scope 3) by 2050, each defined as cutting absolute emissions 90%+ from a 2023 base year and addressing the remainder with carbon removals (pages 33, 37 and 84). It lists a commitment to source 100% of its global electricity demand from renewable energy by 2030, by matching its annual electricity use with renewable energy from a portfolio of sources (page 84).",
-   "emissionsFor": "fiscal 2024",
-   "emissions": "Scope 1 emissions were 105,782 metric tons of CO2e (pages 34, 81, 82 and 87). Market-based Scope 2 emissions were 265,661 metric tons of CO2e, and location-based Scope 2 emissions were 352,988 metric tons of CO2e (pages 81 and 82). Scope 3 emissions were 17,977,601 metric tons of CO2e for the categories that the company reports (pages 34, 81, 82 and 87). UnitedHealth Group says its social and environmental indicators cover over 75% of its revenue, and that its 2024 emissions values were updated to reflect acquisitions and divestitures under an all-year approach (pages 81 and 87).",
-   "standards": "The report includes a Sustainability Accounting Standards Board (SASB) index with disclosures for Managed Care, Health Care Delivery, and Professional and Commercial Services, the three SASB industry standards it says are most relevant to its business (pages 85 and 87). UnitedHealth Group says it calculates and reports its energy and emissions data in accordance with the Greenhouse Gas Protocol, using an operational control boundary that generally excludes joint ventures (page 81).",
-   "assurance": "The report says Deloitte & Touche, LLP externally assured select 2024 environmental and social data, as marked in the performance table or in the footnotes of individual metrics (page 87). The report marks its 2024 Scope 1, Scope 2 and Scope 3 emissions as externally assured for the year ended December 31, 2024 (pages 81 and 82)."
   },
   {
    "ticker": "UNP",
