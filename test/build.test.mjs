@@ -975,3 +975,20 @@ test('company pages: the six lines, each tied to one https link and one year', (
     assert.ok(!/  |'|"/.test(x.why), x.ticker + ': single spaces and typographic apostrophes only');
   }
 });
+
+test('index page: carries structured data that names ORGEL, the site and the index', () => {
+  const h = fs.readFileSync(path.join(built(), 'index.html'), 'utf8');
+  const blocks = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  assert.equal(blocks.length, 1);
+  assert.ok(h.indexOf('application/ld+json') < h.indexOf('</head>'), 'the block belongs in the head');
+  const by = Object.fromEntries(blocks[0]['@graph'].map(n => [n['@type'], n]));
+  assert.equal(by.Organization.name, 'ORGEL');
+  assert.equal(by.Organization.url, 'https://www.orgel.us');
+  assert.ok(by.Organization.sameAs.includes('https://www.linkedin.com/company/orgel'));
+  assert.equal(by.WebSite.url, 'https://reports.orgel.us/');
+  assert.equal(by.WebSite.name, 'ORGEL Sustainability Report Index');
+  assert.equal(by.CollectionPage.url, 'https://reports.orgel.us/');
+  assert.equal(by.CollectionPage.description, /<meta name="description" content="([^"]*)"/.exec(h)[1].replace(/&amp;/g, '&').replace(/&#39;/g, "'"));
+  assert.equal(by.CollectionPage.mainEntity['@type'], 'Dataset');
+  assert.ok(by.CollectionPage.mainEntity.sameAs.includes('https://doi.org/10.5281/zenodo.24602352'));
+});
