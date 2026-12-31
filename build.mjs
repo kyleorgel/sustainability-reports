@@ -240,6 +240,27 @@ function saysPart(r, s, name, report) {
     + (isWebPage(s) ? ' (web page' + (read ? ', read on ' + read : '') + ').' : (n > 0 ? ' (' + n + (n === 1 ? ' page)' : ' pages)') : '') + '. Page numbers are pages of the PDF file.')
     + ' The statements are the company\u2019s own.</p>\n</section>\n';
 }
+// ---------- a link that is not the company's own report ----------
+// Six companies have no summary because the document on file is not a report of their own: it comes from a former
+// parent, an earlier company or one subsidiary. Their page says so and does not call the document their latest
+// report (Kyle, 2026-12-30). A line belongs to one link and year: once the index holds another, the page is built
+// like every other page.
+export const NOT_THEIR_OWN = [
+  { ticker: 'ALGN', reportYear: 2025, reportUrl: 'https://investor.aligntech.com/static-files/ba2702d5-6250-4e50-88d6-b994a9118de4',
+    why: 'It comes from Align Technology Switzerland GmbH, a subsidiary, and does not cover all of Align Technology, so this page has no summary.' },
+  { ticker: 'FDXF', reportYear: 2026, reportUrl: 'https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2026_CR_Report.pdf',
+    why: 'It is FedEx\u2019s report. FedEx Freight separated from FedEx in June 2026, and we have not yet found a report of its own, so this page has no summary.' },
+  { ticker: 'HONA', reportYear: 2026, reportUrl: 'https://www.honeywell.com/content/dam/honcorp/us-en/company/impact-report/documents/hon-2026-impact-report.pdf',
+    why: 'It is Honeywell\u2019s report. Honeywell Aerospace separated from Honeywell in 2026, and we have not yet found a report of its own, so this page has no summary.' },
+  { ticker: 'L', reportYear: 2025, reportUrl: 'https://loews-esg.dcatalog.com/r/Loews-Hotels-ESG?page=1',
+    why: 'It comes from Loews Hotels, one of the businesses that Loews owns, and does not cover the whole company, so this page has no summary.' },
+  { ticker: 'SKYD', reportYear: 2024, reportUrl: 'https://www.skydance.com/files/documents/Paramount_ESG_Report_2023-2024.pdf',
+    why: 'It is Paramount Global\u2019s report, from before Paramount combined with Skydance Media and with Warner Bros. Discovery. We have not yet found a report from the combined company, so this page has no summary.' },
+  { ticker: 'SNDK', reportYear: 2024, reportUrl: 'https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/collateral/company/WesternDigital_Sandisk_FY2024SustainabilityReport.pdf',
+    why: 'It covers Western Digital and Sandisk together, from before the two companies separated. We have not yet found a report of Sandisk\u2019s own, so this page has no summary.' }
+];
+const notTheirOwn = r => NOT_THEIR_OWN.find(x => x.ticker === r.ticker && x.reportUrl === r.reportUrl && x.reportYear === r.reportYear) || null;
+
 // The day a company's page last changed: its newest entry on the list of changes, or its summary when that is newer.
 function lastChanged(r, ctx) {
   const h = ctx.byTicker.get(r.ticker), s = summaryOf(r, ctx);
@@ -255,8 +276,12 @@ export function companyPage(r, ctx) {
   const path = ctx.pathOf(r), sector = r.sector || 'Other', sectorLink = r.sector ? ctx.sectorLink(r.sector) : '';
   const hist = ctx.byTicker.get(r.ticker) || [];
   const year = r.reportYear ? String(r.reportYear) : '';
+  const says = summaryOf(r, ctx), notOwn = says ? null : notTheirOwn(r);
   let lead, description;
-  if (report && r.reportName) {
+  if (report && r.reportName && notOwn) {
+    lead = 'The report linked for ' + esc(who) + ' is the <b>' + esc(r.reportName) + '</b>. ' + esc(notOwn.why);
+    description = 'The report linked for ' + who + ' is the ' + r.reportName + '. ' + notOwn.why;
+  } else if (report && r.reportName) {
     lead = 'The latest sustainability report from ' + esc(who) + ' is the <b>' + esc(r.reportName) + '</b>.';
     description = 'Latest sustainability report from ' + who + ': ' + r.reportName + '. Direct link to the report as the company publishes it, rechecked twice a week.';
   } else if (report) {
@@ -270,7 +295,6 @@ export function companyPage(r, ctx) {
     description = 'ORGEL has not found a published sustainability report from ' + who + '. The company is rechecked twice a week.';
   }
   if (r.formerMember) lead += ' ' + esc(name) + ' is no longer in the S&amp;P&nbsp;500.';
-  const says = summaryOf(r, ctx);
   if (says) {
     const parts = saysLines(says).map(x => x[2]), last = parts.pop();
     description = who + ' ' + (r.reportName || 'sustainability report') + ': ' + (parts.length ? parts.join(', ') + ' and ' : '') + last + (isWebPage(says) ? ', with a direct link to the web page.' : ', with page numbers and a direct link to the report.');
@@ -302,7 +326,7 @@ export function companyPage(r, ctx) {
   const page = { '@type': 'WebPage', '@id': SITE + path, url: SITE + path, name: title.replace(/ \| ORGEL$/, ''), description,
     isPartOf: { '@type': 'WebSite', name: 'ORGEL Sustainability Report Index', url: SITE + '/' },
     publisher: { '@type': 'Organization', name: 'ORGEL', url: HOME }, about: corp };
-  if (report) page.mainEntity = { '@type': 'Report', name: r.reportName || (name + ' Sustainability Report'), url: report, publisher: corp };
+  if (report) page.mainEntity = { '@type': 'Report', name: r.reportName || (name + ' Sustainability Report'), url: report, ...(notOwn ? {} : { publisher: corp }) };
   if (says) page.mainEntity.abstract = saysLines(says).map(x => x[0] + ': ' + x[1]).join(' ');
   const changed = lastChanged(r, ctx);
   if (changed) page.dateModified = changed;
