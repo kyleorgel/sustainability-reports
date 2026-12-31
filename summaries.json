@@ -5604,6 +5604,19 @@
    "assurance": ""
   },
   {
+   "ticker": "TSLA",
+   "reportUrl": "https://www.tesla.com/ns_videos/2025-extended-version-tesla-impact-report.pdf",
+   "reportYear": "2025",
+   "pages": 216,
+   "checked": "2026-12-30",
+   "changed": "2026-12-31",
+   "goals": "Tesla aims to reach net-zero greenhouse gas (GHG) emissions across its full value chain by 2040 (page 18). Tesla aims to move its operational electricity load to 100% renewable electricity well ahead of its net-zero goal, and to keep matching 100% of its Supercharger electricity load with renewable electricity each year (page 18).",
+   "emissionsFor": "2025",
+   "emissions": "Scope 1 emissions were 302,000 metric tons of CO2e (pages 191, 192 and 212). Market-based Scope 2 emissions were 755,000 metric tons of CO2e, and location-based Scope 2 emissions were 837,000 metric tons of CO2e (pages 191, 192 and 212). Scope 3 emissions were 56,416,000 metric tons of CO2e for the categories that the company reports (pages 191 and 192). Tesla says a site must have been open by January 1st of the year previous to the reporting year to be counted in its Scope 1 and 2 emissions figures (page 189).",
+   "standards": "Tesla says it has aligned its report with the Task Force on Climate-Related Financial Disclosures (TCFD) since 2022 and that it aligns with IFRS S2 on climate-related disclosures (page 9). The report includes a SASB table of accounting metrics with Tesla's responses, and says the company has mapped its focus areas to the most relevant UN Sustainable Development Goals (pages 185 and 187).",
+   "assurance": "The report includes a PricewaterhouseCoopers review, planned to obtain limited assurance, of management's assertion on Tesla's Scope 1 and Scope 2 (location-based and market-based) emissions totals for the year ended December 31, 2025 (pages 191 and 210). Tesla says the assurance provider did not assure its emissions by site type (page 191)."
+  },
+  {
    "ticker": "TSN",
    "reportUrl": "https://www.tysonfoods.com/content/dam/tyson-foods/tyson-foods-sustainability-report-2025.pdf",
    "reportYear": "2025",
