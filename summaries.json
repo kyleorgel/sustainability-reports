@@ -733,13 +733,13 @@
    "reportUrl": "https://s28.q4cdn.com/657950427/files/doc_financials/2026/ar/BFB-010_2026-Integrated-AR_v4a_wLinks_ADA_sprds_10K.pdf",
    "reportYear": "2026",
    "pages": 113,
-   "checked": "2026-12-24",
-   "changed": "2026-12-28",
-   "goals": "Brown-Forman's sustainability roadmap lists goals to cut Scope 1 and 2 greenhouse gas emissions by 42% by 2030 (given as 40% in the report's table of environmental ambitions) and Scope 1, 2 and 3 emissions by 90% by 2045, each from a 2023 baseline (pages 15 and 29). Brown-Forman lists an ambition to reduce Scope 3 greenhouse gas emissions by 25% by 2030 from a 2023 baseline (page 15). Brown-Forman also lists an ambition to source 100% of its electricity from renewable sources by 2030, and reports its status as 89% renewable electricity (page 15).",
-   "emissionsFor": "",
-   "emissions": "",
-   "standards": "",
-   "assurance": ""
+   "checked": "2026-12-30",
+   "changed": "2026-12-31",
+   "goals": "Brown-Forman aims to reduce its Scope 1, 2 and 3 emissions by 90% by 2045 from a 2023 baseline (page 29). Brown-Forman also aims by 2030 to cut Scope 3 emissions by 25% from a 2023 baseline and to get 100% of its electricity from renewable sources (page 15).",
+   "emissionsFor": "fiscal 2026",
+   "emissions": "Scope 1 emissions were 106,851 metric tons of CO2e (pages 1 and 2 of the FY2026 Assurance Statement). Market-based Scope 2 emissions were 8,985 metric tons of CO2e, and location-based Scope 2 emissions were 44,443 metric tons of CO2e (pages 1 and 2 of the FY2026 Assurance Statement).",
+   "standards": "Brown-Forman's greenhouse gas emissions statement was verified against the Greenhouse Gas (GHG) Protocol standards for corporate accounting (Scope 1 and 2) and for the value chain (Scope 3) (pages 1 and 2 of the FY2026 Assurance Statement).",
+   "assurance": "Apex Companies, LLC verified Brown-Forman's reported greenhouse gas emissions for May 1, 2025 to April 30, 2026 at a limited level of assurance (pages 1 and 2 of the FY2026 Assurance Statement)."
   },
   {
    "ticker": "BG",
