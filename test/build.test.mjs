@@ -937,3 +937,41 @@ test('former member: the data page and the summary file say how the data marks t
   for (const t of [dev, llms]) assert.ok(!/does not mark which companies/.test(t));
   assert.ok(dev.includes('<code>S&amp;P 500 Member</code>')); assert.ok(llms.includes('"S&P 500 Member"'));
 });
+
+// ---------- a link that is not the company's own report (Kyle, 2026-12-30) ----------
+const SANDISK = { company: 'Sandisk', ticker: 'SNDK', sector: 'Information Technology', reportName: 'FY2024 Sustainability Report', reportYear: 2024, status: 'Active', reportUrl: 'https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/collateral/company/WesternDigital_Sandisk_FY2024SustainabilityReport.pdf', landingPageUrl: 'https://www.sandisk.com/company/corporate-responsibility/resource-center' };
+const leadOf = h => text(/<h1>[^<]*<\/h1><p>([\s\S]*?)<\/p>/.exec(h)[1]);
+const webPage = h => graph(h).find(g => g['@type'] === 'WebPage');
+
+test('company page: a report that is not the company’s own is not called its latest, and the page says why it has no summary', () => {
+  const h = B.companyPage(SANDISK, B.makeContext([SANDISK], []));
+  assert.equal(leadOf(h), 'The report linked for Sandisk (SNDK) is the FY2024 Sustainability Report. It covers Western Digital and Sandisk together, from before the two companies separated. We have not yet found a report of Sandisk’s own, so this page has no summary.');
+  assert.ok(!/latest sustainability report/i.test(h), 'no part of the page calls it the latest');
+  assert.ok(webPage(h).description.endsWith('so this page has no summary.'));
+  assert.equal(webPage(h).mainEntity.url, SANDISK.reportUrl);
+  assert.equal(webPage(h).mainEntity.publisher, undefined, 'the company is not named as its publisher');
+});
+test('company page: that line goes away by itself once the index holds another link or another year', () => {
+  for (const changed of [{ reportUrl: 'https://www.sandisk.com/own-report.pdf' }, { reportYear: 2025 }]) {
+    const row = { ...SANDISK, ...changed }, h = B.companyPage(row, B.makeContext([row], []));
+    assert.match(leadOf(h), /^The latest sustainability report from Sandisk \(SNDK\) is the /);
+    assert.ok(!/has no summary/.test(h));
+    assert.equal(webPage(h).mainEntity.publisher.name, 'Sandisk');
+  }
+});
+test('company page: a summary, when there is one, takes the place of that line', () => {
+  const ctx = B.makeContext([SANDISK], [], [{ ticker: 'SNDK', reportUrl: SANDISK.reportUrl, reportYear: 2024, goals: 'Net zero.' }]);
+  const h = B.companyPage(SANDISK, ctx);
+  assert.match(leadOf(h), /^The latest sustainability report/);
+  assert.match(h, /id="report-says"/);
+  assert.ok(!/has no summary/.test(h));
+});
+test('company pages: the six lines, each tied to one https link and one year', () => {
+  assert.deepEqual(B.NOT_THEIR_OWN.map(x => x.ticker), ['ALGN', 'FDXF', 'HONA', 'L', 'SKYD', 'SNDK']);
+  for (const x of B.NOT_THEIR_OWN) {
+    assert.match(x.reportUrl, /^https:\/\//, x.ticker);
+    assert.match(String(x.reportYear), /^20\d\d$/, x.ticker);
+    assert.match(x.why, /, so this page has no summary\.$/, x.ticker);
+    assert.ok(!/  |'|"/.test(x.why), x.ticker + ': single spaces and typographic apostrophes only');
+  }
+});
