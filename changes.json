@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "source": "https://reports.orgel.us/",
  "docs": "https://reports.orgel.us/developers",
- "updatedAt": "2026-12-30T16:00:12.158Z",
- "count": 143,
+ "updatedAt": "2026-12-31T02:00:11.331Z",
+ "count": 142,
  "events": [
   {
    "date": "2026-12-30",
@@ -916,18 +916,6 @@
    "reportName": "2026 Impact Report",
    "reportUrl": "https://www.honeywell.com/content/dam/honcorp/us-en/company/impact-report/documents/hon-2026-impact-report.pdf",
    "indexUrl": "https://reports.orgel.us/?q=Honeywell"
-  },
-  {
-   "date": "2026-10-27",
-   "type": "new-report",
-   "company": "Honeywell Aerospace",
-   "ticker": "HONA",
-   "sector": "Industrials",
-   "reportYear": 2026,
-   "previousYear": 2025,
-   "reportName": "2026 Impact Report",
-   "reportUrl": "https://www.honeywell.com/content/dam/honcorp/us-en/company/impact-report/documents/hon-2026-impact-report.pdf",
-   "indexUrl": "https://reports.orgel.us/?q=Honeywell%20Aerospace"
   },
   {
    "date": "2026-10-27",
