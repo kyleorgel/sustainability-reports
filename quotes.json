@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:21:03.515Z",
+  "generatedAt": "2027-01-01T02:21:54.372Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -104,12 +104,12 @@
     {
       "key": "eia:carbonfree-share",
       "label": "Carbon-Free Share of US Power",
-      "value": 41,
+      "value": 42,
       "unit": "%",
       "prefix": "",
       "asOf": "2026-12-31",
       "decimals": 0,
-      "change": -10,
+      "change": -9,
       "changePct": null,
       "changeFmt": "pt",
       "changeDecimals": 0,
