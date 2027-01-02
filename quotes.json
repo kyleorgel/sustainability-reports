@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:21:24.662Z",
+  "generatedAt": "2027-01-02T02:21:06.503Z",
   "tradingview": [
     {
       "proName": "NASDAQ:AMZN",
@@ -317,46 +317,6 @@
       "year": "2026",
       "date": "2026-12-28",
       "url": "https://www.wabteccorp.com/2026_Sustainability_Highlights?inline"
-    },
-    {
-      "company": "Atmos Energy",
-      "ticker": "ATO",
-      "report": "Corporate Responsibility and Sustainability Report",
-      "year": "2026",
-      "date": "2026-12-26",
-      "url": "https://www.atmosenergy.com/static/8a3867618c812c34e497cc16bc886161/CRS%20Report%2012.22.26.pdf"
-    },
-    {
-      "company": "Cheniere Energy",
-      "ticker": "LNG",
-      "report": "2025 Corporate Responsibility Report",
-      "year": "2025",
-      "date": "2026-12-26",
-      "url": "https://www.cheniere.com/_assets/_cbc511fe2db84ef6184ec5ec66315ab4/chenierecom/db/3793/36121/file/Cheniere+2025+Corporate+Responsibility+Report.pdf"
-    },
-    {
-      "company": "Datadog",
-      "ticker": "DDOG",
-      "report": "2025 ESG Overview",
-      "year": "2025",
-      "date": "2026-12-26",
-      "url": "https://web-assets.dd-static.net/42588/1797630768-esg-report-2025.pdf"
-    },
-    {
-      "company": "Fair Isaac",
-      "ticker": "FICO",
-      "report": "2024 GHG Emissions",
-      "year": "2024",
-      "date": "2026-12-26",
-      "url": "https://www.fico.com/sites/default/files/upload_files/FICO_GHG_Emissions_Report_FY2024.pdf"
-    },
-    {
-      "company": "Rockwell Automation",
-      "ticker": "ROK",
-      "report": "Sustainability 2026 Report",
-      "year": "2026",
-      "date": "2026-12-26",
-      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/br/esap-br037_-en-p.pdf"
     }
   ],
   "errors": []
